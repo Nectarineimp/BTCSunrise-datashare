@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-11-30T20:21:02.144315+00:00",
+  "price": 57986.3,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 29.0767,
+  "perp_cvd": 64.866,
+  "divergence": -35.7893,
+  "poc": 58100.0,
+  "vah": 58200.0,
+  "val": 58050.0,
+  "daily_rsi": 30.51,
+  "rsi_delta": 4.34,
+  "provisional_rsi": 26.44,
+  "rsi_close_date_et": "2026-11-29",
+  "analysis": "Price has broken below the Value Area Low of 58,050 despite positive perpetual CVD, indicating aggressive leverage buying is getting absorbed by spot sellers. This divergence elevates the risk of a cascading long liquidation squeeze unless spot demand rapidly reclaims the value area.",
+  "key_risk": "Cascading long liquidations in perpetual contracts triggered by failure to reclaim the 58,050 VAL.",
+  "rsi_label": "Bearish"
+}
