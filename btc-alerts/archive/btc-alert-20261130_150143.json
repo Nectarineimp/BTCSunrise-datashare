@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-11-30T15:01:43.068692+00:00",
+  "price": 59430.7,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 6.1252,
+  "perp_cvd": -276.279,
+  "divergence": 282.4042,
+  "poc": 59250.0,
+  "vah": 59350.0,
+  "val": 58950.0,
+  "daily_rsi": 30.51,
+  "rsi_delta": 4.34,
+  "provisional_rsi": 28.91,
+  "rsi_close_date_et": "2026-11-29",
+  "analysis": "Price has broken above VAH supported by net-positive spot CVD despite heavy perpetual short aggression, signaling a spot-driven expansion against aggressive derivative positioning. However, disproportionately high perpetual volume relative to spot leaves the breakout susceptible to sudden exhaustion if spot demand wanes.",
+  "key_risk": "Lack of spot CVD continuation leading to a failed breakout and rejection back inside the Value Area below 59350.0.",
+  "rsi_label": "Bearish"
+}
