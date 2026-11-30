@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-11-30T13:54:46.547028+00:00",
+  "price": 59334.28,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 1.4378,
+  "perp_cvd": -313.343,
+  "divergence": 314.7808,
+  "poc": 59600.0,
+  "vah": 59750.0,
+  "val": 59300.0,
+  "daily_rsi": 30.51,
+  "rsi_delta": 4.34,
+  "provisional_rsi": 28.73,
+  "rsi_close_date_et": "2026-11-29",
+  "analysis": "Aggressive derivative shorting has pushed price below the Value Area Low while spot buyers passively absorb supply. With oversold daily RSI metrics and low spot volume participation, the breakdown lacks structural spot conviction, elevating short-squeeze risk.",
+  "key_risk": "Failure of passive spot absorption triggering an accelerated liquidation cascade below 59,000 USD.",
+  "rsi_label": "Bearish"
+}
