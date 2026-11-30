@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-11-30T16:54:00.320027+00:00",
+  "price": 58749.9,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 10.2409,
+  "perp_cvd": -82.688,
+  "divergence": 92.9289,
+  "poc": 58750.0,
+  "vah": 59100.0,
+  "val": 58750.0,
+  "daily_rsi": 30.51,
+  "rsi_delta": 4.34,
+  "provisional_rsi": 27.69,
+  "rsi_close_date_et": "2026-11-29",
+  "analysis": "Spot CVD divergence of +10.24 BTC against heavy derivative selling (-82.69 BTC perp CVD) around the 58,750 POC indicates spot limit absorption of aggressive perp shorts. Deeply oversold daily RSI coupled with extreme perp volume dominance creates significant vulnerability for a violent short squeeze back into the value area.",
+  "key_risk": "Breakdown expansion below 58,750 confirmed by negative spot CVD delta.",
+  "rsi_label": "Bearish"
+}
