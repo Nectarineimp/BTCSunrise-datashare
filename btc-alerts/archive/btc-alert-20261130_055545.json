@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-11-30T05:55:45.870093+00:00",
+  "price": 60099.2,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 2.1555,
+  "perp_cvd": 39.78,
+  "divergence": -37.6245,
+  "poc": 60150.0,
+  "vah": 60200.0,
+  "val": 60100.0,
+  "daily_rsi": 30.51,
+  "rsi_delta": 4.34,
+  "provisional_rsi": 30.22,
+  "rsi_close_date_et": "2026-11-29",
+  "analysis": "Bitcoin trades below the Value Area Low of 60,100 despite heavy perpetual aggressive buying that lacks spot CVD confirmation. This pronounced derivative tilt without spot backing creates acute vulnerability to an inventory unwind and failure to reclaim value.",
+  "key_risk": "Cascading liquidation of overleveraged perpetual longs if price fails to reclaim VAL at 60,100.",
+  "rsi_label": "Bearish"
+}
