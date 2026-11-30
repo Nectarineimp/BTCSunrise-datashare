@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-11-30T07:34:25.380499+00:00",
+  "price": 59744.0,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -15.1392,
+  "perp_cvd": -238.63,
+  "divergence": 223.4908,
+  "poc": 60000.0,
+  "vah": 60100.0,
+  "val": 59800.0,
+  "daily_rsi": 30.51,
+  "rsi_delta": 4.34,
+  "provisional_rsi": 29.51,
+  "rsi_close_date_et": "2026-11-29",
+  "analysis": "Price has broken below the Value Area Low at 59,850 driven predominantly by aggressive perpetual shorting rather than spot distribution. The significant divergence between spot and perp CVD indicates leverage-led selling pressure, leaving the market vulnerable to a short squeeze back into the value area.",
+  "key_risk": "Potential short squeeze triggered by spot absorption of aggressive perpetual selling below VAL.",
+  "rsi_label": "Bearish"
+}
