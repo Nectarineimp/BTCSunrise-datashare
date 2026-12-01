@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-01T19:53:53.203623+00:00",
+  "price": 60665.49,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 101.8996,
+  "perp_cvd": -190.433,
+  "divergence": 292.3326,
+  "poc": 60750.0,
+  "vah": 60850.0,
+  "val": 60700.0,
+  "daily_rsi": 27.0,
+  "rsi_delta": -3.51,
+  "provisional_rsi": 36.6,
+  "rsi_close_date_et": "2026-11-30",
+  "analysis": "Spot accumulation (+101.9 BTC) absorbing aggressive perpetual shorting (-190.4 BTC) below Value Area Low indicates spot bidding at daily oversold extremes (RSI 27.0). Failure by derivative sellers to expand price downward elevates the risk of a leverage short squeeze back toward the Point of Control.",
+  "key_risk": "Perpetual order flow momentum overtopping passive spot absorption below 60,500",
+  "rsi_label": "Oversold"
+}
