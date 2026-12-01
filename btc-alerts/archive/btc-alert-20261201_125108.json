@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-01T12:51:08.249749+00:00",
+  "price": 61256.58,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -47.1254,
+  "perp_cvd": -209.61,
+  "divergence": 162.4846,
+  "poc": 61200.0,
+  "vah": 61250.0,
+  "val": 61150.0,
+  "daily_rsi": 27.0,
+  "rsi_delta": -3.51,
+  "provisional_rsi": 38.65,
+  "rsi_close_date_et": "2026-11-30",
+  "analysis": "Price is holding above VAH despite heavy derivative net selling, indicating passive spot absorption of aggressive perp short flow. With daily RSI deeply oversold, the market structure sets up a potential leverage squeeze if buyers defend VAH.",
+  "key_risk": "Failed breakout above VAH (61,250.0) leading to acceptance back inside value toward POC (61,200.0).",
+  "rsi_label": "Oversold"
+}
