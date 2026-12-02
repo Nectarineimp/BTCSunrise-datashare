@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-02T20:58:26.131579+00:00",
+  "price": 59649.0,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 113.7911,
+  "perp_cvd": -86.441,
+  "divergence": 200.2321,
+  "poc": 59700.0,
+  "vah": 59800.0,
+  "val": 59650.0,
+  "daily_rsi": 33.41,
+  "rsi_delta": 6.41,
+  "provisional_rsi": 33.06,
+  "rsi_close_date_et": "2026-12-01",
+  "analysis": "Spot buyers are actively absorbing aggressive derivative selling below the Value Area Low of 59,650, creating a significant 200 BTC spot-perp CVD divergence. With perps driving over 75% of total volume, any reclaim back into the value area risks triggering a sharp perp short squeeze.",
+  "key_risk": "Sustained price acceptance below 59,650 VAL causing spot CVD absorption to fail and initiating downside cascading liquidation.",
+  "rsi_label": "Bearish"
+}
