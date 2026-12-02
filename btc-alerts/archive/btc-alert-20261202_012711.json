@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-02T01:27:11.490691+00:00",
+  "price": 59712.5,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 165.3993,
+  "perp_cvd": 141.183,
+  "divergence": 24.2163,
+  "poc": 59700.0,
+  "vah": 59750.0,
+  "val": 59600.0,
+  "daily_rsi": 33.41,
+  "rsi_delta": 6.41,
+  "provisional_rsi": 33.19,
+  "rsi_close_date_et": "2026-12-01",
+  "analysis": "Spot CVD outstripping perpetual swaps indicates organic buying pressure driving price marginally above the Value Area High at 59,750. However, upside continuation remains constrained by the broader bearish daily RSI backdrop and thin clearance above resistance.",
+  "key_risk": "Failure to maintain acceptance above 59,750 VAH risk of a mean-reverting trap back into the Value Area toward POC at 59,700.",
+  "rsi_label": "Bearish"
+}
