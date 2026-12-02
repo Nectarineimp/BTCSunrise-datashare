@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-02T19:23:21.012182+00:00",
+  "price": 59703.7,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -19.8577,
+  "perp_cvd": -162.143,
+  "divergence": 142.2853,
+  "poc": 59400.0,
+  "vah": 59600.0,
+  "val": 59350.0,
+  "daily_rsi": 33.41,
+  "rsi_delta": 6.41,
+  "provisional_rsi": 33.17,
+  "rsi_close_date_et": "2026-12-01",
+  "analysis": "Price trades above VAH at 59,703 despite aggressive derivative market selling, indicating passive absorption of short order flow. A failure of perpetual shorts to push price lower leaves the market vulnerable to a short squeeze if 59,600 holds.",
+  "key_risk": "Acceptance back inside the Value Area below 59,600 triggering a fast mean-reversion move toward the POC at 59,400.",
+  "rsi_label": "Bearish"
+}
