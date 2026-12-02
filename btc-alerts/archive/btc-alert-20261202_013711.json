@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-02T01:37:11.529586+00:00",
+  "price": 59800.7,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 159.9514,
+  "perp_cvd": 285.272,
+  "divergence": -125.3206,
+  "poc": 59700.0,
+  "vah": 59800.0,
+  "val": 59600.0,
+  "daily_rsi": 33.41,
+  "rsi_delta": 6.41,
+  "provisional_rsi": 33.38,
+  "rsi_close_date_et": "2026-12-01",
+  "analysis": "Price has pushed above the Value Area High at 59,800, but market participation is heavily skewed toward derivatives with perp volume significantly outpacing spot volume. The negative CVD divergence indicates a leverage-led move that risks exhaustion unless spot buying accelerates to confirm acceptance outside the value area.",
+  "key_risk": "Failed breakout rejection back below VAH (59,800) triggering long position liquidations.",
+  "rsi_label": "Bearish"
+}
