@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-02T05:39:59.021710+00:00",
+  "price": 59970.0,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -148.6815,
+  "perp_cvd": -318.596,
+  "divergence": 169.9145,
+  "poc": 60050.0,
+  "vah": 60200.0,
+  "val": 60050.0,
+  "daily_rsi": 33.41,
+  "rsi_delta": 6.41,
+  "provisional_rsi": 34.06,
+  "rsi_close_date_et": "2026-12-01",
+  "analysis": "Bitcoin has broken below the Value Area Low (60,050) driven primarily by aggressive perpetual futures selling that outpaces spot volume by nearly 5 to 1. The heavy perp CVD delta relative to spot selling indicates potential short-side leverage exhaustion if passive spot absorption holds near 59,900.",
+  "key_risk": "Acceptance back inside the Value Area above 60,050 triggering a short squeeze against heavy perp positioning.",
+  "rsi_label": "Bearish"
+}
