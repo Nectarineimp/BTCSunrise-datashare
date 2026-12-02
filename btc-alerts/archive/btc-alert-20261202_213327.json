@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-02T21:33:27.341059+00:00",
+  "price": 59323.0,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 58.9284,
+  "perp_cvd": -372.781,
+  "divergence": 431.7094,
+  "poc": 59450.0,
+  "vah": 59650.0,
+  "val": 59350.0,
+  "daily_rsi": 33.06,
+  "rsi_delta": -0.35,
+  "provisional_rsi": 32.34,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "Perpetual markets exhibit heavy aggressive shorting below Value Area Low while spot CVD remains positive, indicating passive spot absorption. This significant spot-perp divergence creates substantial short squeeze risk if buyers reclaim the 59,350 VAL level.",
+  "key_risk": "Breakdown of spot passive absorption leading to market order exhaustion and continuation toward lower liquidity pools.",
+  "rsi_label": "Bearish"
+}
