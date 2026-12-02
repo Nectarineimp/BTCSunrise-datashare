@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-02T15:53:08.328086+00:00",
+  "price": 59558.0,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 133.1095,
+  "perp_cvd": -317.806,
+  "divergence": 450.9155,
+  "poc": 59400.0,
+  "vah": 59500.0,
+  "val": 59300.0,
+  "daily_rsi": 33.41,
+  "rsi_delta": 6.41,
+  "provisional_rsi": 32.87,
+  "rsi_close_date_et": "2026-12-01",
+  "analysis": "Spot buying is absorbing perpetual swap shorting pressure, driving price acceptance above the 59,500 VAH. Sustained upside expansion depends on spot CVD maintaining dominance over aggressive perp hedging flows.",
+  "key_risk": "Failure to maintain acceptance above 59,500 VAH, risking a look-above-and-fail rotation back toward the 59,400 POC.",
+  "rsi_label": "Bearish"
+}
