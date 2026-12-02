@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-02T18:29:45.308534+00:00",
+  "price": 59439.66,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 32.4542,
+  "perp_cvd": -115.368,
+  "divergence": 147.8222,
+  "poc": 59500.0,
+  "vah": 59600.0,
+  "val": 59450.0,
+  "daily_rsi": 33.41,
+  "rsi_delta": 6.41,
+  "provisional_rsi": 32.63,
+  "rsi_close_date_et": "2026-12-01",
+  "analysis": "Heavy aggressive derivative selling is driving price below Value Area Low, but positive spot CVD indicates active spot absorption of the perp pressure. The pronounced spot-perp CVD divergence creates a high probability of a leverage squeeze back into the value area once aggressive shorting exhausts.",
+  "key_risk": "Failure of spot absorption leading to sustained acceptance below VAL ($59,450) and downside continuation.",
+  "rsi_label": "Bearish"
+}
