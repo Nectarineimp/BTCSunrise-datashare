@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-02T10:47:58.102626+00:00",
+  "price": 59594.3,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 68.1532,
+  "perp_cvd": -481.269,
+  "divergence": 549.4222,
+  "poc": 59600.0,
+  "vah": 59700.0,
+  "val": 59600.0,
+  "daily_rsi": 33.41,
+  "rsi_delta": 6.41,
+  "provisional_rsi": 32.94,
+  "rsi_close_date_et": "2026-12-01",
+  "analysis": "Spot CVD absorption of +66.9 BTC against aggressive perpetual shorting of -462.5 BTC has pushed price just below the Value Area Low of $59,600. This heavy leverage-driven sell pressure creates downside exhaustion risk, rendering the market prone to a short squeeze back into value if spot support holds.",
+  "key_risk": "Breakdown of spot absorption leading to cascading perp liquidation triggers below $59,500.",
+  "rsi_label": "Bearish"
+}
