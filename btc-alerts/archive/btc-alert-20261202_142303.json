@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-02T14:23:03.690877+00:00",
+  "price": 59420.6,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 276.9357,
+  "perp_cvd": -524.936,
+  "divergence": 801.8717,
+  "poc": 59850.0,
+  "vah": 60050.0,
+  "val": 59700.0,
+  "daily_rsi": 33.41,
+  "rsi_delta": 6.41,
+  "provisional_rsi": 32.59,
+  "rsi_close_date_et": "2026-12-01",
+  "analysis": "Price is auctioning below the Value Area Low at $59,700 under heavy perpetual market selling, but positive spot CVD reveals active spot absorption. This pronounced spot-perp delta divergence increases short-seller exhaustion risk, favoring a Mean-reversion squeeze if $59,700 is reclaimed.",
+  "key_risk": "Spot absorption failure leading to breakdown continuation below $59,400.",
+  "rsi_label": "Bearish"
+}
