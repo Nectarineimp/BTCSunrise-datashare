@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-02T09:21:21.325503+00:00",
+  "price": 59899.6,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 0.9713,
+  "perp_cvd": -27.768,
+  "divergence": 28.7393,
+  "poc": 59950.0,
+  "vah": 60100.0,
+  "val": 59900.0,
+  "daily_rsi": 33.41,
+  "rsi_delta": 6.41,
+  "provisional_rsi": 33.76,
+  "rsi_close_date_et": "2026-12-01",
+  "analysis": "Aggressive derivative shorting is driving price below VAL while spot CVD remains positive, signaling spot absorption of perpetual sell flow. This stark divergence creates high short-squeeze potential if price reclaims the 59,900 value area low.",
+  "key_risk": "Failure of spot absorption to sustain price leading to cascading liquidations below VAL.",
+  "rsi_label": "Bearish"
+}
