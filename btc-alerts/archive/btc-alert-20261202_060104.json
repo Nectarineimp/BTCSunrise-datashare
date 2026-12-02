@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-02T06:01:04.251010+00:00",
+  "price": 59888.44,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -155.1865,
+  "perp_cvd": -294.077,
+  "divergence": 138.8905,
+  "poc": 60050.0,
+  "vah": 60200.0,
+  "val": 59900.0,
+  "daily_rsi": 33.41,
+  "rsi_delta": 6.41,
+  "provisional_rsi": 33.72,
+  "rsi_close_date_et": "2026-12-01",
+  "analysis": "Price has broken below the Value Area Low ($59,900) driven by aggressive perp-dominated net selling. The heavy derivative volume relative to spot leaves the market vulnerable to a sudden short-squeeze back into the Value Area.",
+  "key_risk": "Perp short exhaustion leading to a mean-reversion squeeze above VAL at $59,900.",
+  "rsi_label": "Bearish"
+}
