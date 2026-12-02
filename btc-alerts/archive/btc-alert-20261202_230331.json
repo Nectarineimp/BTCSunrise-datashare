@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-02T23:03:31.010504+00:00",
+  "price": 59117.31,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 46.3782,
+  "perp_cvd": -129.876,
+  "divergence": 176.2542,
+  "poc": 59250.0,
+  "vah": 59400.0,
+  "val": 59200.0,
+  "daily_rsi": 33.06,
+  "rsi_delta": -0.35,
+  "provisional_rsi": 31.9,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "Price is trading below the Value Area Low as passive spot buying absorbs aggressive derivative market selling. A reclaim of the $59,200 VAL could trigger a short squeeze given the sharp spot to perp CVD divergence.",
+  "key_risk": "Spot bid exhaustion allowing price to break lower without reclaiming the $59,200 Value Area Low.",
+  "rsi_label": "Bearish"
+}
