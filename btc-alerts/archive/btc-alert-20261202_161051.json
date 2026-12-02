@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-02T16:10:51.569490+00:00",
+  "price": 59650.2,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 128.7262,
+  "perp_cvd": 83.795,
+  "divergence": 44.9312,
+  "poc": 59400.0,
+  "vah": 59650.0,
+  "val": 59300.0,
+  "daily_rsi": 33.41,
+  "rsi_delta": 6.41,
+  "provisional_rsi": 33.06,
+  "rsi_close_date_et": "2026-12-01",
+  "analysis": "Spot CVD is actively leading perpetual order flow as price tests acceptance above the 60-minute Value Area High of $59,650. While intraday microstructure reflects strong spot-driven conviction, broader upside momentum remains structurally constrained by higher-timeframe bearish RSI conditions.",
+  "key_risk": "Rejection back below VAH ($59,650) leading to a rapid mean-reversion sweep down to the POC ($59,400).",
+  "rsi_label": "Bearish"
+}
