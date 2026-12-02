@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-02T00:20:25.456116+00:00",
+  "price": 59699.8,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 2.1331,
+  "perp_cvd": -13.038,
+  "divergence": 15.1711,
+  "poc": 59700.0,
+  "vah": 59800.0,
+  "val": 59700.0,
+  "daily_rsi": 33.41,
+  "rsi_delta": 6.41,
+  "provisional_rsi": 33.16,
+  "rsi_close_date_et": "2026-12-01",
+  "analysis": "Spot absorption is countering aggressive perpetual short-selling at the 59,700 Value Area Low, creating significant squeeze potential. Market bias favors a rebound into the Value Area provided spot buyers continue absorbing perp flow above support.",
+  "key_risk": "Perpetual aggressive selling overwhelming spot absorption leading to sustained price acceptance below 59,700 VAL.",
+  "rsi_label": "Bearish"
+}
