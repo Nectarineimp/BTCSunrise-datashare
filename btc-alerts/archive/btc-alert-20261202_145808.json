@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-02T14:58:08.213134+00:00",
+  "price": 59794.5,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 171.7458,
+  "perp_cvd": 120.82,
+  "divergence": 50.9258,
+  "poc": 59400.0,
+  "vah": 59750.0,
+  "val": 59350.0,
+  "daily_rsi": 33.41,
+  "rsi_delta": 6.41,
+  "provisional_rsi": 33.36,
+  "rsi_close_date_et": "2026-12-01",
+  "analysis": "Spot CVD outpaces perpetual delta as price breaks above the Value Area High at 59,750, signaling spot-driven directional momentum. However, macro headwinds remain present as the daily RSI stays in bearish territory, requiring sustained acceptance above VAH for continuation.",
+  "key_risk": "Failure to maintain acceptance above VAH at 59,750 leading to a sharp rotation back toward POC at 59,400.",
+  "rsi_label": "Bearish"
+}
