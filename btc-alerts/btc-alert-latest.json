@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-02T11:06:23.073289+00:00",
-  "price": 59779.0,
+  "timestamp": "2026-12-02T11:12:58.342691+00:00",
+  "price": 59777.5,
   "regime": "Spot-Led Expansion",
-  "spot_cvd": 139.1526,
-  "perp_cvd": -292.265,
-  "divergence": 431.4176,
+  "spot_cvd": 139.294,
+  "perp_cvd": -86.428,
+  "divergence": 225.722,
   "poc": 59600.0,
   "vah": 59700.0,
   "val": 59550.0,
@@ -12,7 +12,7 @@
   "rsi_delta": 6.41,
   "provisional_rsi": 33.33,
   "rsi_close_date_et": "2026-12-01",
-  "analysis": "Spot accumulation is actively absorbing aggressive perp shorting, driving price acceptance above the 59,700 Value Area High. This spot-led divergence indicates constructive momentum, though low relative spot volume requires confirmation of sustained acceptance outside value.",
-  "key_risk": "Failure to hold above the 59,700 VAH leading to a sharp mean-reversion drop back toward the 59,600 POC.",
+  "analysis": "Spot CVD is actively driving price above VAH at 59,700, absorbing aggressive perp short flow. Continued acceptance above the value area favors upside continuation, though broader momentum remains constrained by a bearish higher-timeframe RSI.",
+  "key_risk": "Loss of VAH acceptance at 59,700 triggering a mean-reversion move back inside the value area toward POC at 59,600.",
   "rsi_label": "Bearish"
 }
