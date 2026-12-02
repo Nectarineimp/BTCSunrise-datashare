@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-02T23:00:23.383547+00:00",
+  "price": 59149.9,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 48.5344,
+  "perp_cvd": -105.625,
+  "divergence": 154.1594,
+  "poc": 59250.0,
+  "vah": 59350.0,
+  "val": 59150.0,
+  "daily_rsi": 33.06,
+  "rsi_delta": -0.35,
+  "provisional_rsi": 31.97,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "Spot buyers are absorbing aggressive perpetual swap selling below the Value Area Low of $59,150, creating a distinct spot-perp CVD divergence. Continued perp shorting into passive spot bids increases the probability of a squeeze back into the value area unless spot absorption fails.",
+  "key_risk": "Sustained acceptance below $59,150 VAL leading to spot bid depletion and forced liquidation cascades.",
+  "rsi_label": "Bearish"
+}
