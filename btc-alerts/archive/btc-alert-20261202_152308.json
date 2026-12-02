@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-02T15:23:08.260093+00:00",
+  "price": 59317.3,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 177.2143,
+  "perp_cvd": 13.356,
+  "divergence": 163.8583,
+  "poc": 59400.0,
+  "vah": 59700.0,
+  "val": 59350.0,
+  "daily_rsi": 33.41,
+  "rsi_delta": 6.41,
+  "provisional_rsi": 32.38,
+  "rsi_close_date_et": "2026-12-01",
+  "analysis": "Price is currently trading below the Value Area Low ($59,350) driven by derivative short positioning, but positive spot CVD (+178.15 BTC) indicates underlying passive absorption. This spot-to-perp CVD divergence creates potential for a short-side liquidity squeeze if price re-enters the value area.",
+  "key_risk": "Breakdown of spot absorption leading to a cascade of derivative liquidations below local support.",
+  "rsi_label": "Bearish"
+}
