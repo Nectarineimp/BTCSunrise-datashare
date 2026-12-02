@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-02T01:54:14.368025+00:00",
+  "price": 59656.2,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 36.7066,
+  "perp_cvd": 104.775,
+  "divergence": -68.0684,
+  "poc": 59750.0,
+  "vah": 59850.0,
+  "val": 59700.0,
+  "daily_rsi": 33.41,
+  "rsi_delta": 6.41,
+  "provisional_rsi": 33.07,
+  "rsi_close_date_et": "2026-12-01",
+  "analysis": "Price acceptance below the Value Area Low despite positive perpetual CVD indicates aggressive leverage buying being absorbed by passive spot sellers. Without spot CVD expansion to reclaim $59,700, trapped derivative longs face elevated liquidation risk.",
+  "key_risk": "Failure to reclaim VAL ($59,700) leading to perpetual long liquidations.",
+  "rsi_label": "Bearish"
+}
