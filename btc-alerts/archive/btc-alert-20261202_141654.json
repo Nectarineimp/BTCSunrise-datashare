@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-02T14:16:54.375328+00:00",
+  "price": 59276.1,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 294.6288,
+  "perp_cvd": -523.855,
+  "divergence": 818.4838,
+  "poc": 59900.0,
+  "vah": 60000.0,
+  "val": 59700.0,
+  "daily_rsi": 33.41,
+  "rsi_delta": 6.41,
+  "provisional_rsi": 32.3,
+  "rsi_close_date_et": "2026-12-01",
+  "analysis": "Price trades below VAL as aggressive perpetual selling is absorbed by spot bid flow, creating a strong delta divergence. This setup indicates potential perp seller exhaustion and heightened short-squeeze risk upon a reclaim of 59,700 VAL.",
+  "key_risk": "Acceptance and acceleration below VAL driven by heavy perp order flow overriding spot absorption.",
+  "rsi_label": "Bearish"
+}
