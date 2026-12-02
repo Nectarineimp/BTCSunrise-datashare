@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-02T16:48:08.520055+00:00",
+  "price": 59754.3,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 149.9501,
+  "perp_cvd": 124.006,
+  "divergence": 25.9441,
+  "poc": 59550.0,
+  "vah": 59750.0,
+  "val": 59550.0,
+  "daily_rsi": 33.41,
+  "rsi_delta": 6.41,
+  "provisional_rsi": 33.28,
+  "rsi_close_date_et": "2026-12-01",
+  "analysis": "Spot buying is currently outpacing perpetual flow as price pushes marginally above the Value Area High at 59,750. However, absolute spot volume remains low relative to perpetual turnover, keeping the breakout vulnerable to momentum exhaustion in a broader bearish daily regime.",
+  "key_risk": "Failure to sustain acceptance above 59,750 VAH, risking a quick mean-reversion back to the POC at 59,550.",
+  "rsi_label": "Bearish"
+}
