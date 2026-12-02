@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-02T09:52:56.032737+00:00",
+  "price": 59711.25,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -35.2487,
+  "perp_cvd": -474.121,
+  "divergence": 438.8723,
+  "poc": 59950.0,
+  "vah": 60050.0,
+  "val": 59750.0,
+  "daily_rsi": 33.41,
+  "rsi_delta": 6.41,
+  "provisional_rsi": 33.19,
+  "rsi_close_date_et": "2026-12-01",
+  "analysis": "Price has accepted below the Value Area Low of 59,750 driven primarily by aggressive derivative selling rather than spot market distribution. The significant CVD divergence indicates potential short-side exhaustion risk if spot passive absorption holds.",
+  "key_risk": "Derivative short-side overcrowding triggering a squeeze back inside the value area above 59,750.",
+  "rsi_label": "Bearish"
+}
