@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-02T17:30:35.999349+00:00",
+  "price": 59399.9,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 183.66,
+  "perp_cvd": -178.099,
+  "divergence": 361.759,
+  "poc": 59550.0,
+  "vah": 59800.0,
+  "val": 59400.0,
+  "daily_rsi": 33.41,
+  "rsi_delta": 6.41,
+  "provisional_rsi": 32.54,
+  "rsi_close_date_et": "2026-12-01",
+  "analysis": "Perpetual swaps are aggressively driving price below the Value Area Low while spot buyers absorb derivative selling pressure. This prominent positive CVD divergence outside of value increases the probability of perp seller exhaustion and a snap-back toward the Point of Control.",
+  "key_risk": "Sustained acceptance below Value Area Low (59,400) accompanied by a sudden exhaustion of spot CVD absorption.",
+  "rsi_label": "Bearish"
+}
