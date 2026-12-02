@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-02T19:11:18.774298+00:00",
+  "price": 59581.8,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 27.2016,
+  "perp_cvd": -86.98,
+  "divergence": 114.1816,
+  "poc": 59400.0,
+  "vah": 59550.0,
+  "val": 59350.0,
+  "daily_rsi": 33.41,
+  "rsi_delta": 6.41,
+  "provisional_rsi": 32.92,
+  "rsi_close_date_et": "2026-12-01",
+  "analysis": "Spot aggressive buying is driving price acceptance above VAH ($59,550) despite heavy perpetual swap shorting. The positive spot-to-perp CVD divergence indicates passive limit absorption and a constructive spot-led upside bias.",
+  "key_risk": "Perp CVD aggressive selling overwhelming spot bids and forcing a failed auction back inside the Value Area below $59,550.",
+  "rsi_label": "Bearish"
+}
