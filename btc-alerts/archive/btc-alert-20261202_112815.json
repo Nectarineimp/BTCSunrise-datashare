@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-02T11:28:15.912806+00:00",
+  "price": 59805.9,
+  "regime": "Absorption at Resistance",
+  "spot_cvd": 162.4846,
+  "perp_cvd": -196.075,
+  "divergence": 358.5596,
+  "poc": 59600.0,
+  "vah": 59800.0,
+  "val": 59550.0,
+  "daily_rsi": 33.41,
+  "rsi_delta": 6.41,
+  "provisional_rsi": 33.39,
+  "rsi_close_date_et": "2026-12-01",
+  "analysis": "Spot CVD absorption of aggressive derivative shorting is driving price marginally above the $59,800 VAH. Continued spot conviction is required to prevent a mean-reverting rejection back toward the $59,600 POC.",
+  "key_risk": "Lack of spot follow-through leading to rejection at VAH and acceptance back inside the Value Area.",
+  "rsi_label": "Bearish"
+}
