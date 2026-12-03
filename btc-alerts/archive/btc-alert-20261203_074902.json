@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T07:49:02.493675+00:00",
+  "price": 55967.2,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 58.0727,
+  "perp_cvd": 152.864,
+  "divergence": -94.7913,
+  "poc": 56250.0,
+  "vah": 57100.0,
+  "val": 55900.0,
+  "daily_rsi": 33.06,
+  "rsi_delta": -0.35,
+  "provisional_rsi": 26.44,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "Price has broken below the Value Area Low at 56,000 with perp volume overwhelmingly dominating spot activity by a 7:1 ratio. Aggressive perpetual long buying is failing to lift price, indicating heavy passive spot absorption and elevated risk of a long liquidation cascade.",
+  "key_risk": "Cascade of trapped perpetual long liquidations upon failure to swiftly reclaim Value Area Low (56,000.0).",
+  "rsi_label": "Bearish"
+}
