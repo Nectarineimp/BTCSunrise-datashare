@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T23:15:26.728443+00:00",
+  "price": 53590.8,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 162.5777,
+  "perp_cvd": -93.851,
+  "divergence": 256.4287,
+  "poc": 53900.0,
+  "vah": 54300.0,
+  "val": 53700.0,
+  "daily_rsi": 23.67,
+  "rsi_delta": -10.58,
+  "provisional_rsi": 27.27,
+  "rsi_close_date_et": "2026-12-03",
+  "analysis": "Price trades below Value Area Low despite positive spot CVD, indicating institutional spot absorption of aggressive derivative selling. Reclaiming 53,700 could trigger a short squeeze toward the 53,900 POC, though persistent perp selling poses ongoing downside risk.",
+  "key_risk": "Inability to reclaim VAL at 53,700 leading to spot absorption failure and accelerated perpetual liquidation cascades.",
+  "rsi_label": "Oversold"
+}
