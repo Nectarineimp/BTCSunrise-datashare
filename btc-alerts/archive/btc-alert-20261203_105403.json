@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T10:54:03.202616+00:00",
+  "price": 52859.9,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -73.0205,
+  "perp_cvd": -349.522,
+  "divergence": 276.5015,
+  "poc": 52900.0,
+  "vah": 53750.0,
+  "val": 52800.0,
+  "daily_rsi": 33.06,
+  "rsi_delta": -0.35,
+  "provisional_rsi": 22.62,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "Bitcoin has broken below the Value Area Low at 52,850 driven by aggressive perpetual market selling that far outpaces spot volume. High derivative dominance combined with an oversold provisional RSI of 22.61 highlights elevated risk of localized short exhaustion.",
+  "key_risk": "Aggressive short absorption near low-liquidity tails triggering a sharp mean-reversion short squeeze back into the value area.",
+  "rsi_label": "Bearish"
+}
