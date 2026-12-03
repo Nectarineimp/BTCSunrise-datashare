@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-03T17:31:54.223659+00:00",
-  "price": 53777.9,
+  "timestamp": "2026-12-03T17:36:54.252305+00:00",
+  "price": 53779.6,
   "regime": "Leverage Squeeze / Exhaustion Risk",
-  "spot_cvd": -43.3941,
-  "perp_cvd": -84.39,
-  "divergence": 40.9959,
+  "spot_cvd": -39.461,
+  "perp_cvd": -163.412,
+  "divergence": 123.951,
   "poc": 53900.0,
   "vah": 54350.0,
   "val": 53850.0,
@@ -12,7 +12,7 @@
   "rsi_delta": -1.75,
   "provisional_rsi": 25.02,
   "rsi_close_date_et": "2026-12-02",
-  "analysis": "Aggressive perpetual swap selling dominates order flow, pushing price below the Value Area Low at $53,850. With spot volume significantly lagging perp activity and daily RSI entering oversold territory, the breakdown risks leverage exhaustion and a sharp mean-reversion move.",
-  "key_risk": "Perpetual short-squeeze risk triggered by leverage exhaustion outside the value area.",
+  "analysis": "Price testing liquidity below VAL at $53,779.60. Delta volume lacks high-conviction institutional participation.",
+  "key_risk": "Mean-reversion trap back toward Value Area POC ($53,900.00).",
   "rsi_label": "Bearish"
 }
