@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-03T00:58:44.509225+00:00",
-  "price": 59250.33,
-  "regime": "Absorption at Resistance",
-  "spot_cvd": 339.443,
-  "perp_cvd": 305.585,
-  "divergence": 33.858,
+  "timestamp": "2026-12-03T01:01:50.610654+00:00",
+  "price": 59250.32,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 442.3046,
+  "perp_cvd": 291.355,
+  "divergence": 150.9496,
   "poc": 59200.0,
   "vah": 59250.0,
   "val": 59050.0,
@@ -12,7 +12,7 @@
   "rsi_delta": -0.35,
   "provisional_rsi": 32.18,
   "rsi_close_date_et": "2026-12-02",
-  "analysis": "Price is testing the Value Area High at $59,250 driven by modest spot-led net buying, though aggregate volume remains heavily skewed toward derivatives. Failure to clear and accept above VAH risks a swift rotation back toward the $59,200 POC given the overarching bearish daily RSI regime.",
-  "key_risk": "False breakout above VAH resulting in immediate rejection and mean reversion to the $59,200 POC.",
+  "analysis": "Spot CVD outpaces perpetual delta as price breaches Value Area High, signaling genuine spot-driven upside initiative. Broader daily momentum remains bearish, requiring sustained volume acceptance above 59,250 to avoid a fakeout.",
+  "key_risk": "Rejection at VAH leading to a mean-reverting rotation back inside the value area toward POC at 59,200.",
   "rsi_label": "Bearish"
 }
