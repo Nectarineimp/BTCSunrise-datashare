@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T12:51:26.947352+00:00",
+  "price": 51298.63,
+  "regime": "Consolidation",
+  "spot_cvd": 0.0371,
+  "perp_cvd": 0.0,
+  "divergence": 0.0371,
+  "poc": 51250.0,
+  "vah": 51300.0,
+  "val": 51250.0,
+  "daily_rsi": 34.25,
+  "rsi_delta": -1.75,
+  "provisional_rsi": 22.47,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "",
+  "key_risk": "",
+  "rsi_label": "Bearish"
+}
