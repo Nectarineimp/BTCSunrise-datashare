@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T02:25:49.962101+00:00",
+  "price": 59349.9,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 54.8064,
+  "perp_cvd": 239.566,
+  "divergence": -184.7596,
+  "poc": 59350.0,
+  "vah": 59550.0,
+  "val": 59350.0,
+  "daily_rsi": 33.06,
+  "rsi_delta": -0.35,
+  "provisional_rsi": 32.4,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "Price trading slightly below Value Area Low with derivative buying significantly outpacing weak spot volume indicates leverage-driven aggression lacking real spot confirmation. Passive spot absorption near the POC risks triggering a cascading long liquidation squeeze if value area reclamation fails.",
+  "key_risk": "Failure to reclaim VAL at 59350 amidst aggressive derivative buying risks triggering a long liquidation squeeze.",
+  "rsi_label": "Bearish"
+}
