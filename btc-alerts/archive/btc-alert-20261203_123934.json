@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T12:39:34.962524+00:00",
+  "price": 51559.07,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": -68.87,
+  "perp_cvd": -0.22,
+  "divergence": -68.65,
+  "poc": 52900.0,
+  "vah": 53050.0,
+  "val": 52500.0,
+  "daily_rsi": 33.06,
+  "rsi_delta": -0.35,
+  "provisional_rsi": 21.32,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "Aggressive spot selling has driven price cleanly below the Value Area Low at 52,500, indicating strong downward momentum led by spot order flow. Passive derivative positioning and a deeply oversold provisional RSI suggest potential short-term seller exhaustion despite the clear breakdown.",
+  "key_risk": "Oversold RSI condition (provisional 21.32) risking a sharp short-squeeze mean reversion back toward the Value Area Low.",
+  "rsi_label": "Bearish"
+}
