@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T18:41:54.483963+00:00",
+  "price": 51703.99,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -99.6315,
+  "perp_cvd": -392.348,
+  "divergence": 292.7165,
+  "poc": 53200.0,
+  "vah": 53750.0,
+  "val": 52850.0,
+  "daily_rsi": 34.25,
+  "rsi_delta": -1.75,
+  "provisional_rsi": 22.85,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "Aggressive derivative shorting has pushed price below the Value Area Low of $52,850 while spot selling remains comparatively muted. The extreme negative provisional RSI combined with perp volume dominance signals downside exhaustion risk and potential for a sharp short squeeze.",
+  "key_risk": "Leverage exhaustion triggering a sharp short squeeze back into the Value Area above $52,850.",
+  "rsi_label": "Bearish"
+}
