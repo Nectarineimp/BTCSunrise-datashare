@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T13:19:31.224690+00:00",
+  "price": 52246.98,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -278.8501,
+  "perp_cvd": 130.066,
+  "divergence": -408.9161,
+  "poc": 51000.0,
+  "vah": 51500.0,
+  "val": 50850.0,
+  "daily_rsi": 34.25,
+  "rsi_delta": -1.75,
+  "provisional_rsi": 23.38,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "Price trades above VAH driven primarily by aggressive derivative buying while spot market participants distribute into the advance. The prominent negative spot-perp CVD divergence indicates potential buyer exhaustion and a risk of mean reversion back into value.",
+  "key_risk": "Lack of spot buying support leading to perp long liquidation below VAH at 51,500.",
+  "rsi_label": "Bearish"
+}
