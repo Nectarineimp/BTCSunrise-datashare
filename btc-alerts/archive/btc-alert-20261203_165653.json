@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T16:56:53.162724+00:00",
+  "price": 54160.1,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -0.5035,
+  "perp_cvd": -52.045,
+  "divergence": 51.5415,
+  "poc": 54550.0,
+  "vah": 54600.0,
+  "val": 54200.0,
+  "daily_rsi": 34.25,
+  "rsi_delta": -1.75,
+  "provisional_rsi": 25.47,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "Aggressive perpetual shorting is pushing price below Value Area Low at $54,200 while spot CVD remains relatively neutral. The severe perp-to-spot CVD divergence combined with oversold RSI signals potential downside exhaustion and short squeeze risk.",
+  "key_risk": "Perpetual short over-extension triggering a sharp squeeze back inside the Value Area.",
+  "rsi_label": "Bearish"
+}
