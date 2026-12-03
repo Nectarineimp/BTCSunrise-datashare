@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T08:34:49.690669+00:00",
+  "price": 56099.5,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 99.7211,
+  "perp_cvd": 81.431,
+  "divergence": 18.29,
+  "poc": 56100.0,
+  "vah": 56400.0,
+  "val": 56100.0,
+  "daily_rsi": 33.06,
+  "rsi_delta": -0.35,
+  "provisional_rsi": 26.63,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "Spot CVD outpaces perpetual CVD below the Value Area Low, signaling spot absorption into oversold conditions. High perpetual volume dominance alongside a 26.63 provisional RSI elevates the risk of a leverage short squeeze if 56,100 is reclaimed.",
+  "key_risk": "Sustained acceptance below the 56,100 Value Area Low invalidating spot absorption.",
+  "rsi_label": "Bearish"
+}
