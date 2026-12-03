@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T21:27:00.516321+00:00",
+  "price": 53838.6,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 44.9963,
+  "perp_cvd": 68.249,
+  "divergence": -23.2527,
+  "poc": 52500.0,
+  "vah": 53700.0,
+  "val": 52250.0,
+  "daily_rsi": 23.67,
+  "rsi_delta": -10.58,
+  "provisional_rsi": 28.06,
+  "rsi_close_date_et": "2026-12-03",
+  "analysis": "Price has extended above the Value Area High at $53,700, but momentum is heavily reliant on perpetual leverage rather than spot volume. The significant negative CVD divergence signals low spot conviction, leaving the breakout vulnerable to an exhaustion reversal.",
+  "key_risk": "Long liquidation unwind causing a breakdown back below the $53,700 Value Area High.",
+  "rsi_label": "Oversold"
+}
