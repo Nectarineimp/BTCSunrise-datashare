@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T16:11:53.076523+00:00",
+  "price": 54537.0,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 157.3925,
+  "perp_cvd": 646.704,
+  "divergence": -489.3115,
+  "poc": 53700.0,
+  "vah": 54100.0,
+  "val": 53400.0,
+  "daily_rsi": 34.25,
+  "rsi_delta": -1.75,
+  "provisional_rsi": 25.92,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "Price is currently pushing above the Value Area High, but order flow reveals this move is overwhelmingly driven by perpetual swaps rather than spot demand. Without spot cumulative volume delta confirmation, this derivative-led expansion remains highly vulnerable to exhaustion and mean reversion back toward the Point of Control.",
+  "key_risk": "Lack of spot CVD participation causing an aggressive leverage unwind below VAH at 54100.",
+  "rsi_label": "Bearish"
+}
