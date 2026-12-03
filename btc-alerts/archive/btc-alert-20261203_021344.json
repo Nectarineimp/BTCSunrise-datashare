@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T02:13:44.892081+00:00",
+  "price": 59537.6,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 137.0645,
+  "perp_cvd": 394.864,
+  "divergence": -257.7995,
+  "poc": 59350.0,
+  "vah": 59550.0,
+  "val": 59300.0,
+  "daily_rsi": 33.06,
+  "rsi_delta": -0.35,
+  "provisional_rsi": 32.81,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "Price has accepted temporarily above VAH driven predominantly by derivative aggressive buying while spot volume delta significantly lags. Without spot CVD confirmation in a macro bearish RSI regime, the current breakout carries high risk of leverage exhaustion and mean reversion back into the Value Area.",
+  "key_risk": "Derivative long liquidation cascade triggering a sharp rejection back below the 59550 VAH level.",
+  "rsi_label": "Bearish"
+}
