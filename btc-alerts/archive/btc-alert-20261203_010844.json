@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T01:08:44.539771+00:00",
+  "price": 59300.55,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 412.8327,
+  "perp_cvd": 251.086,
+  "divergence": 161.7467,
+  "poc": 59200.0,
+  "vah": 59300.0,
+  "val": 59150.0,
+  "daily_rsi": 33.06,
+  "rsi_delta": -0.35,
+  "provisional_rsi": 32.29,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "Price has accepted above the 59,300 VAH driven by spot CVD outrunning perpetual swap delta. Intraday order flow demonstrates strong spot-driven initiative buying despite higher-timeframe bearish RSI alignment.",
+  "key_risk": "A fast rejection back inside the Value Area below 59,300 triggering mean reversion to POC at 59,200.",
+  "rsi_label": "Bearish"
+}
