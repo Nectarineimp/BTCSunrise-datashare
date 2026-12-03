@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T03:31:51.739688+00:00",
+  "price": 59299.99,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -26.7525,
+  "perp_cvd": -118.3,
+  "divergence": 91.5475,
+  "poc": 59300.0,
+  "vah": 59450.0,
+  "val": 59300.0,
+  "daily_rsi": 33.06,
+  "rsi_delta": -0.35,
+  "provisional_rsi": 32.29,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "Aggressive perpetual market sells are driving price marginally below the Value Area Low while spot CVD remains relatively muted. This strong negative perp CVD divergence indicates potential short seller exhaustion near key volume support.",
+  "key_risk": "Sustained spot market sell-side acceptance below the 59300 VAL confirming a breakdown.",
+  "rsi_label": "Bearish"
+}
