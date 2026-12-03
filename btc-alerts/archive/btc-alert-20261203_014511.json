@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T01:45:11.474811+00:00",
+  "price": 59520.4,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 336.7882,
+  "perp_cvd": 422.195,
+  "divergence": -85.4068,
+  "poc": 59350.0,
+  "vah": 59400.0,
+  "val": 59200.0,
+  "daily_rsi": 33.06,
+  "rsi_delta": -0.35,
+  "provisional_rsi": 32.77,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "Price has broken out above VAH at 59,400 driven primarily by perpetual market buyers outpacing spot volume. While positive CVD across both venues supports local upside momentum, reliance on leverage expansion within a macro bearish daily context heightens mean-reversion risk.",
+  "key_risk": "Failure to maintain acceptance above VAH (59,400), exposing the market to long liquidations back toward the POC at 59,350.",
+  "rsi_label": "Bearish"
+}
