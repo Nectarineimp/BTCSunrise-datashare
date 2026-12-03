@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T17:50:43.209265+00:00",
+  "price": 53487.4,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -37.8047,
+  "perp_cvd": -408.856,
+  "divergence": 371.0513,
+  "poc": 53650.0,
+  "vah": 54150.0,
+  "val": 53550.0,
+  "daily_rsi": 34.25,
+  "rsi_delta": -1.75,
+  "provisional_rsi": 24.69,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "Aggressive derivative selling has pushed price below the Value Area Low while spot CVD remains relatively muted. This structural perp-led divergence increases the risk of seller exhaustion and a potential leverage squeeze.",
+  "key_risk": "Spot CVD deterioration validating the perp-driven breakdown below VAL.",
+  "rsi_label": "Bearish"
+}
