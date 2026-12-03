@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T20:26:59.972622+00:00",
+  "price": 53284.3,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -49.4579,
+  "perp_cvd": -199.232,
+  "divergence": 149.7741,
+  "poc": 51400.0,
+  "vah": 51750.0,
+  "val": 51200.0,
+  "daily_rsi": 34.25,
+  "rsi_delta": -1.75,
+  "provisional_rsi": 24.47,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "Price trades significantly extended above the Value Area High despite negative taker CVD across both spot and derivative markets. This pronounced delta divergence signals aggressive short absorption, raising the risk of rapid exhaustion if passive spot limit bids degrade.",
+  "key_risk": "Failure to sustain passive bid absorption above VAH (51750.0), risking a sharp mean-reversion move toward the POC at 51400.0.",
+  "rsi_label": "Bearish"
+}
