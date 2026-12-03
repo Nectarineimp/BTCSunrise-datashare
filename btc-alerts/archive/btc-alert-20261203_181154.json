@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T18:11:54.429595+00:00",
+  "price": 53215.8,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -49.6018,
+  "perp_cvd": -438.847,
+  "divergence": 389.2452,
+  "poc": 53650.0,
+  "vah": 54250.0,
+  "val": 53550.0,
+  "daily_rsi": 34.25,
+  "rsi_delta": -1.75,
+  "provisional_rsi": 24.39,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "Aggressive perpetual market selling has driven price below the Value Area Low while spot CVD remains relatively passive. This perp-dominated breakdown into oversold conditions heightens the risk of a leverage squeeze back into value.",
+  "key_risk": "Cascade of short liquidations triggering a sharp mean-reversion squeeze back above VAL at 53,550.",
+  "rsi_label": "Bearish"
+}
