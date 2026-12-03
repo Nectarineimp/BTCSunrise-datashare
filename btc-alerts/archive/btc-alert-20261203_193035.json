@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T19:30:35.128373+00:00",
+  "price": 51501.3,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 18.4432,
+  "perp_cvd": 55.425,
+  "divergence": -36.9818,
+  "poc": 52000.0,
+  "vah": 52250.0,
+  "val": 51650.0,
+  "daily_rsi": 34.25,
+  "rsi_delta": -1.75,
+  "provisional_rsi": 22.66,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "Price trading below the Value Area Low alongside aggressive perpetual CVD expansion indicates speculative leverage positioning without spot market confirmation. This structural divergence leaves over-leveraged long positions exposed to cascading liquidations if spot passive bid density fails to materialize.",
+  "key_risk": "Cascading liquidation of aggressive perpetual longs below 51,500 due to absent spot volume support.",
+  "rsi_label": "Bearish"
+}
