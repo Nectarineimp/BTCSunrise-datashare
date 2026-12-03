@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T19:01:04.895416+00:00",
+  "price": 51799.5,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -59.6983,
+  "perp_cvd": 134.674,
+  "divergence": -194.3723,
+  "poc": 52000.0,
+  "vah": 52250.0,
+  "val": 51800.0,
+  "daily_rsi": 34.25,
+  "rsi_delta": -1.75,
+  "provisional_rsi": 22.94,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "Price action shows acceptance below the Value Area Low driven by persistent spot distribution, while aggressive derivative buying creates a pronounced CVD divergence. This imbalance leaves over-leveraged long positions vulnerable to a cascading liquidity sweep if spot selling continues to dictate direction.",
+  "key_risk": "Cascade liquidation of late perp long positions holding against spot order flow distribution below VAL.",
+  "rsi_label": "Bearish"
+}
