@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T10:09:03.047392+00:00",
+  "price": 54906.31,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -95.9076,
+  "perp_cvd": -237.322,
+  "divergence": 141.4144,
+  "poc": 55900.0,
+  "vah": 56050.0,
+  "val": 55600.0,
+  "daily_rsi": 33.06,
+  "rsi_delta": -0.35,
+  "provisional_rsi": 25.0,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "Heavy perpetual-led selling has driven Bitcoin below the Value Area Low at 55,600, backed by aligned negative spot and derivative CVD. With provisional RSI pushing into deep oversold territory at 25.38, overextended perp shorting creates heightened risk of an exhaustion squeeze back into value.",
+  "key_risk": "Perpetual short liquidation cascade triggering a rapid mean-reversion squeeze above Value Area Low.",
+  "rsi_label": "Bearish"
+}
