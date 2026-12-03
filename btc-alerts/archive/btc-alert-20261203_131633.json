@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T13:16:33.508246+00:00",
+  "price": 52313.88,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -275.7523,
+  "perp_cvd": 131.236,
+  "divergence": -406.9883,
+  "poc": 51000.0,
+  "vah": 51450.0,
+  "val": 50850.0,
+  "daily_rsi": 34.25,
+  "rsi_delta": -1.75,
+  "provisional_rsi": 23.45,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "Price has expanded above the Value Area High driven primarily by aggressive perpetual futures buying, while negative spot CVD indicates heavy underlying spot distribution. This stark spot-perp divergence leaves the upward move vulnerable to a sharp mean-reversion if leverage flows dry up.",
+  "key_risk": "Loss of VAH acceptance at 51,450 triggering a unwind of leveraged long positions back toward the 51,000 POC.",
+  "rsi_label": "Bearish"
+}
