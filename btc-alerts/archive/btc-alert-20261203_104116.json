@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T10:41:16.526262+00:00",
+  "price": 53367.6,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -93.6952,
+  "perp_cvd": 22.522,
+  "divergence": -116.2172,
+  "poc": 53950.0,
+  "vah": 55200.0,
+  "val": 53500.0,
+  "daily_rsi": 33.06,
+  "rsi_delta": -0.35,
+  "provisional_rsi": 23.16,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "Bitcoin has accepted price action below the Value Area Low of 53,500 driven by net aggressive spot distribution. Perpetual buyers are currently attempting to absorb the sell-off, creating a stark CVD divergence that exposes overleveraged longs to liquidation risk.",
+  "key_risk": "Cascading perpetual long liquidations triggered by continued spot distribution below the 53,500 Value Area Low.",
+  "rsi_label": "Bearish"
+}
