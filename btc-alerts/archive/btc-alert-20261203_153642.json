@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T15:36:42.853321+00:00",
+  "price": 53558.3,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -18.6428,
+  "perp_cvd": 230.019,
+  "divergence": -248.6618,
+  "poc": 52450.0,
+  "vah": 53400.0,
+  "val": 52400.0,
+  "daily_rsi": 34.25,
+  "rsi_delta": -1.75,
+  "provisional_rsi": 24.77,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "Price has pushed above the Value Area High driven entirely by aggressive derivative buying while spot CVD remains negative. Without spot volume confirmation, this leverage-heavy expansion is highly vulnerable to an exhaustion failure and sharp pullback back into the value area.",
+  "key_risk": "Lack of spot bid confirmation leading to a long liquidation cascade below VAH (53,400).",
+  "rsi_label": "Bearish"
+}
