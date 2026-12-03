@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T04:37:31.525306+00:00",
+  "price": 58949.9,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -199.4479,
+  "perp_cvd": -1040.291,
+  "divergence": 840.8431,
+  "poc": 59000.0,
+  "vah": 59250.0,
+  "val": 58950.0,
+  "daily_rsi": 33.06,
+  "rsi_delta": -0.35,
+  "provisional_rsi": 31.56,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "Aggressive derivative-led selling has pushed price slightly below VAL (58,950), driven by heavy negative perp CVD delta relative to spot (-1040 vs -199). This heavy leverage-dominated push into oversold daily RSI levels creates elevated risk of perp short exhaustion or a sudden squeeze back into the value area.",
+  "key_risk": "Price re-acceptance back inside the Value Area (above 58,950) triggering a cascade of short covering toward the POC at 59,000.",
+  "rsi_label": "Bearish"
+}
