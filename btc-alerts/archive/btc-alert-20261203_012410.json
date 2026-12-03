@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T01:24:10.754301+00:00",
+  "price": 59352.47,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 426.4465,
+  "perp_cvd": 163.147,
+  "divergence": 263.2995,
+  "poc": 59200.0,
+  "vah": 59300.0,
+  "val": 59150.0,
+  "daily_rsi": 33.06,
+  "rsi_delta": -0.35,
+  "provisional_rsi": 32.4,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "Price has breached the Value Area High at 59,300 with strong spot-led CVD delta outstripping perpetual volume, confirming organic buy-side conviction. While daily RSI remains in a broader bearish regime, short-term order flow supports upside expansion as long as price holds above VAH.",
+  "key_risk": "Acceptance failure back inside the Value Area (below 59,300) leading to a swift mean-reversion move toward the POC at 59,200.",
+  "rsi_label": "Bearish"
+}
