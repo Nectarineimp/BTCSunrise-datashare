@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T00:20:22.479129+00:00",
+  "price": 59133.25,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 7.8155,
+  "perp_cvd": -2.296,
+  "divergence": 10.1115,
+  "poc": 58900.0,
+  "vah": 59050.0,
+  "val": 58850.0,
+  "daily_rsi": 33.06,
+  "rsi_delta": -0.35,
+  "provisional_rsi": 31.94,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "Price has expanded above VAH driven by aggressive spot accumulation absorbing derivative sell pressure. This pronounced spot-perp CVD divergence supports immediate upside momentum despite broader daily RSI oversold conditions.",
+  "key_risk": "A sharp rejection back inside the value area below VAH (59050.0) triggering a mean-reversion move toward POC.",
+  "rsi_label": "Bearish"
+}
