@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T22:54:24.118397+00:00",
+  "price": 53603.9,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 107.2826,
+  "perp_cvd": -46.63,
+  "divergence": 153.9126,
+  "poc": 53900.0,
+  "vah": 54150.0,
+  "val": 53750.0,
+  "daily_rsi": 23.67,
+  "rsi_delta": -10.58,
+  "provisional_rsi": 27.31,
+  "rsi_close_date_et": "2026-12-03",
+  "analysis": "Price has breached below VAL driven by aggressive derivative selling, but positive spot CVD divergence indicates active spot absorption at discount levels. Deeply oversold daily RSI paired with perp-led price discovery elevates the risk of a sharp leverage-driven short squeeze back into value.",
+  "key_risk": "Breakdown of spot bid absorption allowing unhedged perpetual sell flow to accelerate downside expansion.",
+  "rsi_label": "Oversold"
+}
