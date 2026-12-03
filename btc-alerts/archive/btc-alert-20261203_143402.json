@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T14:34:02.007536+00:00",
+  "price": 52454.5,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 71.5825,
+  "perp_cvd": 145.648,
+  "divergence": -74.0655,
+  "poc": 52000.0,
+  "vah": 52150.0,
+  "val": 51600.0,
+  "daily_rsi": 34.25,
+  "rsi_delta": -1.75,
+  "provisional_rsi": 23.59,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "Price has expanded above VAH driven predominantly by aggressive perpetual swap buying while spot CVD lags significantly. This leverage-heavy extension out of value faces heightened risk of a liquidation cascade back into the value area if spot demand does not materialize.",
+  "key_risk": "Lack of spot CVD follow-through above VAH (52150.0) triggering a perpetual long squeeze back toward POC (52000.0).",
+  "rsi_label": "Bearish"
+}
