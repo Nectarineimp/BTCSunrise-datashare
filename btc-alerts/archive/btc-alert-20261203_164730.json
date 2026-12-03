@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T16:47:30.223167+00:00",
+  "price": 54283.3,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 114.0546,
+  "perp_cvd": 45.695,
+  "divergence": 68.3596,
+  "poc": 54550.0,
+  "vah": 54650.0,
+  "val": 54400.0,
+  "daily_rsi": 34.25,
+  "rsi_delta": -1.75,
+  "provisional_rsi": 25.61,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "Price has broken below the Value Area Low of 54,400 despite positive 60-minute spot CVD, pointing to spot absorption of aggressive perp-led selling pressure. With provisional RSI reaching deeply oversold levels at 25.61, the market exhibits downside leverage exhaustion risk unless acceptance below value is confirmed.",
+  "key_risk": "Failure to rapidly reclaim VAL (54,400) triggering a secondary liquidation cascade into lower liquidity pockets.",
+  "rsi_label": "Bearish"
+}
