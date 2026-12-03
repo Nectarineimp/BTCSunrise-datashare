@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-03T05:23:55.567883+00:00",
+  "price": 58568.1,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -142.3441,
+  "perp_cvd": -1954.077,
+  "divergence": 1811.7329,
+  "poc": 59000.0,
+  "vah": 59250.0,
+  "val": 58650.0,
+  "daily_rsi": 33.06,
+  "rsi_delta": -0.35,
+  "provisional_rsi": 30.79,
+  "rsi_close_date_et": "2026-12-02",
+  "analysis": "Aggressive perpetual futures selling has driven price below the Value Area Low while spot CVD displays relative stability. This massive spot-perp delta divergence highlights potential short-side leverage overextension and exhaustion risk at value area support.",
+  "key_risk": "Spot market failure to absorb aggressive perp positioning leading to secondary spot flow breakdown below 58600.",
+  "rsi_label": "Bearish"
+}
