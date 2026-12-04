@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-04T20:42:22.764955+00:00",
+  "price": 48119.21,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 130.5832,
+  "perp_cvd": -413.325,
+  "divergence": 543.9082,
+  "poc": 48350.0,
+  "vah": 48750.0,
+  "val": 48100.0,
+  "daily_rsi": null,
+  "rsi_delta": null,
+  "provisional_rsi": null,
+  "rsi_close_date_et": null,
+  "analysis": "Aggressive derivative selling has pushed price marginally below the Value Area Low, but positive spot CVD reveals steady spot absorption of aggressive perp shorts. This structural spot-perp divergence increases the probability of perp short-exhaustion and a reversion back toward POC.",
+  "key_risk": "Sustained volume acceptance below VAL (48,100) invalidating spot absorption and triggering cascading liquidations.",
+  "rsi_label": null
+}
