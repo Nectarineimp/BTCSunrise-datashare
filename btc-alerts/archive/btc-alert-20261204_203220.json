@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-04T20:32:20.920550+00:00",
+  "price": 48164.4,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 82.9522,
+  "perp_cvd": -388.202,
+  "divergence": 471.1542,
+  "poc": 48350.0,
+  "vah": 48750.0,
+  "val": 48150.0,
+  "daily_rsi": null,
+  "rsi_delta": null,
+  "provisional_rsi": null,
+  "rsi_close_date_et": null,
+  "analysis": "Spot accumulation is actively absorbing aggressive perpetual swap shorting beneath the Value Area Low of $48,200. This pronounced CVD divergence creates immediate short-side leverage exhaustion risk, favoring a potential reclaim back toward the Point of Control at $48,350.",
+  "key_risk": "Spot buying fatigue allowing aggressive perp shorting to trigger cascading breakdown beneath $48,000.",
+  "rsi_label": null
+}
