@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-04T20:50:01.144860+00:00",
+  "price": 48026.15,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 130.8304,
+  "perp_cvd": -465.636,
+  "divergence": 596.4664,
+  "poc": 48350.0,
+  "vah": 48750.0,
+  "val": 48050.0,
+  "daily_rsi": null,
+  "rsi_delta": null,
+  "provisional_rsi": null,
+  "rsi_close_date_et": null,
+  "analysis": "Spot bids are actively absorbing aggressive perpetual contract selling as price trades just below the Value Area Low at 48,050. The prominent positive CVD divergence indicates perpetual short seller overextension, creating favorable conditions for a squeeze back into the value area.",
+  "key_risk": "Breakdown acceptance below 48,050 VAL driven by spot capitulation rather than leverage absorption.",
+  "rsi_label": null
+}
