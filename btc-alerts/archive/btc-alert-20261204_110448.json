@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-04T11:04:48.131798+00:00",
+  "price": 51433.6,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 122.0722,
+  "perp_cvd": -190.157,
+  "divergence": 312.2292,
+  "poc": 50500.0,
+  "vah": 51400.0,
+  "val": 50350.0,
+  "daily_rsi": 23.67,
+  "rsi_delta": -10.58,
+  "provisional_rsi": 22.51,
+  "rsi_close_date_et": "2026-12-03",
+  "analysis": "Price has accepted above VAH at 51,400, driven by positive spot CVD absorbing persistent derivative short volume. This spot-perp CVD divergence confirms spot-led upward conviction, elevating short squeeze potential despite oversold daily momentum.",
+  "key_risk": "Acceptance failure back below VAH at 51,400 triggering a mean-reversion move toward the POC at 50,500.",
+  "rsi_label": "Oversold"
+}
