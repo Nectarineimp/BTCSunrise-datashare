@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-04T09:27:17.699897+00:00",
+  "price": 50908.6,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 33.3221,
+  "perp_cvd": 149.436,
+  "divergence": -116.1139,
+  "poc": 50600.0,
+  "vah": 50900.0,
+  "val": 50100.0,
+  "daily_rsi": 23.67,
+  "rsi_delta": -10.58,
+  "provisional_rsi": 22.0,
+  "rsi_close_date_et": "2026-12-03",
+  "analysis": "Perpetual futures buyers are driving a marginal breakout above VAH while spot CVD lags significantly, signaling a low-conviction leverage expansion. Without spot flow participation to absorb overhead supply, the move risks rapid exhaustion and a drop back into the value area.",
+  "key_risk": "Lack of spot market volume acceptance above VAH (50,900), exposing overleveraged perps to a liquidation squeeze back toward the 50,600 POC.",
+  "rsi_label": "Oversold"
+}
