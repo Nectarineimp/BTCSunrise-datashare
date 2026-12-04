@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-04T11:02:18.250784+00:00",
+  "price": 51357.2,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 130.6991,
+  "perp_cvd": -202.99,
+  "divergence": 333.6891,
+  "poc": 50500.0,
+  "vah": 51300.0,
+  "val": 50350.0,
+  "daily_rsi": 23.67,
+  "rsi_delta": -10.58,
+  "provisional_rsi": 22.44,
+  "rsi_close_date_et": "2026-12-03",
+  "analysis": "Spot aggressive buying is currently absorbing perpetual swap short inventory, driving price acceptance above the 51,300 Value Area High. Sustained spot delta above VAH increases the likelihood of a forced leverage unwind from offside perp sellers.",
+  "key_risk": "Acceptance failure back inside the Value Area below 51,300 triggering a rapid mean-reversion move toward the Point of Control at 50,500.",
+  "rsi_label": "Oversold"
+}
