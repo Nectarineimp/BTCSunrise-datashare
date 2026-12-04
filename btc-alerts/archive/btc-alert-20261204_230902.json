@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-04T23:09:02.440508+00:00",
+  "price": 45526.1,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -39.9286,
+  "perp_cvd": -311.132,
+  "divergence": 271.2034,
+  "poc": 47950.0,
+  "vah": 48150.0,
+  "val": 47600.0,
+  "daily_rsi": 20.15,
+  "rsi_delta": -3.54,
+  "provisional_rsi": 17.68,
+  "rsi_close_date_et": "2026-12-04",
+  "analysis": "Price trades significantly below the value area low, driven predominantly by aggressive perpetual futures selling rather than spot distribution. Deeply oversold RSI metrics coupled with strong spot-to-perp CVD divergence highlight an overextended downside move vulnerable to short exhaustion.",
+  "key_risk": "Violent short-squeeze triggered by derivative short liquidations forcing a mean-reversion move toward the 47,600 VAL.",
+  "rsi_label": "Oversold"
+}
