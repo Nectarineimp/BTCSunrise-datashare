@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-04T21:11:21.465584+00:00",
+  "price": 47897.9,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 133.3416,
+  "perp_cvd": -168.224,
+  "divergence": 301.5656,
+  "poc": 48350.0,
+  "vah": 48800.0,
+  "val": 48000.0,
+  "daily_rsi": null,
+  "rsi_delta": null,
+  "provisional_rsi": null,
+  "rsi_close_date_et": null,
+  "analysis": "Price has accepted below Value Area Low driven by aggressive derivative selling, while spot CVD indicates net accumulation. This spot-perp CVD divergence highlights perp short exhaustion risk as passive spot bids absorb localized selling.",
+  "key_risk": "Failure of spot absorption to trigger a VAL reclaim at 48000, risking further downside breakdown.",
+  "rsi_label": null
+}
