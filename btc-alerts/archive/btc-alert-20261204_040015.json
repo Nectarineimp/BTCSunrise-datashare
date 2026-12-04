@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-04T04:00:15.722939+00:00",
+  "price": 52198.9,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 53.0923,
+  "perp_cvd": 9.036,
+  "divergence": 44.0563,
+  "poc": 52300.0,
+  "vah": 52600.0,
+  "val": 52200.0,
+  "daily_rsi": 23.67,
+  "rsi_delta": -10.58,
+  "provisional_rsi": 23.31,
+  "rsi_close_date_et": "2026-12-03",
+  "analysis": "Spot CVD remains strongly positive (+53.09 BTC) despite price accepting slightly below VAL (52,200), indicating passive spot absorption of derivative selling pressure. Oversold daily RSI (23.67) combined with strong spot-led CVD divergence elevates the probability of a short squeeze back into value.",
+  "key_risk": "Sustained acceptance below 52,200 VAL invalidating spot absorption and triggering cascading perp liquidations.",
+  "rsi_label": "Oversold"
+}
