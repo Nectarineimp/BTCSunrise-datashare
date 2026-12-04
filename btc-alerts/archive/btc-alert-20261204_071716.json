@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-04T07:17:16.720055+00:00",
+  "price": 51237.3,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 63.6819,
+  "perp_cvd": 772.507,
+  "divergence": -708.8251,
+  "poc": 52300.0,
+  "vah": 52600.0,
+  "val": 51600.0,
+  "daily_rsi": 23.67,
+  "rsi_delta": -10.58,
+  "provisional_rsi": 22.32,
+  "rsi_close_date_et": "2026-12-03",
+  "analysis": "Trading below VAL at $51,600 with extreme perpetual volume dominance indicates a leverage-heavy market lacking spot sponsorship. The substantial spot-perp CVD divergence combined with oversold RSI levels heightens the risk of liquidation cascades or violent squeeze dynamics.",
+  "key_risk": "Liquidation cascade of aggressive perp buyers failing to reclaim VAL ($51,600).",
+  "rsi_label": "Oversold"
+}
