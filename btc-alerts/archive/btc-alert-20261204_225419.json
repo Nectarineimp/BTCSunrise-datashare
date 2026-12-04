@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-04T22:54:19.958218+00:00",
+  "price": 47547.7,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -15.3597,
+  "perp_cvd": -262.921,
+  "divergence": 247.5613,
+  "poc": 47950.0,
+  "vah": 48250.0,
+  "val": 47850.0,
+  "daily_rsi": 20.15,
+  "rsi_delta": -3.54,
+  "provisional_rsi": 19.13,
+  "rsi_close_date_et": "2026-12-04",
+  "analysis": "Aggressive derivative selling has pushed price below the Value Area Low (47,850), while spot CVD shows minimal selling pressure (-15.56 BTC). With daily RSI deeply oversold at 20.15, the move lacks spot confirmation, creating high risk of downside exhaustion and a short squeeze.",
+  "key_risk": "Short squeeze back into the Value Area upon reclaiming VAL at 47,850.",
+  "rsi_label": "Oversold"
+}
