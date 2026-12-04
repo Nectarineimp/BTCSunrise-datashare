@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-04T21:59:19.409024+00:00",
+  "price": 47935.2,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 74.8603,
+  "perp_cvd": 110.071,
+  "divergence": -35.2107,
+  "poc": 48200.0,
+  "vah": 48450.0,
+  "val": 48150.0,
+  "daily_rsi": 20.15,
+  "rsi_delta": -3.54,
+  "provisional_rsi": 19.44,
+  "rsi_close_date_et": "2026-12-04",
+  "analysis": "Price trading below Value Area Low despite positive perpetual CVD indicates aggressive leverage buying is being absorbed into downside momentum. With daily RSI deeply oversold and perpetual volume dominating total activity, market structure faces heightened leverage squeeze risk if 48,150 VAL fails to be reclaimed.",
+  "key_risk": "Liquidation cascades from overextended perp longs failing to reclaim 48,150 VAL",
+  "rsi_label": "Oversold"
+}
