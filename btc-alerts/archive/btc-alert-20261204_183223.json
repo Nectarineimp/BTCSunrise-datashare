@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-04T18:32:23.584277+00:00",
+  "price": 49618.78,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 42.2616,
+  "perp_cvd": -737.325,
+  "divergence": 779.5866,
+  "poc": 49900.0,
+  "vah": 50200.0,
+  "val": 49650.0,
+  "daily_rsi": 23.67,
+  "rsi_delta": -10.58,
+  "provisional_rsi": 20.83,
+  "rsi_close_date_et": "2026-12-03",
+  "analysis": "Aggressive derivative selling is driving price marginally below VAL into deeply oversold RSI conditions, while spot CVD exhibits steady passive absorption. This heavy CVD divergence signals impending perp short exhaustion and a high probability of a mean-reversion squeeze back toward the POC.",
+  "key_risk": "Spot absorption failure triggering cascading sell stops and acceptance below 49650 VAL.",
+  "rsi_label": "Oversold"
+}
