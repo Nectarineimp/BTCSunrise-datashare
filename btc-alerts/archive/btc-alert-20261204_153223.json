@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-04T15:32:23.070926+00:00",
+  "price": 51180.3,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 11.5477,
+  "perp_cvd": -25.702,
+  "divergence": 37.2497,
+  "poc": 51600.0,
+  "vah": 52200.0,
+  "val": 51350.0,
+  "daily_rsi": 23.67,
+  "rsi_delta": -10.58,
+  "provisional_rsi": 22.26,
+  "rsi_close_date_et": "2026-12-03",
+  "analysis": "Aggressive perp shorting below VAL is meeting steady spot absorption, evidenced by a strong positive spot-perp CVD divergence in oversold conditions. This order flow imbalance signals potential short seller exhaustion and increases the likelihood of a mean-reversion squeeze back into the Value Area.",
+  "key_risk": "Failure of spot absorption to withstand dominant perpetual selling volume, leading to further downside continuation.",
+  "rsi_label": "Oversold"
+}
