@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-04T08:37:17.490042+00:00",
+  "price": 51256.4,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 100.2917,
+  "perp_cvd": 199.993,
+  "divergence": -99.7013,
+  "poc": 50550.0,
+  "vah": 50700.0,
+  "val": 50200.0,
+  "daily_rsi": 23.67,
+  "rsi_delta": -10.58,
+  "provisional_rsi": 22.34,
+  "rsi_close_date_et": "2026-12-03",
+  "analysis": "Price has broken out above the Value Area High driven primarily by aggressive perpetual buyers outpacing spot volume. Without spot CVD follow-through to validate acceptance, the breakout remains vulnerable to a sharp mean-reversion back into the value area.",
+  "key_risk": "Lack of spot CVD follow-through leading to rejection back below the 50,700 VAH level.",
+  "rsi_label": "Oversold"
+}
