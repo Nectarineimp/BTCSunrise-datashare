@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-04T17:29:32.000167+00:00",
+  "price": 50487.49,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 54.1772,
+  "perp_cvd": 22.408,
+  "divergence": 31.7692,
+  "poc": 50650.0,
+  "vah": 51200.0,
+  "val": 50500.0,
+  "daily_rsi": 23.67,
+  "rsi_delta": -10.58,
+  "provisional_rsi": 21.61,
+  "rsi_close_date_et": "2026-12-03",
+  "analysis": "Price has fallen below the Value Area Low of 50,500 under heavy derivative volume, but positive spot CVD indicates passive spot absorption beneath value. Deeply oversold daily RSI metrics signal derivative seller exhaustion and an elevated risk of a short squeeze back toward POC.",
+  "key_risk": "Continued acceptance below VAL (50,500) causing spot absorption to fail and triggering derivative liquidation cascades.",
+  "rsi_label": "Oversold"
+}
