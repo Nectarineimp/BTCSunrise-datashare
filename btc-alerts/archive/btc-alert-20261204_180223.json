@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-04T18:02:23.545997+00:00",
+  "price": 50599.88,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 62.7642,
+  "perp_cvd": 152.374,
+  "divergence": -89.6098,
+  "poc": 50650.0,
+  "vah": 50800.0,
+  "val": 50600.0,
+  "daily_rsi": 23.67,
+  "rsi_delta": -10.58,
+  "provisional_rsi": 21.71,
+  "rsi_close_date_et": "2026-12-03",
+  "analysis": "Price has broken below the Value Area Low at 50600 despite positive perpetual CVD, indicating aggressive leveraged buyers are absorbing sell-side pressure without spot backing. With perpetual volume dominating nearly 90% of order flow and RSI reaching oversold territory, the market faces heightened risk of long liquidation cascades if price fails to reclaim value.",
+  "key_risk": "Trapped perpetual longs around the POC vulnerable to cascading liquidations on further spot bids absence.",
+  "rsi_label": "Oversold"
+}
