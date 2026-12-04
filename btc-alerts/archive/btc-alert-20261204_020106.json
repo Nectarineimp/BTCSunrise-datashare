@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-04T02:01:06.431607+00:00",
+  "price": 52499.2,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 5.7056,
+  "perp_cvd": -346.628,
+  "divergence": 352.3336,
+  "poc": 52650.0,
+  "vah": 53000.0,
+  "val": 52500.0,
+  "daily_rsi": 23.67,
+  "rsi_delta": -10.58,
+  "provisional_rsi": 23.63,
+  "rsi_close_date_et": "2026-12-03",
+  "analysis": "Aggressive derivative shorting has pushed price just below the Value Area Low while spot flow remains positive, signaling structural spot absorption. Deeply oversold daily momentum alongside heavy perp volume creates significant risk of a violent short squeeze upon sell-side exhaustion.",
+  "key_risk": "Breakdown of spot absorption allowing continuous perp liquidation cascades below the 52500 VAL level.",
+  "rsi_label": "Oversold"
+}
