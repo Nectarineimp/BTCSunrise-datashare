@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-04T06:36:10.620837+00:00",
+  "price": 52217.43,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 96.7599,
+  "perp_cvd": 125.11,
+  "divergence": -28.3501,
+  "poc": 51850.0,
+  "vah": 52000.0,
+  "val": 51650.0,
+  "daily_rsi": 23.67,
+  "rsi_delta": -10.58,
+  "provisional_rsi": 23.33,
+  "rsi_close_date_et": "2026-12-03",
+  "analysis": "Price acceptance above the 52000 VAH is driven by strong perp delta and positive spot CVD out of oversold conditions. However, perp volume dominance over spot increases the risk of a leverage squeeze failing if spot follow-through stalls.",
+  "key_risk": "Loss of the 52000 VAH support level triggering long liquidation cascades back into the value area.",
+  "rsi_label": "Oversold"
+}
