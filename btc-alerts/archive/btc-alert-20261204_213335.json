@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-04T21:33:35.086329+00:00",
+  "price": 48831.2,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 134.7636,
+  "perp_cvd": 56.954,
+  "divergence": 77.8096,
+  "poc": 48350.0,
+  "vah": 48550.0,
+  "val": 48050.0,
+  "daily_rsi": null,
+  "rsi_delta": null,
+  "provisional_rsi": null,
+  "rsi_close_date_et": null,
+  "analysis": "Price is actively expanding above the Value Area High supported by net-positive spot CVD outpacing perpetual swap volume delta. This spot-led aggression confirms genuine market conviction beyond simple leverage positioning.",
+  "key_risk": "Acceptance back below VAH (48550.0) triggering a mean-reversion move toward the POC (48350.0).",
+  "rsi_label": null
+}
