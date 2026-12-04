@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-04T13:37:19.439428+00:00",
+  "price": 51916.5,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -38.3533,
+  "perp_cvd": 14.022,
+  "divergence": -52.3753,
+  "poc": 52100.0,
+  "vah": 52250.0,
+  "val": 51850.0,
+  "daily_rsi": 23.67,
+  "rsi_delta": -10.58,
+  "provisional_rsi": 23.01,
+  "rsi_close_date_et": "2026-12-03",
+  "analysis": "Aggressive spot distribution is driving price below the 51,850 VAL support despite passive perp buyers attempting to absorb the move. This spot-led breakdown against unhedged leverage longs elevates the risk of a long liquidation cascade despite oversold daily RSI.",
+  "key_risk": "Cascading perp long liquidations below 51,850 VAL due to severe spot CVD delta divergence.",
+  "rsi_label": "Oversold"
+}
