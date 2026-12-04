@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-04T08:27:17.449853+00:00",
+  "price": 50200.5,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 75.4429,
+  "perp_cvd": 57.189,
+  "divergence": 18.2539,
+  "poc": 50550.0,
+  "vah": 50700.0,
+  "val": 50350.0,
+  "daily_rsi": 23.67,
+  "rsi_delta": -10.58,
+  "provisional_rsi": 21.35,
+  "rsi_close_date_et": "2026-12-03",
+  "analysis": "Spot flow leads positive cumulative volume delta while price trades below the 50,350 VAL, signaling active spot absorption in an deeply oversold environment. Failure to reclaim the value area risks continued downside expansion despite aggressive spot bid delta.",
+  "key_risk": "Acceptance below Value Area Low (50,350.0) triggering downside momentum expansion.",
+  "rsi_label": "Oversold"
+}
