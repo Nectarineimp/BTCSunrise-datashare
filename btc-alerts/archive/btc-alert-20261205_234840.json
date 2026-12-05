@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-05T23:48:40.563115+00:00",
+  "price": 42704.73,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -73.4987,
+  "perp_cvd": -346.153,
+  "divergence": 272.6543,
+  "poc": 42900.0,
+  "vah": 43450.0,
+  "val": 42750.0,
+  "daily_rsi": 16.27,
+  "rsi_delta": -3.88,
+  "provisional_rsi": 15.96,
+  "rsi_close_date_et": "2026-12-05",
+  "analysis": "Aggressive perpetual shorting has forced price slightly below the Value Area Low into extreme daily oversold territory. Relative spot CVD resilience against heavy futures delta highlights a high probability of short-seller exhaustion and subsequent squeeze back toward the POC.",
+  "key_risk": "Perpetual short liquidation cascade triggering a sharp mean-reversion move toward 42,900 POC.",
+  "rsi_label": "Extreme Oversold"
+}
