@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-05T19:21:20.792219+00:00",
+  "price": 43420.19,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 63.8959,
+  "perp_cvd": 24.911,
+  "divergence": 38.9849,
+  "poc": 44500.0,
+  "vah": 44850.0,
+  "val": 44050.0,
+  "daily_rsi": 20.15,
+  "rsi_delta": -3.54,
+  "provisional_rsi": 16.38,
+  "rsi_close_date_et": "2026-12-04",
+  "analysis": "Price is trading below the Value Area Low in deeply oversold territory, but positive spot CVD delta indicates passive absorption of aggressive perp selling. The heavy derivative volume dominance coupled with spot divergence signals high potential for a mean-reversion short squeeze back into the value area.",
+  "key_risk": "Acceptance below key structural support if spot CVD absorption fails to absorb derivative liquidations.",
+  "rsi_label": "Oversold"
+}
