@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-05T18:37:13.256098+00:00",
+  "price": 44002.6,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 58.67,
+  "perp_cvd": 2.524,
+  "divergence": 56.1459,
+  "poc": 44350.0,
+  "vah": 44600.0,
+  "val": 44150.0,
+  "daily_rsi": 20.15,
+  "rsi_delta": -3.54,
+  "provisional_rsi": 16.72,
+  "rsi_close_date_et": "2026-12-04",
+  "analysis": "Bitcoin trades below Value Area Low at 44,150 with deeply oversold RSI, but positive spot CVD (+58.67) indicates active spot absorption against muted perp flow. This spot-to-perp CVD divergence signals downside seller exhaustion, favoring a potential mean-reversion squeeze back toward the 44,350 POC.",
+  "key_risk": "Acceptance below 44,000 triggering secondary perp liquidation cascades that overwhelm spot demand.",
+  "rsi_label": "Oversold"
+}
