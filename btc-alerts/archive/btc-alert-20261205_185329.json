@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-05T18:53:29.544932+00:00",
+  "price": 44073.8,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 59.0866,
+  "perp_cvd": 30.043,
+  "divergence": 29.0436,
+  "poc": 44350.0,
+  "vah": 44600.0,
+  "val": 44100.0,
+  "daily_rsi": 20.15,
+  "rsi_delta": -3.54,
+  "provisional_rsi": 16.76,
+  "rsi_close_date_et": "2026-12-04",
+  "analysis": "Price trading below Value Area Low is encountering spot net-buying absorption (+59.09 BTC delta) alongside deeply oversold RSI conditions (20.15). This order flow divergence points to downside seller exhaustion and heightened risk of a mean-reverting leverage short squeeze back into value.",
+  "key_risk": "Failure of spot CVD absorption to reclaim VAL at 44,100, opening downside expansion.",
+  "rsi_label": "Oversold"
+}
