@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-05T17:31:28.684210+00:00",
+  "price": 44166.37,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 12.7897,
+  "perp_cvd": -53.685,
+  "divergence": 66.4747,
+  "poc": 44350.0,
+  "vah": 44450.0,
+  "val": 44250.0,
+  "daily_rsi": 20.15,
+  "rsi_delta": -3.54,
+  "provisional_rsi": 16.82,
+  "rsi_close_date_et": "2026-12-04",
+  "analysis": "Spot CVD displays net buying (+12.79) absorbing aggressive perp short selling (-53.68) as price breaks below the Value Area Low into heavily oversold daily RSI levels. This distinct spot-perp order flow divergence indicates derivative seller exhaustion and heightened short squeeze potential.",
+  "key_risk": "Spot absorption failure resulting in structural acceptance below the 44,250 Value Area Low.",
+  "rsi_label": "Oversold"
+}
