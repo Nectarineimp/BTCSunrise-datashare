@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-05T22:36:44.943907+00:00",
+  "price": 43372.9,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -5.7583,
+  "perp_cvd": -171.61,
+  "divergence": 165.8517,
+  "poc": 43650.0,
+  "vah": 43750.0,
+  "val": 43500.0,
+  "daily_rsi": 16.27,
+  "rsi_delta": -3.88,
+  "provisional_rsi": 16.75,
+  "rsi_close_date_et": "2026-12-05",
+  "analysis": "Price has accepted below the Value Area Low at 43,500 driven predominantly by aggressive futures selling rather than spot distribution. With daily RSI in extreme oversold territory and spot CVD remaining relatively flat, the breakdown exhibits strong vulnerability to a short-side leverage exhaustion rally back toward the POC.",
+  "key_risk": "Cascading derivative liquidation cascades driving further downside expansion prior to spot absorption materializing.",
+  "rsi_label": "Extreme Oversold"
+}
