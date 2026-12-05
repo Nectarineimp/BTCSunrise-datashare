@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-05T17:51:48.890862+00:00",
+  "price": 44526.6,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 61.0394,
+  "perp_cvd": -25.374,
+  "divergence": 86.4134,
+  "poc": 44200.0,
+  "vah": 44450.0,
+  "val": 44050.0,
+  "daily_rsi": 20.15,
+  "rsi_delta": -3.54,
+  "provisional_rsi": 17.04,
+  "rsi_close_date_et": "2026-12-04",
+  "analysis": "Spot demand is driving price acceptance above the 60-minute Value Area High despite active derivative shorting. Positive spot CVD divergence confirms genuine spot accumulation leading the immediate directional breakout.",
+  "key_risk": "Loss of acceptance above VAH (44,450.0) triggering a rapid mean-reversion back toward the Value Area POC (44,200.0).",
+  "rsi_label": "Oversold"
+}
