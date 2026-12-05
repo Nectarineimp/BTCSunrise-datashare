@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-05T21:00:00.013728+00:00",
+  "price": 43218.3,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -7.419,
+  "perp_cvd": -156.35,
+  "divergence": 148.931,
+  "poc": 42750.0,
+  "vah": 43200.0,
+  "val": 42700.0,
+  "daily_rsi": 16.27,
+  "rsi_delta": -3.88,
+  "provisional_rsi": 16.27,
+  "rsi_close_date_et": "2026-12-05",
+  "analysis": "Heavy perpetual shorting is being absorbed right at the Value Area High while daily RSI remains deeply oversold, signaling potential short squeeze risk. Lack of spot volume expansion suggests the move above VAH remains fragile without follow-through spot buying.",
+  "key_risk": "Failure of spot buyers to step in, leading to a quick mean-reverting breakdown back into the Value Area toward the POC at 42,750.",
+  "rsi_label": "Extreme Oversold"
+}
