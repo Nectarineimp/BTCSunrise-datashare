@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-05T18:59:18.004305+00:00",
+  "price": 44098.3,
+  "regime": "Mean Reverting / Consolidation",
+  "spot_cvd": 49.5492,
+  "perp_cvd": 28.816,
+  "divergence": 20.7332,
+  "poc": 44350.0,
+  "vah": 44600.0,
+  "val": 44100.0,
+  "daily_rsi": 20.15,
+  "rsi_delta": -3.54,
+  "provisional_rsi": 16.78,
+  "rsi_close_date_et": "2026-12-04",
+  "analysis": "Spot order flow displays net positive absorption below the Value Area Low despite price breaching value and daily RSI reaching oversold extremes. This spot-led bid against muted perp selling signals potential mean reversion back toward the 44,350 Point of Control.",
+  "key_risk": "Acceptance and sustained trading below VAL (44,100.0) exposing lower liquidity pools.",
+  "rsi_label": "Oversold"
+}
