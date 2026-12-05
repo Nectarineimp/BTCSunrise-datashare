@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-05T18:18:29.303464+00:00",
+  "price": 44611.1,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 59.2617,
+  "perp_cvd": -71.111,
+  "divergence": 130.3727,
+  "poc": 44350.0,
+  "vah": 44600.0,
+  "val": 44200.0,
+  "daily_rsi": 20.15,
+  "rsi_delta": -3.54,
+  "provisional_rsi": 17.09,
+  "rsi_close_date_et": "2026-12-04",
+  "analysis": "Spot market buying (+59.3 BTC delta) is actively absorbing perpetual futures shorting to push price above the 44,600 VAH. This positive spot-perp CVD divergence indicates organic spot-driven breakout conviction despite oversold higher-timeframe momentum.",
+  "key_risk": "Acceptance back inside the Value Area below 44,600 VAH triggering momentum long liquidations.",
+  "rsi_label": "Oversold"
+}
