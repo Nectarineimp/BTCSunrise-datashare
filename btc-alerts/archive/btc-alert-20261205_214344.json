@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-05T21:43:44.778874+00:00",
+  "price": 43377.2,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 28.2392,
+  "perp_cvd": -147.797,
+  "divergence": 176.0362,
+  "poc": 43250.0,
+  "vah": 43350.0,
+  "val": 43150.0,
+  "daily_rsi": 16.27,
+  "rsi_delta": -3.88,
+  "provisional_rsi": 16.76,
+  "rsi_close_date_et": "2026-12-05",
+  "analysis": "Price has accepted above Value Area High driven by spot accumulation absorbing aggressive derivative short volume. Strong positive CVD divergence coupled with extreme oversold daily momentum signals upside continuation risk for aggressive short positions.",
+  "key_risk": "Failure to hold above Value Area High at 43350.0 leading to mean reversion back toward POC.",
+  "rsi_label": "Extreme Oversold"
+}
