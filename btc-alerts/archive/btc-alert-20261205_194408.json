@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-05T19:44:08.961109+00:00",
+  "price": 43113.8,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 4.6438,
+  "perp_cvd": -107.085,
+  "divergence": 111.7288,
+  "poc": 43400.0,
+  "vah": 43550.0,
+  "val": 43300.0,
+  "daily_rsi": 20.15,
+  "rsi_delta": -3.54,
+  "provisional_rsi": 16.21,
+  "rsi_close_date_et": "2026-12-04",
+  "analysis": "Aggressive perp market selling has driven price below the Value Area Low into deeply oversold territory while spot CVD remains mildly positive. This strong spot-perp divergence indicates localized derivative seller exhaustion and an elevated risk of a leverage squeeze.",
+  "key_risk": "Perpetual futures order flow continuation driving further downside momentum prior to short-side liquidation trigger.",
+  "rsi_label": "Oversold"
+}
