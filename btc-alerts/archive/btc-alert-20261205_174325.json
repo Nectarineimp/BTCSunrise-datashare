@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-05T17:43:25.757218+00:00",
+  "price": 44595.4,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 41.3721,
+  "perp_cvd": -15.352,
+  "divergence": 56.7242,
+  "poc": 44200.0,
+  "vah": 44450.0,
+  "val": 44150.0,
+  "daily_rsi": 20.15,
+  "rsi_delta": -3.54,
+  "provisional_rsi": 17.08,
+  "rsi_close_date_et": "2026-12-04",
+  "analysis": "Spot buying delta (+41.37) is actively absorbing perpetual short positioning (-20.60), facilitating price acceptance above the Value Area High of 44,450.0. This spot-driven demand out of deeply oversold daily RSI conditions highlights authentic spot accumulation driving the breakout.",
+  "key_risk": "Spot delta exhaustion leading to a quick loss of VAH (44,450.0) and mean-reversion back toward the POC at 44,200.0.",
+  "rsi_label": "Oversold"
+}
