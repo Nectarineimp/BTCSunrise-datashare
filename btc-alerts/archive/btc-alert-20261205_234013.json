@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-05T23:40:13.706994+00:00",
+  "price": 42940.8,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -64.711,
+  "perp_cvd": -304.984,
+  "divergence": 240.273,
+  "poc": 43400.0,
+  "vah": 43650.0,
+  "val": 42950.0,
+  "daily_rsi": 16.27,
+  "rsi_delta": -3.88,
+  "provisional_rsi": 16.1,
+  "rsi_close_date_et": "2026-12-05",
+  "analysis": "Price has accepted below the Value Area Low driven primarily by aggressive perpetual swap selling rather than spot distribution. With daily RSI entering extreme oversold territory at 16.27, order flow signals heightened short-side leverage exhaustion and potential squeeze risk back toward the POC.",
+  "key_risk": "Failure to reclaim VAL at 42950.0 leading to a derivative-driven downside liquidity cascade.",
+  "rsi_label": "Extreme Oversold"
+}
