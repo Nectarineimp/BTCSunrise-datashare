@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-05T21:20:53.346656+00:00",
+  "price": 43291.5,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 16.9906,
+  "perp_cvd": -60.11,
+  "divergence": 77.1006,
+  "poc": 42750.0,
+  "vah": 43250.0,
+  "val": 42650.0,
+  "daily_rsi": 16.27,
+  "rsi_delta": -3.88,
+  "provisional_rsi": 16.49,
+  "rsi_close_date_et": "2026-12-05",
+  "analysis": "Price acceptance above VAH ($43,250) is being driven by spot accumulation absorbing aggressive perpetual short-selling. This spot-led delta divergence favors further upside expansion, though high perp volume creates localized volatility risk.",
+  "key_risk": "Failure to sustain acceptance above VAH at $43,250 triggering a sharp value area mean-reversion.",
+  "rsi_label": "Extreme Oversold"
+}
