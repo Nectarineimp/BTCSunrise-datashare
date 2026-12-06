@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-06T02:19:09.162424+00:00",
+  "price": 43350.94,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 12.8227,
+  "perp_cvd": -20.74,
+  "divergence": 33.5627,
+  "poc": 42950.0,
+  "vah": 43350.0,
+  "val": 42900.0,
+  "daily_rsi": 16.27,
+  "rsi_delta": -3.88,
+  "provisional_rsi": 16.68,
+  "rsi_close_date_et": "2026-12-05",
+  "analysis": "Price is breaking above Value Area High driven by aggressive spot CVD buying absorbing heavy perpetual shorting. This persistent spot-led divergence signals structural accumulation following extreme daily oversold conditions.",
+  "key_risk": "Breakout failure and rapid rejection back inside the value area below 43350 VAH.",
+  "rsi_label": "Extreme Oversold"
+}
