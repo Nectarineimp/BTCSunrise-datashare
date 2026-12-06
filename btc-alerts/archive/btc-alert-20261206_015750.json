@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-06T01:57:50.841282+00:00",
+  "price": 43516.9,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 14.6238,
+  "perp_cvd": -83.015,
+  "divergence": 97.6388,
+  "poc": 43250.0,
+  "vah": 43300.0,
+  "val": 43000.0,
+  "daily_rsi": 16.27,
+  "rsi_delta": -3.88,
+  "provisional_rsi": 17.19,
+  "rsi_close_date_et": "2026-12-05",
+  "analysis": "Price has accepted above the Value Area High driven by positive spot CVD absorbing heavy perpetual short positioning. This spot-led divergence indicates organic demand breaking out of value, setting up potential squeeze mechanics against aggressive derivatives shorts.",
+  "key_risk": "Breakout failure leading to re-entry inside value below VAH at 43,300.",
+  "rsi_label": "Extreme Oversold"
+}
