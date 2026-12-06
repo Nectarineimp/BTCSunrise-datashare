@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-06T23:21:03.764120+00:00",
+  "price": 45779.8,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": -76.105,
+  "perp_cvd": -54.023,
+  "divergence": -22.082,
+  "poc": 46250.0,
+  "vah": 46550.0,
+  "val": 45900.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 25.17,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Aggressive spot market selling is driving a breakdown below the Value Area Low at 45,900, with spot CVD delta outstripping perpetuals. While directional conviction remains heavily bearish, an oversold daily RSI of 25.17 introduces significant downside exhaustion risk.",
+  "key_risk": "Sustained re-entry and acceptance back above Value Area Low (45,900) triggering a short-covering squeeze.",
+  "rsi_label": "Oversold"
+}
