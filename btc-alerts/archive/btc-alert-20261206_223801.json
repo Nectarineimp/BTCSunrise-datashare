@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-06T22:38:01.062973+00:00",
+  "price": 46149.7,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -136.2706,
+  "perp_cvd": -235.363,
+  "divergence": 99.0924,
+  "poc": 46250.0,
+  "vah": 46600.0,
+  "val": 46150.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 25.49,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Perpetual order flow is aggressively leading the breakdown below Value Area Low (46,150) with net negative CVD, outstripping spot selling volume. Deeply oversold daily RSI levels suggest downside momentum is overextended and susceptible to a short squeeze if spot absorption materializes.",
+  "key_risk": "Acceptance below the 46,150 VAL accelerating forced long liquidations into lower liquidity nodes.",
+  "rsi_label": "Oversold"
+}
