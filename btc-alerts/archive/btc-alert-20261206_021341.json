@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-06T02:13:41.285544+00:00",
+  "price": 43517.3,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 17.4272,
+  "perp_cvd": -40.758,
+  "divergence": 58.1852,
+  "poc": 42950.0,
+  "vah": 43300.0,
+  "val": 42900.0,
+  "daily_rsi": 16.27,
+  "rsi_delta": -3.88,
+  "provisional_rsi": 17.19,
+  "rsi_close_date_et": "2026-12-05",
+  "analysis": "Spot buyers are actively absorbing aggressive perp selling, successfully driving price acceptance above the 43,250 Value Area High. This strong spot-led CVD divergence out of an extreme oversold condition signals solid directional conviction for higher prices.",
+  "key_risk": "Spot CVD absorption stalling, resulting in a failed breakout and price re-entry back inside the Value Area below 43,250.",
+  "rsi_label": "Extreme Oversold"
+}
