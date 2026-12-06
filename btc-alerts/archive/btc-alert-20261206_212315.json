@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-06T21:23:15.708237+00:00",
+  "price": 46709.31,
+  "regime": "Consolidation",
+  "spot_cvd": 0.005,
+  "perp_cvd": 0.0,
+  "divergence": 0.005,
+  "poc": 46700.0,
+  "vah": 46750.0,
+  "val": 46700.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 25.99,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "",
+  "key_risk": "",
+  "rsi_label": "Oversold"
+}
