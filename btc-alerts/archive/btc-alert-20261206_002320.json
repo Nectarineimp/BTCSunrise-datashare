@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-06T00:23:20.380577+00:00",
+  "price": 43334.8,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 6.5474,
+  "perp_cvd": -122.953,
+  "divergence": 129.5004,
+  "poc": 42650.0,
+  "vah": 43050.0,
+  "val": 42600.0,
+  "daily_rsi": 16.27,
+  "rsi_delta": -3.88,
+  "provisional_rsi": 16.63,
+  "rsi_close_date_et": "2026-12-05",
+  "analysis": "Price has expanded above VAH despite aggressive perpetual short selling, indicating spot absorption of short aggressors. The massive negative perp CVD divergence paired with extreme daily oversold conditions heightens the probability of a short squeeze.",
+  "key_risk": "Failure to maintain price acceptance above VAH (43,050.0), which would trigger a rapid mean-reversion back toward POC.",
+  "rsi_label": "Extreme Oversold"
+}
