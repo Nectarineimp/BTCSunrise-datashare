@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-06T00:52:06.527436+00:00",
+  "price": 43350.2,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 25.7683,
+  "perp_cvd": -90.065,
+  "divergence": 115.8333,
+  "poc": 43250.0,
+  "vah": 43350.0,
+  "val": 43000.0,
+  "daily_rsi": 16.27,
+  "rsi_delta": -3.88,
+  "provisional_rsi": 16.68,
+  "rsi_close_date_et": "2026-12-05",
+  "analysis": "Price is probing above the 43,350 VAH supported by net spot buying absorbing aggressive perpetual short positioning. Continuation relies on persistent spot inflows to force a full unwind of trapped leverage above the value area.",
+  "key_risk": "Spot delta exhaustion causing a failure above VAH and swift mean-reversion back toward POC at 43,250.",
+  "rsi_label": "Extreme Oversold"
+}
