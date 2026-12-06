@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-06T03:10:30.278192+00:00",
+  "price": 43860.9,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 32.3863,
+  "perp_cvd": 78.147,
+  "divergence": -45.7607,
+  "poc": 43700.0,
+  "vah": 43800.0,
+  "val": 43600.0,
+  "daily_rsi": 16.27,
+  "rsi_delta": -3.88,
+  "provisional_rsi": 18.22,
+  "rsi_close_date_et": "2026-12-05",
+  "analysis": "Price has broken out above the 43,800 VAH driven predominantly by perpetual futures leverage as perp CVD significantly outpaces spot buying. While extreme daily oversold conditions support a short-term short-squeeze, the lack of strong spot volume backing risks immediate buyer exhaustion.",
+  "key_risk": "Perp-driven liquidation cascade if spot bid fails to accept price above VAH.",
+  "rsi_label": "Extreme Oversold"
+}
