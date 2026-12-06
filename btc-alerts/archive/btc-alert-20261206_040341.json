@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-06T04:03:41.692360+00:00",
+  "price": 44341.8,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 37.5771,
+  "perp_cvd": 45.472,
+  "divergence": -7.8949,
+  "poc": 43750.0,
+  "vah": 44250.0,
+  "val": 43600.0,
+  "daily_rsi": 16.27,
+  "rsi_delta": -3.88,
+  "provisional_rsi": 19.63,
+  "rsi_close_date_et": "2026-12-05",
+  "analysis": "Price has acceptance above VAH at 44250, driven primarily by perpetual swap flows as derivative volume doubles spot. With daily RSI extremely oversold and spot CVD lagging perp CVD, the breakout faces elevated risk of leverage exhaustion if spot fails to follow through.",
+  "key_risk": "Lack of spot follow-through leading to a sharp mean-reversion pull-back inside the Value Area below 44250.",
+  "rsi_label": "Extreme Oversold"
+}
