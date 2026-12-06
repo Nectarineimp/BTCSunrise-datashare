@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-06T03:51:00.364252+00:00",
+  "price": 44509.99,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 44.972,
+  "perp_cvd": 113.67,
+  "divergence": -68.698,
+  "poc": 43650.0,
+  "vah": 44150.0,
+  "val": 43550.0,
+  "daily_rsi": 16.27,
+  "rsi_delta": -3.88,
+  "provisional_rsi": 20.11,
+  "rsi_close_date_et": "2026-12-05",
+  "analysis": "Price has expanded above VAH driven predominantly by derivative positioning as perp CVD significantly outpaces spot aggregate demand. Given extreme oversold daily RSI levels, the breakout exhibits clear leverage squeeze characteristics prone to swift exhaustion without spot confirmation.",
+  "key_risk": "Failure of spot volume to confirm the breakout leading to a rapid liquidation-driven re-entry into the Value Area below 44150.",
+  "rsi_label": "Extreme Oversold"
+}
