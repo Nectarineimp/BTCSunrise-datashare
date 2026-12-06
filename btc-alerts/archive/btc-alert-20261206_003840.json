@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-06T00:38:40.745505+00:00",
+  "price": 43340.0,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 16.7839,
+  "perp_cvd": -137.502,
+  "divergence": 154.2859,
+  "poc": 43100.0,
+  "vah": 43300.0,
+  "val": 42800.0,
+  "daily_rsi": 16.27,
+  "rsi_delta": -3.88,
+  "provisional_rsi": 16.64,
+  "rsi_close_date_et": "2026-12-05",
+  "analysis": "Spot CVD accumulation is actively absorbing heavy derivative short flow, forcing price acceptance marginally above the 43,300 VAH despite extreme oversold daily RSI readings. The strong spot-to-perp CVD divergence (+153.55) signals high potential for a short-side leverage squeeze if spot bids continue to hold above value.",
+  "key_risk": "Acceptance failure above VAH (43,300) triggering a rapid mean-reversion drop back to the Point of Control (43,100).",
+  "rsi_label": "Extreme Oversold"
+}
