@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-06T01:15:01.371670+00:00",
+  "price": 43032.21,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 6.1148,
+  "perp_cvd": -101.355,
+  "divergence": 107.4698,
+  "poc": 43250.0,
+  "vah": 43300.0,
+  "val": 43100.0,
+  "daily_rsi": 16.27,
+  "rsi_delta": -3.88,
+  "provisional_rsi": 16.16,
+  "rsi_close_date_et": "2026-12-05",
+  "analysis": "Aggressive perpetual shorting has pushed price below VAL into extreme oversold territory while spot CVD remains positive, signaling spot absorption. The severe delta divergence indicates derivative exhaustion risk and setup for a mean-reversion short squeeze back into value.",
+  "key_risk": "Failure of spot absorption leading to cascading sell-side liquidations below 43000.",
+  "rsi_label": "Extreme Oversold"
+}
