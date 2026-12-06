@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-06T02:33:41.316493+00:00",
+  "price": 43727.2,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 29.2532,
+  "perp_cvd": 87.76,
+  "divergence": -58.5068,
+  "poc": 43500.0,
+  "vah": 43700.0,
+  "val": 43100.0,
+  "daily_rsi": 16.27,
+  "rsi_delta": -3.88,
+  "provisional_rsi": 17.82,
+  "rsi_close_date_et": "2026-12-05",
+  "analysis": "Bitcoin has accepted above VAH at $43,600, but the move is disproportionately driven by perpetual leverage rather than organic spot demand. Given the severe spot-to-perp CVD divergence and oversold daily RSI, the breakout faces significant exhaustion risk if spot buyers fail to step in.",
+  "key_risk": "Lack of spot delta follow-through leading to a failed breakout and violent mean-reversion below VAH ($43,600).",
+  "rsi_label": "Extreme Oversold"
+}
