@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-06T04:53:43.623288+00:00",
+  "price": 43911.0,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -22.9019,
+  "perp_cvd": -8.168,
+  "divergence": -14.734,
+  "poc": 44100.0,
+  "vah": 44250.0,
+  "val": 44000.0,
+  "daily_rsi": 16.27,
+  "rsi_delta": -3.88,
+  "provisional_rsi": 18.37,
+  "rsi_close_date_et": "2026-12-05",
+  "analysis": "Heavy spot selling (-22.9 CVD) is driving price acceptance below the 44,000 VAL, outstripping derivative sell pressure. While order flow reflects an active breakdown, deeply oversold daily RSI (16.27) elevates immediate exhaustion and short-covering risks.",
+  "key_risk": "Spot sell absorption failing to hold lower support, triggering derivative liquidation cascades below 44,000 VAL.",
+  "rsi_label": "Extreme Oversold"
+}
