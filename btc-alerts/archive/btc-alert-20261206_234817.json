@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-06T23:48:17.154160+00:00",
+  "price": 46242.39,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 27.2207,
+  "perp_cvd": 411.621,
+  "divergence": -384.4003,
+  "poc": 45750.0,
+  "vah": 46300.0,
+  "val": 45550.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 25.57,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Bitcoin has broken above the Value Area High driven primarily by aggressive perpetual swap buying without matching spot accumulation. This severe spot-perp CVD divergence signals structural vulnerability to a leverage-driven liquidation cascade back into the value area.",
+  "key_risk": "Failure to hold acceptance above VAH at 46,300 triggering a perp long unwinding.",
+  "rsi_label": "Oversold"
+}
