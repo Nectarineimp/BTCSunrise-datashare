@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-06T01:18:40.876367+00:00",
+  "price": 42996.0,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 5.9963,
+  "perp_cvd": -111.592,
+  "divergence": 117.5883,
+  "poc": 43250.0,
+  "vah": 43350.0,
+  "val": 43100.0,
+  "daily_rsi": 16.27,
+  "rsi_delta": -3.88,
+  "provisional_rsi": 16.13,
+  "rsi_close_date_et": "2026-12-05",
+  "analysis": "Aggressive derivative short positioning has pushed price below Value Area Low (43,100), yet positive spot CVD indicates passive spot absorption into extreme oversold RSI levels. A failure of short sellers to maintain acceptance below VAL risks triggering a violent leverage squeeze back toward the 43,250 POC.",
+  "key_risk": "Sustained volume acceptance below 43,000 initiating spot capitulation and cascade liquidations.",
+  "rsi_label": "Extreme Oversold"
+}
