@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-06T22:08:16.847856+00:00",
+  "price": 46236.9,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -120.4709,
+  "perp_cvd": -300.363,
+  "divergence": 179.8921,
+  "poc": 46600.0,
+  "vah": 46750.0,
+  "val": 46300.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 25.57,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Price has broken below the Value Area Low driven by aggressive perpetual contract market selling that significantly outpaces spot distribution. With daily RSI deeply in oversold territory, the market exhibits signs of seller exhaustion and heightened vulnerability to a short squeeze back into value.",
+  "key_risk": "Acceptance back above the 46,300 VAL triggering cascading buy stops toward the 46,600 POC.",
+  "rsi_label": "Oversold"
+}
