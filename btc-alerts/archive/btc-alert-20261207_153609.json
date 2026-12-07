@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T15:36:09.538078+00:00",
+  "price": 47381.0,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 5.1055,
+  "perp_cvd": -63.882,
+  "divergence": 68.9875,
+  "poc": 46400.0,
+  "vah": 46650.0,
+  "val": 46200.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 27.59,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Price expansion above the 46,650 VAH is driven by spot absorption trapping aggressive derivative short sellers. Continuation requires persistent spot buying to defend out-of-value acceptance given the heavy perp volume dominance.",
+  "key_risk": "Failure to hold above VAH (46,650) leading to rapid mean reversion toward the 46,400 POC.",
+  "rsi_label": "Oversold"
+}
