@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T00:05:16.823438+00:00",
+  "price": 46506.1,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 35.4037,
+  "perp_cvd": 377.433,
+  "divergence": -342.0293,
+  "poc": 46200.0,
+  "vah": 46500.0,
+  "val": 46200.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 25.81,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Price has marginally accepted above VAH at 46,500, but the move is heavily leverage-driven with perpetual swap delta significantly outpacing spot CVD. A lack of spot-led follow-through leaves this breakout highly vulnerable to exhaustion and rapid mean-reversion back into the value area.",
+  "key_risk": "Long liquidation cascade causing acceptance failure back below 46,500 VAH.",
+  "rsi_label": "Oversold"
+}
