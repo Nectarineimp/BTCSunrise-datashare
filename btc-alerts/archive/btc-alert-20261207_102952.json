@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T10:29:52.880701+00:00",
+  "price": 47886.1,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -126.7279,
+  "perp_cvd": -247.801,
+  "divergence": 121.0731,
+  "poc": 47950.0,
+  "vah": 48200.0,
+  "val": 47900.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 28.84,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Aggressive perpetual market selling has pushed price below the Value Area Low (47,900) into oversold RSI territory, driven primarily by leverage rather than heavy spot liquidation. A failure of spot sellers to follow through could trigger a sharp short-squeeze retest of the Point of Control at 47,950.",
+  "key_risk": "Failure to reclaim VAL at 47,900 versus sudden spot absorption triggering a late-short liquidation cascade.",
+  "rsi_label": "Oversold"
+}
