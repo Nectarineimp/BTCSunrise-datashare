@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T11:53:42.778274+00:00",
+  "price": 47304.5,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -133.2667,
+  "perp_cvd": 19.311,
+  "divergence": -152.5777,
+  "poc": 47600.0,
+  "vah": 47750.0,
+  "val": 47500.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 27.4,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Bitcoin has broken below Value Area Low at 47,500 driven by persistent spot net selling despite perp aggressive long positioning. This spot-perp CVD divergence creates a fragile market structure vulnerable to a long liquidation cascade.",
+  "key_risk": "Cascading perp long liquidations below 47,300 due to continued spot distribution and lack of spot bid support.",
+  "rsi_label": "Oversold"
+}
