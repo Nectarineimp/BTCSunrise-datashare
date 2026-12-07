@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T17:53:45.019651+00:00",
+  "price": 47370.6,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -30.8656,
+  "perp_cvd": 52.941,
+  "divergence": -83.8066,
+  "poc": 47350.0,
+  "vah": 47500.0,
+  "val": 47350.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 27.56,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Spot selling combined with aggressive perpetual buying below the Value Area Low indicates a structural mismatch in positioning. With price accepting below VAL and daily RSI oversold, unbacked perpetual longs face heightened liquidation risk unless spot buyers step in.",
+  "key_risk": "Cascading perpetual long liquidations triggered by ongoing spot distribution below Value Area Low (47350.0).",
+  "rsi_label": "Oversold"
+}
