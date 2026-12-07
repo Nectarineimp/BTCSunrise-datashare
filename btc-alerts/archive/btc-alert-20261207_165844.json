@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T16:58:44.839781+00:00",
+  "price": 47365.0,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -62.5854,
+  "perp_cvd": 195.829,
+  "divergence": -258.4144,
+  "poc": 47750.0,
+  "vah": 47900.0,
+  "val": 47450.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 27.55,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Price acceptance below VAL coupled with negative spot CVD highlights spot-led distribution taking control of the market. Persistent derivative buying against aggressive spot selling creates a high-probability long liquidation trap despite oversold daily RSI levels.",
+  "key_risk": "Cascading derivative long liquidations triggered by continued spot market selling below Value Area Low.",
+  "rsi_label": "Oversold"
+}
