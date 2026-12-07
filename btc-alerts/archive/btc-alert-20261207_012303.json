@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T01:23:03.170484+00:00",
+  "price": 46169.8,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 9.5732,
+  "perp_cvd": -9.2,
+  "divergence": 18.7732,
+  "poc": 46500.0,
+  "vah": 46650.0,
+  "val": 46450.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 25.51,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Spot accumulation is absorbing aggressive derivative shorting below the Value Area Low, creating a pronounced positive spot-perp CVD divergence. With daily RSI deeply oversold, perp over-extension increases the probability of a short-side leverage squeeze back toward the 46500 POC.",
+  "key_risk": "Perp aggressive selling overwhelming spot passive absorption, leading to acceptance below VAL and continued downside expansion.",
+  "rsi_label": "Oversold"
+}
