@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T10:48:42.190850+00:00",
+  "price": 47711.6,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -176.8799,
+  "perp_cvd": -344.933,
+  "divergence": 168.0531,
+  "poc": 47950.0,
+  "vah": 48200.0,
+  "val": 47800.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 28.41,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Price has broken below the Value Area Low at $47,850 driven primarily by aggressive derivative selling rather than spot distribution. With daily RSI in deep oversold territory and perp volume dominating price discovery, order flow indicates potential short exhaustion and heightened squeeze risk.",
+  "key_risk": "A violent reclaim of VAL ($47,850) triggering a cascading unwind of overextended perpetual short positions.",
+  "rsi_label": "Oversold"
+}
