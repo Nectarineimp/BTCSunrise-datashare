@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T08:18:41.712233+00:00",
+  "price": 48025.0,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -85.33,
+  "perp_cvd": 195.171,
+  "divergence": -280.501,
+  "poc": 48150.0,
+  "vah": 48300.0,
+  "val": 48050.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 29.17,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Price has lost the Value Area Low as aggressive spot distribution overrides speculative derivative buying. The stark negative spot-to-perp CVD divergence creates significant downside vulnerability for overleveraged perp longs.",
+  "key_risk": "Forced liquidation cascade of perp longs if spot selling continues to press price below 48,000.",
+  "rsi_label": "Oversold"
+}
