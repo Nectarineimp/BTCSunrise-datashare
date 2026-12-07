@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T13:40:13.139612+00:00",
+  "price": 46483.4,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -182.5187,
+  "perp_cvd": -405.708,
+  "divergence": 223.1893,
+  "poc": 47150.0,
+  "vah": 47250.0,
+  "val": 46850.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 25.79,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Aggressive perpetual shorting has pushed spot prices below the Value Area Low of 46,850 with perp volume heavily dominating overall market activity. Deeply oversold daily RSI levels alongside concentrated leverage shorting indicate an elevated risk of a violent short-squeeze retest back into value.",
+  "key_risk": "Short squeeze cascade triggered by perpetual position unwind above the Value Area Low at 46,850.",
+  "rsi_label": "Oversold"
+}
