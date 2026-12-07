@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T07:28:40.634726+00:00",
+  "price": 48267.78,
+  "regime": "Mean Reverting / Consolidation",
+  "spot_cvd": -79.9321,
+  "perp_cvd": 322.712,
+  "divergence": -402.6441,
+  "poc": 48150.0,
+  "vah": 48300.0,
+  "val": 48050.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 29.75,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Price rotating inside Value Area near POC ($48,150.00). Spot CVD delta is negative (-79.93 BTC).",
+  "key_risk": "Range chop between VAL ($48,050.00) and VAH ($48,300.00).",
+  "rsi_label": "Oversold"
+}
