@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T16:27:43.608132+00:00",
+  "price": 47599.6,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -21.2171,
+  "perp_cvd": 193.481,
+  "divergence": -214.6981,
+  "poc": 47750.0,
+  "vah": 47950.0,
+  "val": 47600.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 28.14,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Spot net selling has pushed price below the Value Area Low while aggressive derivative buyers attempt to absorb the breakdown. The pronounced negative CVD divergence signals trapped leverage long positioning, elevating the risk of a cascade liquidation toward lower support levels.",
+  "key_risk": "Derivative long liquidation cascade following sustained spot supply below VAL.",
+  "rsi_label": "Oversold"
+}
