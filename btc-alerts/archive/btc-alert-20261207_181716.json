@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T18:17:16.580025+00:00",
+  "price": 47881.57,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -127.643,
+  "perp_cvd": -341.855,
+  "divergence": 214.212,
+  "poc": 47350.0,
+  "vah": 47550.0,
+  "val": 47300.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 28.83,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Price has pushed above VAH at 47,550 despite negative spot and perp CVD deltas, indicating passive bid absorption of aggressive market sellers. Without aggressive spot volume driving the move, the extension above value area lacks structural backing and faces exhaustion risk.",
+  "key_risk": "Loss of VAH support at 47,550 triggering a mean-reversion cascade back toward the 47,350 POC.",
+  "rsi_label": "Oversold"
+}
