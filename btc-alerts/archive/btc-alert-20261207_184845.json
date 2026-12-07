@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T18:48:45.228025+00:00",
+  "price": 48232.81,
+  "regime": "Absorption at Resistance",
+  "spot_cvd": -153.2761,
+  "perp_cvd": -376.721,
+  "divergence": 223.4449,
+  "poc": 48100.0,
+  "vah": 48200.0,
+  "val": 47400.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 29.67,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Bitcoin is testing Value Area High at 48,200 despite net negative spot and perp CVD, signaling passive absorption of market sell orders. Continued lack of spot cumulative volume delta expansion risks an aggressive mean-reversion move back toward the 48,100 POC.",
+  "key_risk": "Lack of spot CVD participation leading to a VAH rejection and mean reversion toward the 48,100 POC.",
+  "rsi_label": "Oversold"
+}
