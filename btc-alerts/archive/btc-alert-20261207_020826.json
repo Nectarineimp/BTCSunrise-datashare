@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T02:08:26.954806+00:00",
+  "price": 46522.4,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -30.8255,
+  "perp_cvd": -209.75,
+  "divergence": 178.9246,
+  "poc": 46200.0,
+  "vah": 46350.0,
+  "val": 46000.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 25.82,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Price has pushed above the Value Area High (46,350) despite heavy aggressive perpetual selling, indicating short absorption and elevated potential for a leverage squeeze. However, passive spot demand must convert to aggressive spot buying to sustain this breakout given the ongoing negative CVD across both venues.",
+  "key_risk": "Failed breakout returning inside the Value Area below 46,350 VAH, leading to rapid perp long liquidations.",
+  "rsi_label": "Oversold"
+}
