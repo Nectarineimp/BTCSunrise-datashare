@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T04:28:14.461389+00:00",
+  "price": 47250.14,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -88.2826,
+  "perp_cvd": -163.807,
+  "divergence": 75.5244,
+  "poc": 47150.0,
+  "vah": 47250.0,
+  "val": 46900.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 27.26,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Price has marginally accepted above the Value Area High despite persistent negative spot and perp CVD, indicating passive absorption of aggressive market sellers. Oversold daily RSI paired with perp-heavy selling volume creates high probability of a short squeeze if 47,250 holds.",
+  "key_risk": "Failure to sustain acceptance above VAH (47,250) leading to a fast rotation back toward POC (47,150).",
+  "rsi_label": "Oversold"
+}
