@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T11:11:55.092493+00:00",
+  "price": 47649.4,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -177.3372,
+  "perp_cvd": -374.136,
+  "divergence": 196.7988,
+  "poc": 47950.0,
+  "vah": 48150.0,
+  "val": 47650.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 28.26,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Price has broken below the Value Area Low driven primarily by derivative order flow, as perpetual volume heavily outweighs spot volume. With daily momentum in oversold territory, aggressive short positioning creates elevated risk for a sharp leverage squeeze.",
+  "key_risk": "Perpetual short positioning concentration below VAL vulnerable to mean-reversion squeeze.",
+  "rsi_label": "Oversold"
+}
