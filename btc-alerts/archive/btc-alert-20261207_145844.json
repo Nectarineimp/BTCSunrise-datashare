@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T14:58:44.085687+00:00",
+  "price": 46184.3,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -60.5084,
+  "perp_cvd": -233.766,
+  "divergence": 173.2576,
+  "poc": 46550.0,
+  "vah": 46750.0,
+  "val": 46400.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 25.52,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Price has accepted below the Value Area Low of 46,400 driven primarily by aggressive derivative shorting rather than heavy spot distribution. With daily RSI in deep oversold territory and perp CVD delta significantly outstripping spot, the risk of a leverage-driven short squeeze or seller exhaustion is elevated.",
+  "key_risk": "Liquidation-driven short squeeze back above VAL (46,400) toward POC (46,550) due to overcrowded derivative short positioning.",
+  "rsi_label": "Oversold"
+}
