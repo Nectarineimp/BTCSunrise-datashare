@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T09:58:42.037753+00:00",
+  "price": 48080.0,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -51.6266,
+  "perp_cvd": -7.014,
+  "divergence": -44.6126,
+  "poc": 48550.0,
+  "vah": 48700.0,
+  "val": 48250.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 29.3,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Aggressive spot selling has pushed price below the Value Area Low (48,250) while perpetual traders build counter-trend long positions. This spot-driven breakdown creates severe downside squeeze risk for over-leveraged perps despite oversold daily RSI readings.",
+  "key_risk": "Cascading perp long liquidations if spot selling continues to breach psychological support at 48,000.",
+  "rsi_label": "Oversold"
+}
