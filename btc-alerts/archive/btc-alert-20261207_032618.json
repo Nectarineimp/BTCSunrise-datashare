@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T03:26:18.382802+00:00",
+  "price": 46899.9,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -33.8875,
+  "perp_cvd": 23.343,
+  "divergence": -57.2305,
+  "poc": 46950.0,
+  "vah": 47100.0,
+  "val": 46900.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 26.36,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Spot distribution is actively driving price acceptance below the Value Area Low while perpetual market participants aggressively attempt to bid the breakdown. This pronounced CVD divergence creates a fragile environment where trapped leverage longs face elevated liquidation risk without spot volume support.",
+  "key_risk": "Cascading liquidation of leveraged perp longs if spot selling accelerates below 46,900.",
+  "rsi_label": "Oversold"
+}
