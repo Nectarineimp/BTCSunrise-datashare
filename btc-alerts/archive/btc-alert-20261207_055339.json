@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T05:53:39.078394+00:00",
+  "price": 47740.2,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -30.5917,
+  "perp_cvd": 270.74,
+  "divergence": -301.3317,
+  "poc": 47500.0,
+  "vah": 47750.0,
+  "val": 47350.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 28.48,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Price is probing above VAH driven purely by aggressive derivative buying while spot flow remains net negative, creating a severe spot-perp CVD divergence. Without spot volume participation to back this move, the push above Value Area High carries high risk of leverage exhaustion and a mean-reverting fade back into the value area.",
+  "key_risk": "Perp-driven breakout failure resulting in long liquidations back toward POC at 47500.0.",
+  "rsi_label": "Oversold"
+}
