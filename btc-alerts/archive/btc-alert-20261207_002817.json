@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T00:28:17.293395+00:00",
+  "price": 46570.1,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -9.0054,
+  "perp_cvd": 424.592,
+  "divergence": -433.5974,
+  "poc": 46450.0,
+  "vah": 46550.0,
+  "val": 46300.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 25.87,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Price is probing acceptance above VAH driven strictly by perpetual leverage while spot CVD trends net negative. This severe spot-perp CVD divergence highlights a fragile derivative-led expansion prone to sharp liquidation cascades if spot flow fails to follow.",
+  "key_risk": "Lack of spot CVD confirmation above VAH exposing leveraged perp longs to a sharp rejection back into the value area towards POC.",
+  "rsi_label": "Oversold"
+}
