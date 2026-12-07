@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T22:43:54.508801+00:00",
+  "price": 47977.6,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -176.0005,
+  "perp_cvd": 202.215,
+  "divergence": -378.2155,
+  "poc": 47700.0,
+  "vah": 47850.0,
+  "val": 47650.0,
+  "daily_rsi": 28.26,
+  "rsi_delta": 2.19,
+  "provisional_rsi": 29.12,
+  "rsi_close_date_et": "2026-12-07",
+  "analysis": "Price has pushed above VAH predominantly driven by aggressive perpetual swap buying while spot CVD reflects active selling. This pronounced spot-perp divergence leaves the move fragile and vulnerable to long exhaustion back inside the value area.",
+  "key_risk": "Absence of spot bid absorption risking a failed breakout and violent unwind back below 47,850 VAH.",
+  "rsi_label": "Oversold"
+}
