@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T16:43:44.741652+00:00",
+  "price": 47492.7,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -34.9528,
+  "perp_cvd": 225.915,
+  "divergence": -260.8678,
+  "poc": 47750.0,
+  "vah": 47900.0,
+  "val": 47550.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 27.87,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Aggressive perpetual contract buying is being absorbed by spot distribution, pressing price below the Value Area Low of 47,550. This sharp spot-perp CVD divergence creates a fragile structure prone to a long liquidation cascade despite oversold daily RSI.",
+  "key_risk": "Cascading perpetual long liquidations triggered by continued spot distribution below VAL",
+  "rsi_label": "Oversold"
+}
