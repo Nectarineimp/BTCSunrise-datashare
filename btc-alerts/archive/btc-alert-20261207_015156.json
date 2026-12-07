@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T01:51:56.194791+00:00",
+  "price": 46276.0,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -46.5757,
+  "perp_cvd": -199.496,
+  "divergence": 152.9203,
+  "poc": 46000.0,
+  "vah": 46250.0,
+  "val": 45900.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 25.6,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Price is pushing above VAH (46,250) despite negative CVD across both spot and perp, signaling passive absorption of aggressive perp shorting. With daily RSI deeply oversold, the move lacks spot volume confirmation and risks a violent reversal if VAH acceptance fails.",
+  "key_risk": "Failed auction above 46,250 VAH triggering a rapid mean-reversion move down to the 46,000 POC.",
+  "rsi_label": "Oversold"
+}
