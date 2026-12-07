@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T13:58:43.677856+00:00",
+  "price": 46701.25,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -10.0498,
+  "perp_cvd": -335.972,
+  "divergence": 325.9222,
+  "poc": 46400.0,
+  "vah": 46750.0,
+  "val": 46350.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 25.99,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Price has breached above the Value Area High despite aggressive perpetual delta selling, signalling strong passive absorption of short liquidity. This structural CVD divergence leaves aggressive late shorts vulnerable to a short squeeze if VAH acceptance is sustained.",
+  "key_risk": "Failure to maintain acceptance above VAH (46,750), risking a sharp mean-reversion flush toward the POC at 46,400.",
+  "rsi_label": "Oversold"
+}
