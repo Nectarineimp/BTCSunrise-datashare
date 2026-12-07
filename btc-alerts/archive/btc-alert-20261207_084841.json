@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T08:48:41.794914+00:00",
+  "price": 48425.5,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -102.3117,
+  "perp_cvd": 53.9,
+  "divergence": -156.2117,
+  "poc": 48100.0,
+  "vah": 48400.0,
+  "val": 47750.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 30.12,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Price has expanded above VAH driven primarily by derivative volume, but negative spot CVD reveals active spot distribution and a lack of spot buyer participation. This structural divergence indicates low order flow conviction and a heightened risk of a failed breakout back into the value area.",
+  "key_risk": "Failed acceptance above VAH (48400.0) triggering long liquidations back toward the POC (48100.0).",
+  "rsi_label": "Oversold"
+}
