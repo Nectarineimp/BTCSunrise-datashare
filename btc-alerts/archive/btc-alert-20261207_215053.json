@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T21:50:53.540599+00:00",
+  "price": 47650.65,
+  "regime": "Absorption at Resistance",
+  "spot_cvd": -85.3272,
+  "perp_cvd": -69.258,
+  "divergence": -16.0692,
+  "poc": 47500.0,
+  "vah": 47650.0,
+  "val": 47500.0,
+  "daily_rsi": 28.26,
+  "rsi_delta": 2.19,
+  "provisional_rsi": 28.26,
+  "rsi_close_date_et": "2026-12-07",
+  "analysis": "Price is marginally probing above VAH despite negative 60m CVD across both spot and perps, pointing to passive limit absorption of aggressive market sellers. High perp volume concentration combined with oversold daily RSI heightens the risk of a mean-reverting rejection if spot volume fails to expand.",
+  "key_risk": "Failure to build acceptance above VAH at 47,650, triggering a mean-reversion move back inside the Value Area toward POC at 47,500.",
+  "rsi_label": "Oversold"
+}
