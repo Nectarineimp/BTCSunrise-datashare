@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T07:11:11.790541+00:00",
+  "price": 48310.2,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -64.4212,
+  "perp_cvd": 244.085,
+  "divergence": -308.5062,
+  "poc": 48150.0,
+  "vah": 48300.0,
+  "val": 48050.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 29.85,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Price has pushed above VAH driven entirely by aggressive perpetual buying against negative spot CVD. This strong divergence signals a leverage-fueled movement prone to sharp mean-reversion if spot bids fail to absorb.",
+  "key_risk": "Long liquidation cascade if price re-enters the Value Area below 48,300 VAH without spot buying support.",
+  "rsi_label": "Oversold"
+}
