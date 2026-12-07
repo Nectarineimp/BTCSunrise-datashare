@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T17:10:01.993551+00:00",
+  "price": 47449.9,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -109.7486,
+  "perp_cvd": 364.559,
+  "divergence": -474.3076,
+  "poc": 47750.0,
+  "vah": 47950.0,
+  "val": 47450.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 27.76,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Price has accepted below the Value Area Low as aggressive spot market selling outweighs unbacked perpetual buying. This pronounced CVD divergence creates severe downside liquidation risk for over-leveraged long positions.",
+  "key_risk": "Cascading perpetual long liquidations upon failure to reclaim Value Area Low at 47450.",
+  "rsi_label": "Oversold"
+}
