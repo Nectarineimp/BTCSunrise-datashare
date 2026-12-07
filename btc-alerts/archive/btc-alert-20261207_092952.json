@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T09:29:52.881214+00:00",
+  "price": 48349.9,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -74.9543,
+  "perp_cvd": 64.84,
+  "divergence": -139.7943,
+  "poc": 48550.0,
+  "vah": 48600.0,
+  "val": 48350.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 29.94,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Bitcoin is trading below the Value Area Low as aggressive spot selling contrasts directly with speculative derivative buying. This severe negative CVD divergence leaves leveraged perp longs highly vulnerable to a liquidation cascade if spot absorption fails to materialise.",
+  "key_risk": "Cascading liquidations of speculative perp longs below VAL (48,350) driven by persistent spot distribution.",
+  "rsi_label": "Oversold"
+}
