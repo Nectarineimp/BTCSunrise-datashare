@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-07T18:08:45.063051+00:00",
+  "price": 47771.5,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -50.7366,
+  "perp_cvd": -309.25,
+  "divergence": 258.5134,
+  "poc": 47350.0,
+  "vah": 47500.0,
+  "val": 47300.0,
+  "daily_rsi": 26.07,
+  "rsi_delta": 9.79,
+  "provisional_rsi": 28.56,
+  "rsi_close_date_et": "2026-12-06",
+  "analysis": "Price has accepted above VAH at 47,715 despite net-negative CVD across both spot and derivatives, signaling aggressive seller absorption. The heavy derivative volume dominance points to a leverage-driven squeeze that risks rapid mean-reversion without follow-through spot bid.",
+  "key_risk": "Failure to hold VAH at 47,500 triggering a liquidation-driven re-entry into the value area toward POC at 47,350.",
+  "rsi_label": "Oversold"
+}
