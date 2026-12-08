@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T00:37:39.007687+00:00",
+  "price": 47299.8,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -8.3015,
+  "perp_cvd": -43.861,
+  "divergence": 35.5595,
+  "poc": 47450.0,
+  "vah": 47650.0,
+  "val": 47300.0,
+  "daily_rsi": 28.26,
+  "rsi_delta": 2.19,
+  "provisional_rsi": 27.9,
+  "rsi_close_date_et": "2026-12-07",
+  "analysis": "Price has accepted below the Value Area Low driven primarily by aggressive perpetual market selling rather than spot distribution. Given oversold daily RSI levels and high perp-to-spot volume ratio, downside momentum faces significant short-side exhaustion risk.",
+  "key_risk": "Violent short-squeeze reclamation of Value Area Low at 47,300 USD triggered by leverage position unwinding.",
+  "rsi_label": "Oversold"
+}
