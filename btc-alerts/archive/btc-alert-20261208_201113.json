@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T20:11:13.618630+00:00",
+  "price": 47766.6,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 0.3845,
+  "perp_cvd": -134.472,
+  "divergence": 134.8565,
+  "poc": 47650.0,
+  "vah": 47750.0,
+  "val": 47450.0,
+  "daily_rsi": 28.31,
+  "rsi_delta": 2.25,
+  "provisional_rsi": 28.56,
+  "rsi_close_date_et": "2026-12-07",
+  "analysis": "Price has accepted above VAH at 47,750, driven by positive spot CVD absorbing aggressive perp short selling. The strong spot-led bid against oversold daily RSI levels supports upside continuation as long as VAH holds as support.",
+  "key_risk": "Failure to sustain acceptance above VAH (47,750) leading to a rapid mean-reversion back toward the POC at 47,650.",
+  "rsi_label": "Oversold"
+}
