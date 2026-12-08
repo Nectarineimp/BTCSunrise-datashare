@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T22:01:18.715359+00:00",
+  "price": 47363.34,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 20.2825,
+  "perp_cvd": 157.718,
+  "divergence": -137.4355,
+  "poc": 47450.0,
+  "vah": 47500.0,
+  "val": 47400.0,
+  "daily_rsi": 28.11,
+  "rsi_delta": -0.2,
+  "provisional_rsi": 27.99,
+  "rsi_close_date_et": "2026-12-08",
+  "analysis": "Perpetual aggressive buying is heavily diverging from sluggish spot CVD below the Value Area Low, signaling derivative-driven positioning without spot backing. With price accepting below VAL and daily RSI oversold, the market faces heightened liquidation risk if spot bids fail to materialize.",
+  "key_risk": "Cascade risk from unhedged perp long liquidations if price fails to reclaim VAL at 47,400.",
+  "rsi_label": "Oversold"
+}
