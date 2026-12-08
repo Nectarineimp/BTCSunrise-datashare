@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T18:26:09.631335+00:00",
+  "price": 47667.2,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 64.2076,
+  "perp_cvd": 285.016,
+  "divergence": -220.8084,
+  "poc": 46850.0,
+  "vah": 46950.0,
+  "val": 46350.0,
+  "daily_rsi": 28.31,
+  "rsi_delta": 2.25,
+  "provisional_rsi": 28.31,
+  "rsi_close_date_et": "2026-12-07",
+  "analysis": "Price has expanded above Value Area High at 46,950, driven predominantly by perpetual aggressive market buys rather than spot spot demand. Without spot volume confirmation, this leverage-fueled breakout leaves the market vulnerable to a swift mean-reversion back into the value area.",
+  "key_risk": "Perpetual long liquidation cascade triggered by a failure to hold acceptance above VAH at 46,950.",
+  "rsi_label": "Oversold"
+}
