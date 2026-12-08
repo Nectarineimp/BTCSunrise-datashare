@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T00:58:40.185955+00:00",
+  "price": 46912.4,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -15.944,
+  "perp_cvd": -361.622,
+  "divergence": 345.678,
+  "poc": 47450.0,
+  "vah": 47700.0,
+  "val": 47200.0,
+  "daily_rsi": 28.26,
+  "rsi_delta": 2.19,
+  "provisional_rsi": 27.51,
+  "rsi_close_date_et": "2026-12-07",
+  "analysis": "Price breakdown below the $47,200 Value Area Low is driven almost entirely by aggressive perpetual shorting with minimal spot participation. This extreme CVD divergence into daily oversold territory exposes over-leveraged shorts to high mean-reversion and squeeze risk back toward the $47,450 POC.",
+  "key_risk": "Cascading perpetual short liquidation triggering a sharp re-entry into the Value Area above $47,200.",
+  "rsi_label": "Oversold"
+}
