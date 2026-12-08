@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T02:33:57.497285+00:00",
+  "price": 46900.6,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 59.1583,
+  "perp_cvd": -209.25,
+  "divergence": 268.4083,
+  "poc": 46800.0,
+  "vah": 46900.0,
+  "val": 46750.0,
+  "daily_rsi": 28.26,
+  "rsi_delta": 2.19,
+  "provisional_rsi": 27.5,
+  "rsi_close_date_et": "2026-12-07",
+  "analysis": "Spot buying is absorbing aggressive perpetual swap shorting, driving price acceptance above the Value Area High (46,900) despite heavy derivative selling. This pronounced spot-perp CVD divergence sets up potential for a leverage short squeeze if price maintains acceptance above VAH.",
+  "key_risk": "Loss of acceptance above VAH (46,900.0) causing a rapid mean-reversion retest of the POC at 46,800.0.",
+  "rsi_label": "Oversold"
+}
