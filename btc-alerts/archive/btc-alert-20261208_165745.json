@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T16:57:45.122693+00:00",
+  "price": 46275.01,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -126.5892,
+  "perp_cvd": -76.151,
+  "divergence": -50.4382,
+  "poc": 46350.0,
+  "vah": 46500.0,
+  "val": 46300.0,
+  "daily_rsi": 28.31,
+  "rsi_delta": 2.25,
+  "provisional_rsi": 26.92,
+  "rsi_close_date_et": "2026-12-07",
+  "analysis": "Price has broken below the value area low at 46,300 driven by spot-led selling outstripping perpetual delta. While immediate order flow remains bearish, deeply oversold daily RSI metrics indicate high risk of downside exhaustion or a sharp squeeze back into value.",
+  "key_risk": "Short squeeze risk leading to rapid mean-reversion back above Value Area Low (46,300).",
+  "rsi_label": "Oversold"
+}
