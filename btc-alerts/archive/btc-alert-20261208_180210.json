@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T18:02:10.898345+00:00",
+  "price": 46950.44,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 56.8777,
+  "perp_cvd": 227.418,
+  "divergence": -170.5403,
+  "poc": 46850.0,
+  "vah": 46950.0,
+  "val": 46500.0,
+  "daily_rsi": 28.31,
+  "rsi_delta": 2.25,
+  "provisional_rsi": 27.58,
+  "rsi_close_date_et": "2026-12-07",
+  "analysis": "Price is testing acceptance above VAH driven primarily by derivative volume, with perp CVD significantly outstripping spot accumulation. This structural divergence in an oversold environment signals high risk of leverage exhaustion if spot buyers fail to provide follow-through support.",
+  "key_risk": "Lack of organic spot bid support leading to a quick rejection back inside the value area and long liquidations.",
+  "rsi_label": "Oversold"
+}
