@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T13:54:44.804648+00:00",
+  "price": 47747.3,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -75.7825,
+  "perp_cvd": -14.304,
+  "divergence": -61.4785,
+  "poc": 47450.0,
+  "vah": 47600.0,
+  "val": 47400.0,
+  "daily_rsi": 28.31,
+  "rsi_delta": 2.25,
+  "provisional_rsi": 28.51,
+  "rsi_close_date_et": "2026-12-07",
+  "analysis": "Price is trading above VAH at 47,600 despite strong negative Spot CVD (-75.78 BTC), pointing to passive spot absorption of market selling or leverage-driven buying. Derivatives volume heavily dominates spot volume by over 4.6x, leaving the price push above value vulnerable to a quick mean-reversion if leverage flows dry up.",
+  "key_risk": "Lack of aggressive spot market buying to validate acceptance above VAH (47,600).",
+  "rsi_label": "Oversold"
+}
