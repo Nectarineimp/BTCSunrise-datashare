@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T23:24:53.654303+00:00",
+  "price": 47353.3,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -60.5577,
+  "perp_cvd": 430.38,
+  "divergence": -490.9377,
+  "poc": 47500.0,
+  "vah": 47600.0,
+  "val": 47400.0,
+  "daily_rsi": 28.11,
+  "rsi_delta": -0.2,
+  "provisional_rsi": 27.97,
+  "rsi_close_date_et": "2026-12-08",
+  "analysis": "Aggressive perpetual buying is failing to support price as spot market selling pushes BTC below the Value Area Low. This pronounced spot-perp CVD divergence creates a high probability of a long liquidation cascade despite oversold daily RSI levels.",
+  "key_risk": "Cascading long liquidations triggered by persistent spot aggressive sell-side flow beneath 47,400 VAL.",
+  "rsi_label": "Oversold"
+}
