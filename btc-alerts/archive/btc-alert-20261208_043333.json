@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T04:33:33.483897+00:00",
+  "price": 47100.1,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 21.8224,
+  "perp_cvd": -163.501,
+  "divergence": 185.3234,
+  "poc": 47000.0,
+  "vah": 47100.0,
+  "val": 46900.0,
+  "daily_rsi": 28.26,
+  "rsi_delta": 2.19,
+  "provisional_rsi": 27.7,
+  "rsi_close_date_et": "2026-12-07",
+  "analysis": "Spot aggressive buying is absorbing heavy perpetual shorting, pushing price marginally above the 47,100 VAH boundary despite oversold higher-tf conditions. Continued spot delta expansion is required to sustain acceptance outside the value area and force a perpetual short squeeze.",
+  "key_risk": "Rejection back inside the Value Area below 47,100 triggering mean-reversion toward the 47,000 POC due to low relative spot volume.",
+  "rsi_label": "Oversold"
+}
