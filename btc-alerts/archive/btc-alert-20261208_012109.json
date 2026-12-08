@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T01:21:09.860373+00:00",
+  "price": 46749.9,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 12.2256,
+  "perp_cvd": -600.5,
+  "divergence": 612.7256,
+  "poc": 46900.0,
+  "vah": 47350.0,
+  "val": 46750.0,
+  "daily_rsi": 28.26,
+  "rsi_delta": 2.19,
+  "provisional_rsi": 27.35,
+  "rsi_close_date_et": "2026-12-07",
+  "analysis": "Aggressive perpetual selling is driving price below VAL while spot buyers absorb order flow, creating a clear CVD divergence in oversold conditions. High perpetual volume dominance increases the likelihood of short exhaustion and a mean-reversion squeeze back into the Value Area.",
+  "key_risk": "Continued perpetual market order selling overwhelming spot absorption and confirming downside acceptance below 46,750 VAL.",
+  "rsi_label": "Oversold"
+}
