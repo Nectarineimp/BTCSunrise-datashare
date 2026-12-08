@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T02:51:32.680902+00:00",
+  "price": 47396.8,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 79.0382,
+  "perp_cvd": 173.37,
+  "divergence": -94.3318,
+  "poc": 46750.0,
+  "vah": 46950.0,
+  "val": 46750.0,
+  "daily_rsi": 28.26,
+  "rsi_delta": 2.19,
+  "provisional_rsi": 28.0,
+  "rsi_close_date_et": "2026-12-07",
+  "analysis": "Price has broken out above VAH at 46950, but momentum is heavily dominated by perpetual leverage rather than spot accumulation. While recovering oversold RSI provides near-term tailwinds, the failure of spot CVD to match aggressive perp positioning elevates long squeeze and exhaustion risk.",
+  "key_risk": "Lack of spot bid follow-through risking a sharp leverage unwind back into the 46750-46950 value area.",
+  "rsi_label": "Oversold"
+}
