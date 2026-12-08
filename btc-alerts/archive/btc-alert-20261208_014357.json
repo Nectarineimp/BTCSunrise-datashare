@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T01:43:57.141047+00:00",
+  "price": 46798.6,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -1.1738,
+  "perp_cvd": -522.809,
+  "divergence": 521.6352,
+  "poc": 46900.0,
+  "vah": 47000.0,
+  "val": 46800.0,
+  "daily_rsi": 28.26,
+  "rsi_delta": 2.19,
+  "provisional_rsi": 27.4,
+  "rsi_close_date_et": "2026-12-07",
+  "analysis": "Perpetual futures are aggressively pushing price below the Value Area Low ($46,800) while spot CVD remains neutral, indicating heavy derivative-led shorting without spot distribution. With daily RSI in oversold territory and perps dominating volume, the market faces heightened risk of short-side exhaustion or a sharp squeeze back into value.",
+  "key_risk": "Leverage-driven short liquidation cascade forcing an aggressive reclaim of the $46,800 Value Area Low.",
+  "rsi_label": "Oversold"
+}
