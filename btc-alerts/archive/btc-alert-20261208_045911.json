@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T04:59:11.539907+00:00",
+  "price": 47166.8,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 20.5753,
+  "perp_cvd": -152.816,
+  "divergence": 173.3913,
+  "poc": 47000.0,
+  "vah": 47150.0,
+  "val": 47000.0,
+  "daily_rsi": 28.26,
+  "rsi_delta": 2.19,
+  "provisional_rsi": 27.76,
+  "rsi_close_date_et": "2026-12-07",
+  "analysis": "Price has accepted above VAH driven by positive spot CVD despite heavy perpetual swap sell flow. This bullish spot-perp CVD divergence highlights organic spot absorption lifting price out of the established value area.",
+  "key_risk": "Loss of price acceptance above VAH (47150.0) triggering a rapid mean-reversion back into the value area towards POC (47000.0).",
+  "rsi_label": "Oversold"
+}
