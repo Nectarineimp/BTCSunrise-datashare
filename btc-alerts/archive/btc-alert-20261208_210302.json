@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T21:03:02.864690+00:00",
+  "price": 47414.7,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 1.419,
+  "perp_cvd": -219.263,
+  "divergence": 220.682,
+  "poc": 47500.0,
+  "vah": 47750.0,
+  "val": 47450.0,
+  "daily_rsi": 28.11,
+  "rsi_delta": -0.2,
+  "provisional_rsi": 28.04,
+  "rsi_close_date_et": "2026-12-08",
+  "analysis": "Aggressive perpetual shorting has pushed price below the Value Area Low while spot CVD remains positive, signaling passive spot absorption of derivative sell volume. With daily RSI deeply oversold, the market exhibits high risk of a leverage short squeeze upon perpetual seller exhaustion.",
+  "key_risk": "Failure of spot passive bids to absorb perpetual market orders leading to sustained acceptance below the 47450 VAL.",
+  "rsi_label": "Oversold"
+}
