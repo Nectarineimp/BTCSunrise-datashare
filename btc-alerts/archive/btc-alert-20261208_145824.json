@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T14:58:24.953129+00:00",
+  "price": 47109.9,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -14.6253,
+  "perp_cvd": -276.723,
+  "divergence": 262.0977,
+  "poc": 47650.0,
+  "vah": 47750.0,
+  "val": 47450.0,
+  "daily_rsi": 28.31,
+  "rsi_delta": 2.25,
+  "provisional_rsi": 27.74,
+  "rsi_close_date_et": "2026-12-07",
+  "analysis": "Aggressive perpetual short-selling is driving price below VAL while spot CVD remains relatively passive, signaling downside leverage crowding. With daily RSI in oversold territory, the market faces heightened short exhaustion and mean-reversion squeeze risk back into the value area.",
+  "key_risk": "Cascading short squeeze triggered by spot bid absorption reclaiming VAL at 47,450.",
+  "rsi_label": "Oversold"
+}
