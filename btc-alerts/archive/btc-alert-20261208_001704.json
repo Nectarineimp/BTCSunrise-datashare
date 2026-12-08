@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T00:17:04.091274+00:00",
+  "price": 47404.4,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": -13.1376,
+  "perp_cvd": -3.12,
+  "divergence": -10.0176,
+  "poc": 47700.0,
+  "vah": 47850.0,
+  "val": 47550.0,
+  "daily_rsi": 28.26,
+  "rsi_delta": 2.19,
+  "provisional_rsi": 28.01,
+  "rsi_close_date_et": "2026-12-07",
+  "analysis": "Bitcoin has broken below the Value Area Low at 47,550, driven predominantly by aggressive spot selling as evidenced by a heavy negative spot CVD delta divergence. While order flow confirms bearish spot-driven conviction, an oversold daily RSI of 28.26 elevates the risk of downside exhaustion and mean-reversion.",
+  "key_risk": "Mean-reversion short squeeze triggered by deeply oversold daily RSI (28.26) and re-acceptance back above VAL at 47,550.",
+  "rsi_label": "Oversold"
+}
