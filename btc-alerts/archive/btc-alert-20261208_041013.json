@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T04:10:13.172891+00:00",
+  "price": 47051.6,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -3.7233,
+  "perp_cvd": -359.232,
+  "divergence": 355.5087,
+  "poc": 46900.0,
+  "vah": 47000.0,
+  "val": 46750.0,
+  "daily_rsi": 28.26,
+  "rsi_delta": 2.19,
+  "provisional_rsi": 27.65,
+  "rsi_close_date_et": "2026-12-07",
+  "analysis": "Price acceptance above VAH at 47,000 despite aggressive perpetual shorting indicates strong passive absorption of market sell orders. With daily RSI in oversold territory, trapped derivative shorts face elevated risk of triggering an upward squeeze.",
+  "key_risk": "Acceptance back inside the Value Area below VAH (47,000) on expanding spot volume.",
+  "rsi_label": "Oversold"
+}
