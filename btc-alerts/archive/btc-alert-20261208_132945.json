@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T13:29:45.051367+00:00",
+  "price": 47426.2,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -110.9912,
+  "perp_cvd": -604.956,
+  "divergence": 493.9649,
+  "poc": 47450.0,
+  "vah": 47750.0,
+  "val": 47450.0,
+  "daily_rsi": 28.31,
+  "rsi_delta": 2.25,
+  "provisional_rsi": 28.06,
+  "rsi_close_date_et": "2026-12-07",
+  "analysis": "Price has broken below the 47450 Value Area Low driven primarily by heavy perpetual swap shorting rather than aggressive spot distribution. With daily RSI in oversold territory, the over-extended leverage short positioning creates significant risk of a violent squeeze if spot absorption holds.",
+  "key_risk": "Cascading short squeeze forcing a sharp reclaim above the 47450 POC/VAL level.",
+  "rsi_label": "Oversold"
+}
