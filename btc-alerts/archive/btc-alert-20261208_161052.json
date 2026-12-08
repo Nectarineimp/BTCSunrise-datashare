@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T16:10:52.815848+00:00",
+  "price": 46385.92,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -61.5718,
+  "perp_cvd": -388.787,
+  "divergence": 327.2152,
+  "poc": 46450.0,
+  "vah": 46750.0,
+  "val": 46350.0,
+  "daily_rsi": 28.31,
+  "rsi_delta": 2.25,
+  "provisional_rsi": 27.03,
+  "rsi_close_date_et": "2026-12-07",
+  "analysis": "Aggressive perpetual selling has pushed price below the Value Area Low into oversold territory while spot CVD delta remains muted. This derivative-heavy selling imbalance increases the probability of a short squeeze back toward the Point of Control.",
+  "key_risk": "Sustained spot market liquidations accelerating structural acceptance below Value Area Low.",
+  "rsi_label": "Oversold"
+}
