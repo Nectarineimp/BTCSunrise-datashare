@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T21:57:25.120222+00:00",
+  "price": 47399.9,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 15.627,
+  "perp_cvd": 140.775,
+  "divergence": -125.148,
+  "poc": 47450.0,
+  "vah": 47500.0,
+  "val": 47400.0,
+  "daily_rsi": 28.11,
+  "rsi_delta": -0.2,
+  "provisional_rsi": 28.03,
+  "rsi_close_date_et": "2026-12-08",
+  "analysis": "Aggressive derivative buying is failing to push price back into the Value Area as passive spot sellers absorb the flow below 47,400.0 VAL. This heavy perp-to-spot CVD divergence highlights substantial risk of long exhaustion and liquidation cascades.",
+  "key_risk": "Long liquidation cascade triggered by aggressive perp buyers trapped below Value Area Low.",
+  "rsi_label": "Oversold"
+}
