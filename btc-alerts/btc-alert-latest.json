@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-08T14:50:44.573799+00:00",
-  "price": 47136.81,
+  "timestamp": "2026-12-08T14:55:44.577457+00:00",
+  "price": 47127.4,
   "regime": "Leverage Squeeze / Exhaustion Risk",
-  "spot_cvd": -2.3235,
-  "perp_cvd": -268.315,
-  "divergence": 265.9915,
+  "spot_cvd": -13.5779,
+  "perp_cvd": -266.743,
+  "divergence": 253.1651,
   "poc": 47650.0,
   "vah": 47750.0,
   "val": 47500.0,
@@ -12,7 +12,7 @@
   "rsi_delta": 2.25,
   "provisional_rsi": 27.76,
   "rsi_close_date_et": "2026-12-07",
-  "analysis": "Price testing liquidity below VAL at $47,136.81. Delta volume lacks high-conviction institutional participation.",
-  "key_risk": "Mean-reversion trap back toward Value Area POC ($47,650.00).",
+  "analysis": "Price has accepted below the Value Area Low at $47,500, driven overwhelmingly by aggressive derivative market selling rather than spot volume distribution. Given the passive spot participation and deeply oversold daily RSI, order flow signals an overextended downside move vulnerable to short exhaustion.",
+  "key_risk": "Leverage squeeze leading to a rapid reclaim of VAL ($47,500) due to crowded short perp positioning.",
   "rsi_label": "Oversold"
 }
