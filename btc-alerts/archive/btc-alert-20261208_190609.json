@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T19:06:09.813492+00:00",
+  "price": 47512.4,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 32.4459,
+  "perp_cvd": -397.683,
+  "divergence": 430.1289,
+  "poc": 46850.0,
+  "vah": 47550.0,
+  "val": 46700.0,
+  "daily_rsi": 28.31,
+  "rsi_delta": 2.25,
+  "provisional_rsi": 28.15,
+  "rsi_close_date_et": "2026-12-07",
+  "analysis": "Price is probing above the Value Area High (47,550) supported by positive spot CVD absorption despite aggressive perpetual selling pressure. This pronounced spot-perp CVD divergence creates high short-squeeze potential if spot buying maintains price acceptance above VAH.",
+  "key_risk": "Failure to hold acceptance above VAH (47,550), leading to a rapid mean-reversion retest of the POC at 46,850.",
+  "rsi_label": "Oversold"
+}
