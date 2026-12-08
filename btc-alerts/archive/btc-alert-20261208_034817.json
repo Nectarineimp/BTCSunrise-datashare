@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T03:48:17.411763+00:00",
+  "price": 46849.9,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 18.955,
+  "perp_cvd": -49.285,
+  "divergence": 68.24,
+  "poc": 47350.0,
+  "vah": 47500.0,
+  "val": 46850.0,
+  "daily_rsi": 28.26,
+  "rsi_delta": 2.19,
+  "provisional_rsi": 27.45,
+  "rsi_close_date_et": "2026-12-07",
+  "analysis": "Aggressive perpetual selling below the Value Area Low is encountering steady spot accumulation, producing a notable positive CVD divergence. With daily RSI in oversold territory, perpetual shorts face heightened liquidity squeeze risk if spot absorption holds.",
+  "key_risk": "Failure of spot absorption to hold the Value Area Low boundary, enabling aggressive perp flow to force price discovery lower.",
+  "rsi_label": "Oversold"
+}
