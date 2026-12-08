@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T20:40:09.896574+00:00",
+  "price": 47750.84,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 1.4291,
+  "perp_cvd": -42.548,
+  "divergence": 43.9771,
+  "poc": 47650.0,
+  "vah": 47750.0,
+  "val": 47600.0,
+  "daily_rsi": 28.31,
+  "rsi_delta": 2.25,
+  "provisional_rsi": 28.52,
+  "rsi_close_date_et": "2026-12-07",
+  "analysis": "Spot flow is actively absorbing heavy derivative short-selling, driving price marginally above the Value Area High at $47,750 within an oversold higher-tf context. Continued spot absorption above VAH is required to validate the breakout and force a short squeeze on overextended perp positions.",
+  "key_risk": "Failure to maintain acceptance above VAH ($47,750), risking a mean-reversion rotation back to the POC at $47,650.",
+  "rsi_label": "Oversold"
+}
