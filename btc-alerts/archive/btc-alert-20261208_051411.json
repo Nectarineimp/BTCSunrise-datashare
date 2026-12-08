@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T05:14:11.592740+00:00",
+  "price": 47371.1,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 28.4097,
+  "perp_cvd": 246.431,
+  "divergence": -218.0213,
+  "poc": 47050.0,
+  "vah": 47300.0,
+  "val": 47050.0,
+  "daily_rsi": 28.26,
+  "rsi_delta": 2.19,
+  "provisional_rsi": 27.97,
+  "rsi_close_date_et": "2026-12-07",
+  "analysis": "Price has accepted above VAH, but the move is disproportionately driven by perpetual futures leverage rather than spot market accumulation. Without spot volume confirmation, this breakout remains highly susceptible to aggressive seller absorption and long liquidations.",
+  "key_risk": "Lack of spot volume confirmation leaving leveraged long positions vulnerable to rapid mean-reversion back into the value area.",
+  "rsi_label": "Oversold"
+}
