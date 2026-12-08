@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T22:36:19.356848+00:00",
+  "price": 47578.81,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 50.7426,
+  "perp_cvd": 156.468,
+  "divergence": -105.7254,
+  "poc": 47400.0,
+  "vah": 47500.0,
+  "val": 47300.0,
+  "daily_rsi": 28.11,
+  "rsi_delta": -0.2,
+  "provisional_rsi": 28.4,
+  "rsi_close_date_et": "2026-12-08",
+  "analysis": "Price has expanded above VAH at 47,500, but the move is heavily driven by perpetual futures buyers rather than organic spot demand. With perp volume over four times spot volume and significant negative CVD divergence, the breakout lacks spot conviction and is vulnerable to a sharp long liquidation cascade.",
+  "key_risk": "Lack of spot market follow-through leading to a failure to hold above VAH (47,500) and triggering long liquidations.",
+  "rsi_label": "Oversold"
+}
