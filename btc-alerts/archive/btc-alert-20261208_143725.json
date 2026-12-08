@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T14:37:25.337695+00:00",
+  "price": 47367.74,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 3.8473,
+  "perp_cvd": -92.33,
+  "divergence": 96.1773,
+  "poc": 47500.0,
+  "vah": 47700.0,
+  "val": 47500.0,
+  "daily_rsi": 28.31,
+  "rsi_delta": 2.25,
+  "provisional_rsi": 28.0,
+  "rsi_close_date_et": "2026-12-07",
+  "analysis": "Aggressive perpetual market selling has pushed price below the Value Area Low despite positive spot CVD absorption, generating a significant delta divergence. With daily RSI reaching oversold territory, overloaded short leverage presents substantial risk of a mean-reversion squeeze back into the value area.",
+  "key_risk": "Perpetual order flow momentum accelerating lower and invalidating spot absorption at key support levels.",
+  "rsi_label": "Oversold"
+}
