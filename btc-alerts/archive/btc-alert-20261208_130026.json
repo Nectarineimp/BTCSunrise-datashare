@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T13:00:26.494413+00:00",
+  "price": 47579.9,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -28.0185,
+  "perp_cvd": -304.332,
+  "divergence": 276.3135,
+  "poc": 47700.0,
+  "vah": 47800.0,
+  "val": 47600.0,
+  "daily_rsi": 28.31,
+  "rsi_delta": 2.25,
+  "provisional_rsi": 28.22,
+  "rsi_close_date_et": "2026-12-07",
+  "analysis": "Aggressive perpetual market selling has pushed price slightly below the Value Area Low without matching spot volume confirmation. The strong spot-perp CVD divergence combined with oversold RSI conditions points to impending derivative seller exhaustion.",
+  "key_risk": "Lack of spot absorption allowing aggressive perp shorts to breakdown price further below 47,600.",
+  "rsi_label": "Oversold"
+}
