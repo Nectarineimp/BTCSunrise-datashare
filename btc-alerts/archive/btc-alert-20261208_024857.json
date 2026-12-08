@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T02:48:57.532177+00:00",
+  "price": 47341.0,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 62.094,
+  "perp_cvd": 146.612,
+  "divergence": -84.518,
+  "poc": 46750.0,
+  "vah": 46950.0,
+  "val": 46750.0,
+  "daily_rsi": 28.26,
+  "rsi_delta": 2.19,
+  "provisional_rsi": 27.94,
+  "rsi_close_date_et": "2026-12-07",
+  "analysis": "Price has broken above the Value Area High driven predominantly by derivative leverage rather than spot market accumulation. While short-term upside momentum persists, the strong negative spot-to-perp CVD divergence elevates the risk of a sharp leverage-driven exhaustion selloff.",
+  "key_risk": "Lack of spot bid follow-through triggering a rapid mean-reversion back below VAH (46,950.0).",
+  "rsi_label": "Oversold"
+}
