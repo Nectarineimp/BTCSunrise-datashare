@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T20:07:23.941935+00:00",
+  "price": 47750.53,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -1.616,
+  "perp_cvd": -139.201,
+  "divergence": 137.585,
+  "poc": 47650.0,
+  "vah": 47750.0,
+  "val": 47450.0,
+  "daily_rsi": 28.31,
+  "rsi_delta": 2.25,
+  "provisional_rsi": 28.52,
+  "rsi_close_date_et": "2026-12-07",
+  "analysis": "Aggressive derivative shorting is currently being absorbed at the Value Area High threshold while spot order flow remains virtually neutral. With daily RSI deeply oversold, failure by perp sellers to drive price back inside the value area poses significant short-squeeze risk.",
+  "key_risk": "Acceptance back below VAH (47,750.0) triggering a mean-reversion move toward the POC (47,650.0).",
+  "rsi_label": "Oversold"
+}
