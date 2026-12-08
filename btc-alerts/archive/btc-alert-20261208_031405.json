@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T03:14:05.901743+00:00",
+  "price": 46981.93,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 20.0652,
+  "perp_cvd": 264.106,
+  "divergence": -244.0408,
+  "poc": 47350.0,
+  "vah": 47500.0,
+  "val": 47100.0,
+  "daily_rsi": 28.26,
+  "rsi_delta": 2.19,
+  "provisional_rsi": 27.58,
+  "rsi_close_date_et": "2026-12-07",
+  "analysis": "Price trades below the Value Area Low (47,100) driven predominantly by aggressive derivative buyers (+264 Perp CVD) lacking spot follow-through (+20 Spot CVD). This heavy leverage positioning outside value creates acute risk of a long liquidation squeeze if spot bids do not materialize.",
+  "key_risk": "Trapped leverage long positions below VAL vulnerable to a liquidation cascade",
+  "rsi_label": "Oversold"
+}
