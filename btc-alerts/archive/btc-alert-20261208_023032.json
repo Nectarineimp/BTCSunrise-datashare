@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-08T02:30:32.827949+00:00",
+  "price": 46901.0,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 59.1583,
+  "perp_cvd": -223.162,
+  "divergence": 282.3203,
+  "poc": 46800.0,
+  "vah": 46900.0,
+  "val": 46750.0,
+  "daily_rsi": 28.26,
+  "rsi_delta": 2.19,
+  "provisional_rsi": 27.5,
+  "rsi_close_date_et": "2026-12-07",
+  "analysis": "Spot CVD accumulation is pushing price marginally above VAH while absorbing heavy aggressive perp short volume. With daily RSI deeply oversold, trapped perp shorts risk triggering an upward leverage squeeze if price maintains acceptance above 46,900.",
+  "key_risk": "Failure to maintain acceptance above VAH (46,900), risking a rapid mean-reversion move down to POC (46,800).",
+  "rsi_label": "Oversold"
+}
