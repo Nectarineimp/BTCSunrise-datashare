@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-09T02:01:30.989158+00:00",
+  "price": 47671.0,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -143.2642,
+  "perp_cvd": 29.285,
+  "divergence": -172.5492,
+  "poc": 47400.0,
+  "vah": 47550.0,
+  "val": 47350.0,
+  "daily_rsi": 28.11,
+  "rsi_delta": -0.2,
+  "provisional_rsi": 28.65,
+  "rsi_close_date_et": "2026-12-08",
+  "analysis": "Price has pushed above VAH driven entirely by perp market aggression while spot CVD displays significant distribution. This severe spot-perp negative divergence indicates a fragile, leverage-led expansion that lacks spot spot-led conviction.",
+  "key_risk": "Failed breakout rejection back below VAH at 47,550 triggering a perp long liquidation cascade.",
+  "rsi_label": "Oversold"
+}
