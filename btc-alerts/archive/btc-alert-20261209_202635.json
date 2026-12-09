@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-09T20:26:35.159125+00:00",
+  "price": 49853.6,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -11.2764,
+  "perp_cvd": 599.94,
+  "divergence": -611.2164,
+  "poc": 49900.0,
+  "vah": 50250.0,
+  "val": 49850.0,
+  "daily_rsi": 28.14,
+  "rsi_delta": -0.17,
+  "provisional_rsi": 34.25,
+  "rsi_close_date_et": "2026-12-08",
+  "analysis": "Price has broken below the Value Area Low at $49,850 driven by aggressive perpetual buying against negative spot delta, creating severe CVD divergence. The dominance of leveraged futures positioning in an oversold RSI territory leaves the market highly vulnerable to an immediate liquidation squeeze.",
+  "key_risk": "Cascading long liquidations if perpetual aggressors fail to reclaim and hold above the Value Area Low ($49,850).",
+  "rsi_label": "Oversold"
+}
