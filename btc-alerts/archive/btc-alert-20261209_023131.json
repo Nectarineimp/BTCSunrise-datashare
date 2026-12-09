@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-09T02:31:31.174604+00:00",
+  "price": 47772.86,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -100.3244,
+  "perp_cvd": 110.124,
+  "divergence": -210.4484,
+  "poc": 47400.0,
+  "vah": 47700.0,
+  "val": 47350.0,
+  "daily_rsi": 28.11,
+  "rsi_delta": -0.2,
+  "provisional_rsi": 28.94,
+  "rsi_close_date_et": "2026-12-08",
+  "analysis": "Price has expanded above VAH driven entirely by aggressive perpetual long positioning despite active spot distribution. Without spot CVD confirmation, this derivative-led breakout faces significant risk of a leverage flush back toward POC.",
+  "key_risk": "Spot CVD divergence leading to a sharp unwind of leveraged long positions below VAH at 47,700.",
+  "rsi_label": "Oversold"
+}
