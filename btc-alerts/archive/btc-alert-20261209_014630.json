@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-09T01:46:30.923034+00:00",
+  "price": 47503.1,
+  "regime": "Absorption at Resistance",
+  "spot_cvd": -174.1244,
+  "perp_cvd": -107.704,
+  "divergence": -66.4204,
+  "poc": 47400.0,
+  "vah": 47500.0,
+  "val": 47350.0,
+  "daily_rsi": 28.11,
+  "rsi_delta": -0.2,
+  "provisional_rsi": 28.18,
+  "rsi_close_date_et": "2026-12-08",
+  "analysis": "Price has accepted above the Value Area High despite net negative market delta across both spot and derivative venues. This divergence indicates passive limit absorption of aggressive market sellers, though the lack of spot market buying heightens the risk of a swift push back into the value area.",
+  "key_risk": "Failure of passive bids to hold VAH at 47500.0 triggering a mean-reversion retest toward the POC at 47400.0.",
+  "rsi_label": "Oversold"
+}
