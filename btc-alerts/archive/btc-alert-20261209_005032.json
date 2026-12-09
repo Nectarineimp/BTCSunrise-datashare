@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-09T00:50:32.039248+00:00",
+  "price": 47489.4,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -57.4624,
+  "perp_cvd": -278.575,
+  "divergence": 221.1126,
+  "poc": 47200.0,
+  "vah": 47450.0,
+  "val": 47200.0,
+  "daily_rsi": 28.11,
+  "rsi_delta": -0.2,
+  "provisional_rsi": 28.14,
+  "rsi_close_date_et": "2026-12-08",
+  "analysis": "Price acceptance above Value Area High despite negative cumulative volume delta indicates strong passive absorption of aggressive perp shorting. Heavy derivative selling into oversold daily conditions creates significant potential for a short squeeze expansion.",
+  "key_risk": "Loss of VAH acceptance at 47450.0 triggering a quick mean-reversion move down to POC at 47200.0",
+  "rsi_label": "Oversold"
+}
