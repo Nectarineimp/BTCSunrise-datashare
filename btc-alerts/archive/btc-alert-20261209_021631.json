@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-09T02:16:31.053584+00:00",
+  "price": 47673.1,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -125.7526,
+  "perp_cvd": 17.395,
+  "divergence": -143.1476,
+  "poc": 47400.0,
+  "vah": 47600.0,
+  "val": 47300.0,
+  "daily_rsi": 28.11,
+  "rsi_delta": -0.2,
+  "provisional_rsi": 28.66,
+  "rsi_close_date_et": "2026-12-08",
+  "analysis": "Price has pushed above VAH at 47,600 driven by derivative buying, yet spot CVD remains firmly negative at -125.6 BTC. This pronounced spot-perp divergence indicates a fragile leverage-led breakout susceptible to rapid exhaustion and mean-reversion.",
+  "key_risk": "Spot distribution absorbing perp long momentum, risking a sharp rejection back inside the Value Area toward POC at 47,400.",
+  "rsi_label": "Oversold"
+}
