@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-09T02:43:45.479152+00:00",
+  "price": 47394.0,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -90.0421,
+  "perp_cvd": 7.794,
+  "divergence": -97.8361,
+  "poc": 47650.0,
+  "vah": 47800.0,
+  "val": 47450.0,
+  "daily_rsi": 28.11,
+  "rsi_delta": -0.2,
+  "provisional_rsi": 28.02,
+  "rsi_close_date_et": "2026-12-08",
+  "analysis": "Aggressive spot market selling is driving price acceptance below the Value Area Low at 47,450 despite counter-trend perp long absorption. The severe negative CVD divergence leaves speculative leverage highly vulnerable to a liquidation cascade if spot selling persists.",
+  "key_risk": "Perp long liquidation cascade below VAL driven by sustained spot market order distribution.",
+  "rsi_label": "Oversold"
+}
