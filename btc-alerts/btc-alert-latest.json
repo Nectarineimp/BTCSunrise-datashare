@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-10T18:44:06.307942+00:00",
-  "price": 47408.6,
+  "timestamp": "2026-12-10T18:45:40.118961+00:00",
+  "price": 47405.9,
   "regime": "Leverage Squeeze / Exhaustion Risk",
-  "spot_cvd": -24.9074,
-  "perp_cvd": -38.174,
-  "divergence": 13.2666,
+  "spot_cvd": -25.1089,
+  "perp_cvd": -48.134,
+  "divergence": 23.0251,
   "poc": 47500.0,
   "vah": 47650.0,
   "val": 47450.0,
@@ -12,7 +12,7 @@
   "rsi_delta": 6.82,
   "provisional_rsi": 31.61,
   "rsi_close_date_et": "2026-12-09",
-  "analysis": "Price testing liquidity below VAL at $47,408.60. Delta volume lacks high-conviction institutional participation.",
-  "key_risk": "Mean-reversion trap back toward Value Area POC ($47,500.00).",
+  "analysis": "Price has traded below the Value Area Low at 47,450 driven primarily by heavy aggressive derivative market selling. The significant perp-to-spot CVD divergence indicates a derivative-led breakdown with heightened risk of short exhaustion if spot absorption occurs.",
+  "key_risk": "Spot CVD non-confirmation triggering a sudden derivative short squeeze back inside the Value Area.",
   "rsi_label": "Bearish"
 }
