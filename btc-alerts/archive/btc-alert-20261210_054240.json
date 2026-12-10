@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-10T05:42:40.963292+00:00",
+  "price": 48595.9,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": -126.6646,
+  "perp_cvd": -116.538,
+  "divergence": -10.1266,
+  "poc": 48750.0,
+  "vah": 48850.0,
+  "val": 48600.0,
+  "daily_rsi": 33.92,
+  "rsi_delta": 5.78,
+  "provisional_rsi": 32.49,
+  "rsi_close_date_et": "2026-12-09",
+  "analysis": "Price has broken below the Value Area Low at 48,600 with synchronized negative delta across both spot and perpetual venues. Spot CVD leading the aggressive sell-side volume confirms institutional distribution with strong bearish conviction.",
+  "key_risk": "Potential liquidity sweep and sharp mean-reversion back above the Value Area Low (48,600), triggering a leverage short-squeeze.",
+  "rsi_label": "Bearish"
+}
