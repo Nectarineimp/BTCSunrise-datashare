@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-10T10:24:03.285272+00:00",
+  "price": 47800.33,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 99.5246,
+  "perp_cvd": -369.462,
+  "divergence": 468.9865,
+  "poc": 47650.0,
+  "vah": 47800.0,
+  "val": 47550.0,
+  "daily_rsi": 33.92,
+  "rsi_delta": 5.78,
+  "provisional_rsi": 31.55,
+  "rsi_close_date_et": "2026-12-09",
+  "analysis": "Price is testing acceptance above VAH supported by positive spot CVD delta offsetting heavy perp selling. Spot absorption of aggressive derivative shorting creates conditions for a short-squeeze extension.",
+  "key_risk": "Failure to maintain price acceptance above VAH (47,800) leading to a rapid mean-reversion back toward POC (47,650).",
+  "rsi_label": "Bearish"
+}
