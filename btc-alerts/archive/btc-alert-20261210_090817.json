@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-10T09:08:17.977032+00:00",
+  "price": 47604.62,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 5.4456,
+  "perp_cvd": -464.292,
+  "divergence": 469.7376,
+  "poc": 48200.0,
+  "vah": 48300.0,
+  "val": 48050.0,
+  "daily_rsi": 33.92,
+  "rsi_delta": 5.78,
+  "provisional_rsi": 31.33,
+  "rsi_close_date_et": "2026-12-09",
+  "analysis": "Aggressive perpetual short selling is driving price action below the Value Area Low (48,050) while spot CVD displays mild passive absorption. The pronounced CVD divergence highlights potential downside exhaustion and heightens the probability of a short squeeze back toward the POC at 48,200.",
+  "key_risk": "Continued perpetual aggressive selling without spot bid follow-through, leading to sustained acceptance below 47,500.",
+  "rsi_label": "Bearish"
+}
