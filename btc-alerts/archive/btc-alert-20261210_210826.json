@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-10T21:08:26.665890+00:00",
+  "price": 47252.1,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 165.5401,
+  "perp_cvd": 243.079,
+  "divergence": -77.5389,
+  "poc": 47400.0,
+  "vah": 47550.0,
+  "val": 47400.0,
+  "daily_rsi": 31.54,
+  "rsi_delta": -3.42,
+  "provisional_rsi": 31.43,
+  "rsi_close_date_et": "2026-12-10",
+  "analysis": "Bitcoin is trading below the Value Area Low with positive net buying CVD driven predominantly by derivatives, indicating passive absorption of aggressive long flow. Without spot-led conviction to reclaim 47,400, the current leverage-heavy attempt remains highly vulnerable to exhaustion or a liquidation flush.",
+  "key_risk": "Failure to reclaim VAL at 47,400 triggering long liquidation cascades into lower liquidity pockets.",
+  "rsi_label": "Bearish"
+}
