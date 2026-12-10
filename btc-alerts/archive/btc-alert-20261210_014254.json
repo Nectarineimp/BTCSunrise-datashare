@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-10T01:42:54.558869+00:00",
+  "price": 49235.2,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -122.0196,
+  "perp_cvd": 85.031,
+  "divergence": -207.0506,
+  "poc": 49550.0,
+  "vah": 49800.0,
+  "val": 49500.0,
+  "daily_rsi": 33.92,
+  "rsi_delta": 5.78,
+  "provisional_rsi": 33.29,
+  "rsi_close_date_et": "2026-12-09",
+  "analysis": "Price acceptance below Value Area Low (49,500) is driven by aggressive spot selling despite net-positive derivative buying. This bearish CVD divergence with spot distribution leaves long positions vulnerable to a liquidation cascade.",
+  "key_risk": "Cascade of long liquidations if spot selling continues below 49,200 without reclaiming VAL at 49,500.",
+  "rsi_label": "Bearish"
+}
