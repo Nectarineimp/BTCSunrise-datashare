@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-10T10:03:53.714819+00:00",
+  "price": 47771.3,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 99.1094,
+  "perp_cvd": 355.681,
+  "divergence": -256.5716,
+  "poc": 47600.0,
+  "vah": 47700.0,
+  "val": 47500.0,
+  "daily_rsi": 33.92,
+  "rsi_delta": 5.78,
+  "provisional_rsi": 31.52,
+  "rsi_close_date_et": "2026-12-09",
+  "analysis": "Price has pushed above VAH at 47700.0, but the move is disproportionately driven by aggressive derivative buying rather than spot accumulation. With perp volume dominating and spot CVD lagging, the rally shows strong leverage characteristics vulnerable to sharp exhaustion.",
+  "key_risk": "Failure to maintain acceptance above VAH (47700.0) triggering a perp long liquidation cascade back into the Value Area.",
+  "rsi_label": "Bearish"
+}
