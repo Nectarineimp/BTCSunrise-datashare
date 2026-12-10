@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-10T18:09:06.169563+00:00",
+  "price": 47493.8,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -10.5116,
+  "perp_cvd": -84.041,
+  "divergence": 73.5294,
+  "poc": 47550.0,
+  "vah": 47650.0,
+  "val": 47500.0,
+  "daily_rsi": 34.96,
+  "rsi_delta": 6.82,
+  "provisional_rsi": 31.7,
+  "rsi_close_date_et": "2026-12-09",
+  "analysis": "Aggressive perpetual swap selling has driven price below the Value Area Low while spot CVD remains relatively passive, indicating derivative-heavy downside pressure. This severe perp-to-spot CVD divergence increases short-exhaustion risk and sets up a potential mean-reversion squeeze if spot absorption holds.",
+  "key_risk": "Sustained derivative aggressive selling triggering spot-driven liquidation cascades below 47,400.",
+  "rsi_label": "Bearish"
+}
