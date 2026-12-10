@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-10T04:31:18.876275+00:00",
+  "price": 48798.7,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -104.5634,
+  "perp_cvd": -128.112,
+  "divergence": 23.5486,
+  "poc": 48850.0,
+  "vah": 49000.0,
+  "val": 48800.0,
+  "daily_rsi": 33.92,
+  "rsi_delta": 5.78,
+  "provisional_rsi": 32.74,
+  "rsi_close_date_et": "2026-12-09",
+  "analysis": "Price has broken below the Value Area Low at 48,800 under dominant perpetual swap net selling. While spot delta confirms selling pressure, oversold momentum metrics and perpetual volume dominance point to potential short-side exhaustion.",
+  "key_risk": "A fast reclaim above VAL (48,800.0) triggering a forced short-cover rally toward POC.",
+  "rsi_label": "Bearish"
+}
