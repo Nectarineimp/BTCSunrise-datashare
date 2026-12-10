@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-10T21:44:07.228474+00:00",
+  "price": 47248.4,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 52.5086,
+  "perp_cvd": 158.459,
+  "divergence": -105.9504,
+  "poc": 47400.0,
+  "vah": 47500.0,
+  "val": 47300.0,
+  "daily_rsi": 31.54,
+  "rsi_delta": -3.42,
+  "provisional_rsi": 31.43,
+  "rsi_close_date_et": "2026-12-10",
+  "analysis": "Bitcoin has accepted below the Value Area Low at 47,300 despite aggressive leveraged derivative buying, indicating spot passive absorption of perp longs. Weak spot participation leaves speculative buyers vulnerable to a cascade liquidation event if price remains below value.",
+  "key_risk": "Cascading long liquidations due to heavy perp overhang and failure to reclaim VAL at 47,300.",
+  "rsi_label": "Bearish"
+}
