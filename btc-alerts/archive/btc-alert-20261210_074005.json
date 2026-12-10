@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-10T07:40:05.005629+00:00",
+  "price": 48449.8,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": -121.6485,
+  "perp_cvd": -72.659,
+  "divergence": -48.9895,
+  "poc": 48500.0,
+  "vah": 48800.0,
+  "val": 48450.0,
+  "daily_rsi": 33.92,
+  "rsi_delta": 5.78,
+  "provisional_rsi": 32.32,
+  "rsi_close_date_et": "2026-12-09",
+  "analysis": "Aggressive spot net-selling is driving price below the Value Area Low of 48,450 with spot CVD leading perpetual delta to the downside. While order flow confirms downside directional conviction, provisional RSI approaching oversold territory indicates potential seller exhaustion at support.",
+  "key_risk": "Failure to hold acceptance below VAL (48,450) triggering a short-covering bounce back into the value area toward POC at 48,500.",
+  "rsi_label": "Bearish"
+}
