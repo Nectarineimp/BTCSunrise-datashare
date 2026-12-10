@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-10T21:57:56.659677+00:00",
+  "price": 47452.44,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 74.7462,
+  "perp_cvd": -13.221,
+  "divergence": 87.9672,
+  "poc": 47250.0,
+  "vah": 47450.0,
+  "val": 47250.0,
+  "daily_rsi": 31.54,
+  "rsi_delta": -3.42,
+  "provisional_rsi": 31.81,
+  "rsi_close_date_et": "2026-12-10",
+  "analysis": "Spot CVD aggressive buying is pushing price marginally above VAH despite derivative short absorption. Continued acceptance above 47,450 is required to confirm structural expansion out of the value area against broader daily bearish momentum.",
+  "key_risk": "Rejection back inside VAH (47,450) triggering a rapid mean-reversion move down to POC (47,250).",
+  "rsi_label": "Bearish"
+}
