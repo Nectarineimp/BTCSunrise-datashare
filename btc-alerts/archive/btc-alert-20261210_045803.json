@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-10T04:58:03.182912+00:00",
+  "price": 48861.93,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -87.4822,
+  "perp_cvd": 16.899,
+  "divergence": -104.3812,
+  "poc": 48900.0,
+  "vah": 49000.0,
+  "val": 48850.0,
+  "daily_rsi": 33.92,
+  "rsi_delta": 5.78,
+  "provisional_rsi": 32.82,
+  "rsi_close_date_et": "2026-12-09",
+  "analysis": "Bitcoin has broken below the Value Area Low driven by aggressive spot distribution while derivative traders absorb selling with net-long positioning. This pronounced CVD divergence creates immediate vulnerability to a long liquidation squeeze if spot pressure continues.",
+  "key_risk": "Aggressive spot selling triggering a long liquidation cascade below the Value Area Low",
+  "rsi_label": "Bearish"
+}
