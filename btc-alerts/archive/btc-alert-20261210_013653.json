@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-10T01:36:53.330593+00:00",
+  "price": 49265.0,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -113.2125,
+  "perp_cvd": 24.943,
+  "divergence": -138.1555,
+  "poc": 49550.0,
+  "vah": 49800.0,
+  "val": 49550.0,
+  "daily_rsi": 33.92,
+  "rsi_delta": 5.78,
+  "provisional_rsi": 33.33,
+  "rsi_close_date_et": "2026-12-09",
+  "analysis": "Spot CVD aggressive selling has pushed price below the Value Area Low while perp traders attempt to absorb the breakdown with positive delta. This spot-driven breakdown creates severe downside risk as trapped leveraged long positions face potential cascading liquidation.",
+  "key_risk": "Cascading perp long liquidations if spot selling continues to depress price below 49,550 VAL.",
+  "rsi_label": "Bearish"
+}
