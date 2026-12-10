@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-10T05:23:03.266675+00:00",
+  "price": 48727.0,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": -109.1392,
+  "perp_cvd": -78.612,
+  "divergence": -30.5272,
+  "poc": 48750.0,
+  "vah": 48950.0,
+  "val": 48750.0,
+  "daily_rsi": 33.92,
+  "rsi_delta": 5.78,
+  "provisional_rsi": 32.66,
+  "rsi_close_date_et": "2026-12-09",
+  "analysis": "Bitcoin is experiencing a spot-led breakdown below the Value Area Low at 48,750, with spot CVD delta aggressively leading perp selling. Acceptance below the value area combined with aligned negative order flow reinforces strong short-term bearish conviction.",
+  "key_risk": "A quick reclaim of the Value Area Low (48,750) triggering a short-covering mean-reversion back to the Point of Control.",
+  "rsi_label": "Bearish"
+}
