@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-10T02:12:57.138617+00:00",
+  "price": 48829.2,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -151.8669,
+  "perp_cvd": 6.569,
+  "divergence": -158.4359,
+  "poc": 49550.0,
+  "vah": 49850.0,
+  "val": 49000.0,
+  "daily_rsi": 33.92,
+  "rsi_delta": 5.78,
+  "provisional_rsi": 32.78,
+  "rsi_close_date_et": "2026-12-09",
+  "analysis": "Spot CVD selling pressure has forced price below the Value Area Low of 49000, confirming active spot distribution. Divergent positive Perp CVD suggests leveraged buyers are getting trapped, elevating the risk of a downside liquidation squeeze.",
+  "key_risk": "Cascading perp long liquidations following value area breakdown below 49000.",
+  "rsi_label": "Bearish"
+}
