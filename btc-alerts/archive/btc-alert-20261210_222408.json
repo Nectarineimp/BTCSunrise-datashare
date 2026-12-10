@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-10T22:24:08.164013+00:00",
+  "price": 47451.34,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 60.4882,
+  "perp_cvd": 42.843,
+  "divergence": 17.6452,
+  "poc": 47350.0,
+  "vah": 47450.0,
+  "val": 47250.0,
+  "daily_rsi": 31.54,
+  "rsi_delta": -3.42,
+  "provisional_rsi": 31.81,
+  "rsi_close_date_et": "2026-12-10",
+  "analysis": "Spot buyers are driving price marginally above the Value Area High of 47,450, supported by positive spot CVD delta outpacing perps. However, minimal clearance above VAH alongside bearish daily RSI requires confirmation of sustained spot absorption to prevent a failed breakout.",
+  "key_risk": "Lack of clear acceptance above VAH (47,450.00) risking a mean-reverting rotation back toward POC (47,350.00).",
+  "rsi_label": "Bearish"
+}
