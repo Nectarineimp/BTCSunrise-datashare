@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-10T20:04:00.175767+00:00",
+  "price": 47560.4,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 49.7856,
+  "perp_cvd": 66.958,
+  "divergence": -17.1724,
+  "poc": 47500.0,
+  "vah": 47550.0,
+  "val": 47450.0,
+  "daily_rsi": 34.96,
+  "rsi_delta": 6.82,
+  "provisional_rsi": 31.78,
+  "rsi_close_date_et": "2026-12-09",
+  "analysis": "Price has expanded above the Value Area High driven primarily by aggressive perpetual leverage rather than passive spot demand. Without sustained spot CVD absorption to validate the breakout, the move remains vulnerable to a leverage-driven mean reversion back into the value area.",
+  "key_risk": "Spot CVD lagging perpetual volume, risking a sharp long squeeze if price fails to hold acceptance above VAH at 47,550.",
+  "rsi_label": "Bearish"
+}
