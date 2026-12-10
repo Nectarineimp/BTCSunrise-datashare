@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-10T22:49:09.274652+00:00",
+  "price": 47037.7,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -9.901,
+  "perp_cvd": -486.666,
+  "divergence": 476.7649,
+  "poc": 47350.0,
+  "vah": 47450.0,
+  "val": 47100.0,
+  "daily_rsi": 31.54,
+  "rsi_delta": -3.42,
+  "provisional_rsi": 31.18,
+  "rsi_close_date_et": "2026-12-10",
+  "analysis": "Aggressive perpetual swap selling has driven price below the Value Area Low while spot CVD remains largely neutral. This significant CVD divergence at near-oversold RSI levels points to overextended derivative shorting and potential exhaustion.",
+  "key_risk": "Short squeeze trigger upon reclaiming Value Area Low at 47,100",
+  "rsi_label": "Bearish"
+}
