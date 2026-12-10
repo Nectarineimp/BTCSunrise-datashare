@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-10T14:48:58.547060+00:00",
+  "price": 47973.5,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -86.9724,
+  "perp_cvd": 31.092,
+  "divergence": -118.0644,
+  "poc": 48300.0,
+  "vah": 48450.0,
+  "val": 48200.0,
+  "daily_rsi": 34.96,
+  "rsi_delta": 6.82,
+  "provisional_rsi": 32.25,
+  "rsi_close_date_et": "2026-12-09",
+  "analysis": "Spot order flow exhibits aggressive net distribution while perpetual buyers attempt to absorb volume below the Value Area Low of 48,200. This pronounced negative spot-perp CVD divergence creates severe risk of a downside leverage squeeze if spot selling persists.",
+  "key_risk": "Cascading perpetual long liquidations triggered by failure to reclaim Value Area Low at 48,200.",
+  "rsi_label": "Bearish"
+}
