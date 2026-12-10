@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-10T17:39:02.066234+00:00",
+  "price": 47501.0,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -17.3327,
+  "perp_cvd": 96.573,
+  "divergence": -113.9057,
+  "poc": 47600.0,
+  "vah": 47700.0,
+  "val": 47550.0,
+  "daily_rsi": 34.96,
+  "rsi_delta": 6.82,
+  "provisional_rsi": 31.71,
+  "rsi_close_date_et": "2026-12-09",
+  "analysis": "Trading below VAL with strong spot distribution alongside speculative perp buying creates severe spot-perp CVD divergence. The market remains vulnerable to a downside long liquidation cascade unless spot CVD turns positive to reclaim value.",
+  "key_risk": "Downside long liquidation squeeze triggered by aggressive perp positions failing to hold price below VAL.",
+  "rsi_label": "Bearish"
+}
