@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-11T22:50:38.189819+00:00",
+  "price": 46851.77,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 142.0609,
+  "perp_cvd": 119.626,
+  "divergence": 22.4349,
+  "poc": 46750.0,
+  "vah": 46850.0,
+  "val": 46650.0,
+  "daily_rsi": 30.6,
+  "rsi_delta": -0.93,
+  "provisional_rsi": 31.48,
+  "rsi_close_date_et": "2026-12-11",
+  "analysis": "Positive spot CVD leading perp delta indicates organic spot demand pushing price marginally above the Value Area High at 46,850. However, minimal clearance above VAH alongside bearish daily momentum requires confirmation of value acceptance to prevent a false breakout.",
+  "key_risk": "Failure to maintain acceptance above VAH (46,850), triggering a mean-reversion move back inside the value area toward the POC at 46,750.",
+  "rsi_label": "Bearish"
+}
