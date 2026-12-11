@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-11T03:19:16.592012+00:00",
+  "price": 46453.0,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -64.4512,
+  "perp_cvd": -100.779,
+  "divergence": 36.3278,
+  "poc": 46900.0,
+  "vah": 47250.0,
+  "val": 46550.0,
+  "daily_rsi": 31.54,
+  "rsi_delta": -3.42,
+  "provisional_rsi": 30.52,
+  "rsi_close_date_et": "2026-12-10",
+  "analysis": "Aggressive perpetual shorting has pushed price below the Value Area Low (46550) while spot delta selling remains relatively muted. With daily RSI approaching oversold territory at 30.52, the derivative-heavy sell volume risks an immediate short squeeze if spot absorption holds.",
+  "key_risk": "Perpetual short squeeze causing rapid mean-reversion acceptance back inside the Value Area above 46550.",
+  "rsi_label": "Bearish"
+}
