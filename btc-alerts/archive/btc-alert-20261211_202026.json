@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-11T20:20:26.139509+00:00",
+  "price": 46450.1,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -101.3394,
+  "perp_cvd": -299.117,
+  "divergence": 197.7776,
+  "poc": 46600.0,
+  "vah": 46750.0,
+  "val": 46550.0,
+  "daily_rsi": 31.53,
+  "rsi_delta": -3.43,
+  "provisional_rsi": 30.52,
+  "rsi_close_date_et": "2026-12-10",
+  "analysis": "Aggressive perpetual selling has driven price below the Value Area Low of $46,550, significantly outstripping spot order flow decline. With daily RSI entering oversold territory, leverage-heavy short aggression creates heightened risk of seller exhaustion and a mean-reverting squeeze toward the $46,600 POC.",
+  "key_risk": "Spot volume expansion confirming structural acceptance below the $46,550 VAL.",
+  "rsi_label": "Bearish"
+}
