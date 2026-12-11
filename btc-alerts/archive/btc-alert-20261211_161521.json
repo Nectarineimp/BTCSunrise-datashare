@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-11T16:15:21.031355+00:00",
+  "price": 46487.81,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -2.8455,
+  "perp_cvd": 331.203,
+  "divergence": -334.0485,
+  "poc": 45750.0,
+  "vah": 46350.0,
+  "val": 45700.0,
+  "daily_rsi": 31.53,
+  "rsi_delta": -3.43,
+  "provisional_rsi": 30.56,
+  "rsi_close_date_et": "2026-12-10",
+  "analysis": "Price trading above VAH is driven almost exclusively by derivative leverage with negligible spot accumulation. This extreme spot-perp CVD divergence leaves the price breakout highly vulnerable to a long liquidation cascade back into the value area.",
+  "key_risk": "Absence of spot buying flow above VAH triggering a leverage-driven rejection toward POC at 45,750.",
+  "rsi_label": "Bearish"
+}
