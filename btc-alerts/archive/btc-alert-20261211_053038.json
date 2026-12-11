@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-11T05:30:38.842919+00:00",
+  "price": 46649.9,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -17.3324,
+  "perp_cvd": -167.76,
+  "divergence": 150.4276,
+  "poc": 46700.0,
+  "vah": 46850.0,
+  "val": 46650.0,
+  "daily_rsi": 31.54,
+  "rsi_delta": -3.42,
+  "provisional_rsi": 30.74,
+  "rsi_close_date_et": "2026-12-10",
+  "analysis": "Price has broken below the Value Area Low driven predominantly by aggressive perpetual swap market selling while spot CVD remains relatively passive. Heavy leverage-side volume combined with daily RSI approaching oversold territory increases the probability of a perp exhaustion event or cascading short squeeze back into the value area.",
+  "key_risk": "Perpetual short position overcrowding below VAL triggering a rapid short-squeeze back toward the POC at 46,700.",
+  "rsi_label": "Bearish"
+}
