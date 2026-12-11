@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-11T13:35:20.221527+00:00",
+  "price": 46649.3,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -174.4478,
+  "perp_cvd": -371.017,
+  "divergence": 196.5692,
+  "poc": 46700.0,
+  "vah": 46800.0,
+  "val": 46650.0,
+  "daily_rsi": 31.53,
+  "rsi_delta": -3.43,
+  "provisional_rsi": 30.74,
+  "rsi_close_date_et": "2026-12-10",
+  "analysis": "Price acceptance below the Value Area Low at 46,650 is primarily driven by aggressive perpetual contract shorting, with perp CVD delta significantly outstripping spot selling. With daily RSI depressed at 31.53, continuation faces immediate risk of short-side exhaustion or a cascade squeeze if spot buyers absorb the aggressive leverage flow.",
+  "key_risk": "Spot absorption leading to price re-acceptance back inside the Value Area above 46,650.0.",
+  "rsi_label": "Bearish"
+}
