@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-11T05:44:18.254760+00:00",
+  "price": 46608.59,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 7.4324,
+  "perp_cvd": -96.934,
+  "divergence": 104.3664,
+  "poc": 46700.0,
+  "vah": 46800.0,
+  "val": 46650.0,
+  "daily_rsi": 31.54,
+  "rsi_delta": -3.42,
+  "provisional_rsi": 30.69,
+  "rsi_close_date_et": "2026-12-10",
+  "analysis": "Aggressive perpetual short-side delta is driving price below VAL while spot selling remains relatively muted. With daily RSI approaching oversold levels, the perpetual order flow imbalance creates heightened vulnerability for a short squeeze back toward POC.",
+  "key_risk": "Sustained acceptance below 46650 VAL accelerating downside momentum before short exhaustion triggers.",
+  "rsi_label": "Bearish"
+}
