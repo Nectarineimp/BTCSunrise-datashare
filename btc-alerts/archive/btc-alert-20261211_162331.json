@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-11T16:23:31.980051+00:00",
+  "price": 47000.3,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 9.5897,
+  "perp_cvd": 88.747,
+  "divergence": -79.1573,
+  "poc": 46950.0,
+  "vah": 47000.0,
+  "val": 46250.0,
+  "daily_rsi": 31.53,
+  "rsi_delta": -3.43,
+  "provisional_rsi": 31.14,
+  "rsi_close_date_et": "2026-12-10",
+  "analysis": "Price is marginally probing above VAH at 47,000, but the move is heavily driven by derivative leverage rather than spot volume. Without spot CVD confirmation, the market faces high risk of long exhaustion and a rapid mean reversion back into the value area.",
+  "key_risk": "Lack of spot volume confirmation above VAH triggering a derivative long liquidation cascade.",
+  "rsi_label": "Bearish"
+}
