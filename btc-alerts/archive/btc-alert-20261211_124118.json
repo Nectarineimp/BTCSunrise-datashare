@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-11T12:41:18.989461+00:00",
+  "price": 46749.9,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": -109.8431,
+  "perp_cvd": -98.932,
+  "divergence": -10.9111,
+  "poc": 46800.0,
+  "vah": 46850.0,
+  "val": 46750.0,
+  "daily_rsi": 31.53,
+  "rsi_delta": -3.43,
+  "provisional_rsi": 30.85,
+  "rsi_close_date_et": "2026-12-10",
+  "analysis": "Price has acceptance below the Value Area Low of 46,750 driven by aggressive spot selling delta leading derivative flows. While downside order flow conviction remains clear, daily RSI hovering near oversold territory suggests potential for localized leverage exhaustion.",
+  "key_risk": "Reclaiming VAL at 46,750 accompanied by perp absorption, which would invalidate the downside expansion toward POC at 46,800.",
+  "rsi_label": "Bearish"
+}
