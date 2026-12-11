@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-11T15:35:20.796715+00:00",
+  "price": 46134.8,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -11.2589,
+  "perp_cvd": 50.566,
+  "divergence": -61.8249,
+  "poc": 45750.0,
+  "vah": 45950.0,
+  "val": 45700.0,
+  "daily_rsi": 31.53,
+  "rsi_delta": -3.43,
+  "provisional_rsi": 30.17,
+  "rsi_close_date_et": "2026-12-10",
+  "analysis": "Price testing liquidity above VAH at $46,134.80. Delta volume lacks high-conviction institutional participation.",
+  "key_risk": "Mean-reversion trap back toward Value Area POC ($45,750.00).",
+  "rsi_label": "Bearish"
+}
