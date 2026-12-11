@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-11T21:01:53.155319+00:00",
+  "price": 46440.9,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -121.7762,
+  "perp_cvd": -108.46,
+  "divergence": -13.3162,
+  "poc": 46500.0,
+  "vah": 46600.0,
+  "val": 46450.0,
+  "daily_rsi": 30.6,
+  "rsi_delta": -0.93,
+  "provisional_rsi": 30.5,
+  "rsi_close_date_et": "2026-12-11",
+  "analysis": "Price has broken below the Value Area Low (46450) driven by synchronized negative spot and perp CVD deltas. Dominant derivative volume relative to spot combined with a daily RSI at 30.6 signals heightened short exhaustion and squeeze potential.",
+  "key_risk": "Sharp mean-reversion reclaim of VAL (46450) triggering late-short liquidations.",
+  "rsi_label": "Bearish"
+}
