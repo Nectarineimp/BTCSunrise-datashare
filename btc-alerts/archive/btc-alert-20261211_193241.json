@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-11T19:32:41.293879+00:00",
+  "price": 46704.4,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 10.7277,
+  "perp_cvd": -129.171,
+  "divergence": 139.8987,
+  "poc": 46750.0,
+  "vah": 46900.0,
+  "val": 46750.0,
+  "daily_rsi": 31.53,
+  "rsi_delta": -3.43,
+  "provisional_rsi": 30.8,
+  "rsi_close_date_et": "2026-12-10",
+  "analysis": "Price has accepted below the Value Area Low at $46,750, driven almost entirely by aggressive perpetual shorting while spot volume remains passively supportive. This sharp divergence between negative perp CVD and positive spot CVD near oversold RSI levels highlights potential short-side seller exhaustion.",
+  "key_risk": "Short squeeze trigger upon reclaim of the $46,750 VAL/POC level causing rapid mean-reversion into the Value Area.",
+  "rsi_label": "Bearish"
+}
