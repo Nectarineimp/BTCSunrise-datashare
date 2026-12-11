@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-11T21:15:35.122340+00:00",
+  "price": 46746.46,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -73.9911,
+  "perp_cvd": 106.951,
+  "divergence": -180.9421,
+  "poc": 46500.0,
+  "vah": 46600.0,
+  "val": 46450.0,
+  "daily_rsi": 30.6,
+  "rsi_delta": -0.93,
+  "provisional_rsi": 31.2,
+  "rsi_close_date_et": "2026-12-11",
+  "analysis": "Price is trading above the value area high, but the move is entirely leveraged-driven as aggressive derivative buying contrasts with continuous spot selling. Without spot absorption to support the breakout, the market faces heightened risk of long exhaustion and mean-reversion back into the value area.",
+  "key_risk": "Lack of spot bid support triggering derivative long liquidations back below the 46,600 VAH level.",
+  "rsi_label": "Bearish"
+}
