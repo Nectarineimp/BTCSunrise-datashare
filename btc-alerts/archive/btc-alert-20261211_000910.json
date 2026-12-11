@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-11T00:09:10.580129+00:00",
+  "price": 46908.9,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -30.719,
+  "perp_cvd": -99.86,
+  "divergence": 69.141,
+  "poc": 46900.0,
+  "vah": 47150.0,
+  "val": 46900.0,
+  "daily_rsi": 31.54,
+  "rsi_delta": -3.42,
+  "provisional_rsi": 31.03,
+  "rsi_close_date_et": "2026-12-10",
+  "analysis": "Aggressive perpetual selling is pushing price below the Value Area Low at 46,900, while spot net selling remains significantly less intense. This derivative-dominated breakdown near oversold RSI levels creates heightened risk for a short-side liquidity squeeze.",
+  "key_risk": "Cascading perpetual short positions failing to find spot absorption below the 46,900 VAL.",
+  "rsi_label": "Bearish"
+}
