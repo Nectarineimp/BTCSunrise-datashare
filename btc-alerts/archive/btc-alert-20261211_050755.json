@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-11T05:07:55.954038+00:00",
+  "price": 46787.1,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 29.6001,
+  "perp_cvd": 87.224,
+  "divergence": -57.6239,
+  "poc": 46900.0,
+  "vah": 47000.0,
+  "val": 46800.0,
+  "daily_rsi": 31.54,
+  "rsi_delta": -3.42,
+  "provisional_rsi": 30.89,
+  "rsi_close_date_et": "2026-12-10",
+  "analysis": "Aggressive perpetual long positioning is currently being absorbed below the Value Area Low with minimal spot market backing. This structural divergence leaves price highly susceptible to a leverage-driven downside liquidation cascade.",
+  "key_risk": "Cascading perpetual long liquidations if price fails to reclaim the 46,800 VAL.",
+  "rsi_label": "Bearish"
+}
