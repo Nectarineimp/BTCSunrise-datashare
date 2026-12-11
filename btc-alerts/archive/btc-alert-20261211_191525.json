@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-11T19:15:25.337740+00:00",
+  "price": 46861.14,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 11.5576,
+  "perp_cvd": -72.917,
+  "divergence": 84.4746,
+  "poc": 46750.0,
+  "vah": 46850.0,
+  "val": 46750.0,
+  "daily_rsi": 31.53,
+  "rsi_delta": -3.43,
+  "provisional_rsi": 30.98,
+  "rsi_close_date_et": "2026-12-10",
+  "analysis": "Spot CVD accumulation is driving price above the Value Area High of 46,850 despite aggressive derivative shorting. A failure to hold above VAH could trigger a fast mean-reversion back toward the 46,750 POC.",
+  "key_risk": "Acceptance back inside the Value Area below 46,850 invalidating the breakout",
+  "rsi_label": "Bearish"
+}
