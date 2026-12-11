@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-11T13:40:20.244326+00:00",
+  "price": 46716.24,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -160.4766,
+  "perp_cvd": -353.258,
+  "divergence": 192.7814,
+  "poc": 46700.0,
+  "vah": 46750.0,
+  "val": 46600.0,
+  "daily_rsi": 31.53,
+  "rsi_delta": -3.43,
+  "provisional_rsi": 30.81,
+  "rsi_close_date_et": "2026-12-10",
+  "analysis": "Price holds marginally above VAH despite net negative spot and perp CVD, indicating passive absorption of aggressive selling at structural resistance. The persistent perpetual sell delta increases short seller vulnerability to a leverage squeeze if VAH support holds.",
+  "key_risk": "Loss of VAH acceptance at 46,750 leading to value area re-entry toward POC (46,650).",
+  "rsi_label": "Bearish"
+}
