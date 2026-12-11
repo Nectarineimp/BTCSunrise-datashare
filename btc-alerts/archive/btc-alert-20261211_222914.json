@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-11T22:29:14.218650+00:00",
+  "price": 46800.26,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 38.3635,
+  "perp_cvd": 1.813,
+  "divergence": 36.5504,
+  "poc": 46650.0,
+  "vah": 46800.0,
+  "val": 46650.0,
+  "daily_rsi": 30.6,
+  "rsi_delta": -0.93,
+  "provisional_rsi": 31.35,
+  "rsi_close_date_et": "2026-12-11",
+  "analysis": "Aggressive spot buying is driving a marginal breakout above VAH despite muted perpetual futures delta. Continued acceptance above 46,800 requires sustained spot CVD continuation given the prevailing bearish daily RSI backdrop.",
+  "key_risk": "Lack of perpetual volume follow-through leading to a sharp rejection back into the Value Area toward POC at 46,650.",
+  "rsi_label": "Bearish"
+}
