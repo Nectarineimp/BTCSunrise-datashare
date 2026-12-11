@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-11T03:29:16.666050+00:00",
+  "price": 46518.8,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": -52.1448,
+  "perp_cvd": -11.943,
+  "divergence": -40.2018,
+  "poc": 46900.0,
+  "vah": 47250.0,
+  "val": 46500.0,
+  "daily_rsi": 31.54,
+  "rsi_delta": -3.42,
+  "provisional_rsi": 30.59,
+  "rsi_close_date_et": "2026-12-10",
+  "analysis": "Spot market aggressive selling has pushed price below the Value Area Low at $46,500, reinforced by aligned negative spot and perp CVD deltas. While heavy perp volume dominates order flow, daily RSI approaching oversold territory indicates downside momentum remains strong but vulnerable to sharp relief.",
+  "key_risk": "Failure to hold below VAL ($46,500) leading to sharp mean-reversion back toward the POC ($46,900).",
+  "rsi_label": "Bearish"
+}
