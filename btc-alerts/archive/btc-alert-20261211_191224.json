@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-11T19:12:24.995009+00:00",
+  "price": 46853.35,
+  "regime": "Absorption at Resistance",
+  "spot_cvd": 5.9122,
+  "perp_cvd": -70.698,
+  "divergence": 76.6102,
+  "poc": 46750.0,
+  "vah": 46850.0,
+  "val": 46750.0,
+  "daily_rsi": 31.53,
+  "rsi_delta": -3.43,
+  "provisional_rsi": 30.97,
+  "rsi_close_date_et": "2026-12-10",
+  "analysis": "Passive spot buyers are currently absorbing heavy aggressive derivative shorting around VAH ($46,850), holding price marginally above the value area. However, low absolute spot volume limits upside conviction and keeps the market vulnerable to a rapid mean-reversion if absorption fails.",
+  "key_risk": "Acceptance back inside the Value Area below VAH ($46,850) triggering a rotation down to the POC ($46,750).",
+  "rsi_label": "Bearish"
+}
