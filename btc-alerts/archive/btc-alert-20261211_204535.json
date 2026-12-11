@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-11T20:45:35.040187+00:00",
+  "price": 46600.16,
+  "regime": "Absorption at Resistance",
+  "spot_cvd": -140.552,
+  "perp_cvd": -171.35,
+  "divergence": 30.798,
+  "poc": 46500.0,
+  "vah": 46600.0,
+  "val": 46450.0,
+  "daily_rsi": 31.53,
+  "rsi_delta": -3.43,
+  "provisional_rsi": 30.68,
+  "rsi_close_date_et": "2026-12-10",
+  "analysis": "Price is marginally holding above VAH despite strong negative CVD across both spot and perp venues, indicating passive absorption of market sell orders. The lack of spot-driven buying volume leaves upside break attempts highly vulnerable to exhaustion.",
+  "key_risk": "Loss of passive limit order support at VAH triggering a rapid mean-reversion down to POC at 46,500.",
+  "rsi_label": "Bearish"
+}
