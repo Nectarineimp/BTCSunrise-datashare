@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-11T05:14:16.962882+00:00",
+  "price": 46696.3,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -22.4745,
+  "perp_cvd": -149.523,
+  "divergence": 127.0485,
+  "poc": 46900.0,
+  "vah": 47000.0,
+  "val": 46750.0,
+  "daily_rsi": 31.54,
+  "rsi_delta": -3.42,
+  "provisional_rsi": 30.79,
+  "rsi_close_date_et": "2026-12-10",
+  "analysis": "Aggressive derivative shorting has pushed price below the Value Area Low at 46,800 with perp CVD delta significantly outstripping spot selling. The heavy derivative volume concentration and approaching oversold RSI indicate heightened risk of a sharp mean-reversion short squeeze back toward the POC.",
+  "key_risk": "Derivative position overextension triggering a short-squeeze retest back inside the Value Area above 46,800.",
+  "rsi_label": "Bearish"
+}
