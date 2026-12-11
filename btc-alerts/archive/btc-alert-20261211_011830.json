@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-11T01:18:30.747704+00:00",
+  "price": 47329.3,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 33.503,
+  "perp_cvd": 59.192,
+  "divergence": -25.689,
+  "poc": 46800.0,
+  "vah": 46950.0,
+  "val": 46800.0,
+  "daily_rsi": 31.54,
+  "rsi_delta": -3.42,
+  "provisional_rsi": 31.52,
+  "rsi_close_date_et": "2026-12-10",
+  "analysis": "Price has pushed above the Value Area High (46,950) driven heavily by derivative flows, with perp volume outstripping spot volume by nearly ten to one. While spot CVD remains net-positive, the aggressive perp dominance creates downside vulnerability if leverage buyer momentum exhausts.",
+  "key_risk": "Lack of organic spot follow-through leading to a leverage long liquidation cascade and mean-reversion back into the Value Area below 46,950.",
+  "rsi_label": "Bearish"
+}
