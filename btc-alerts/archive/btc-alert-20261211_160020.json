@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-11T16:00:20.926915+00:00",
+  "price": 46514.1,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 4.6424,
+  "perp_cvd": 179.184,
+  "divergence": -174.5416,
+  "poc": 45750.0,
+  "vah": 46250.0,
+  "val": 45650.0,
+  "daily_rsi": 31.53,
+  "rsi_delta": -3.43,
+  "provisional_rsi": 30.59,
+  "rsi_close_date_et": "2026-12-10",
+  "analysis": "Price has broken above the 46,250 VAH, but the expansion is almost exclusively driven by derivative leverage rather than spot accumulation. Without spot bid backing, this perp-led push carries high exhaustion risk and remains vulnerable to a sharp mean reversion back into value.",
+  "key_risk": "Lack of spot absorption leading to a failed breakout above VAH (46,250) and subsequent long liquidation cascade.",
+  "rsi_label": "Bearish"
+}
