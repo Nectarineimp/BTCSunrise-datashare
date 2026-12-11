@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-11T01:52:24.489862+00:00",
+  "price": 47093.59,
+  "regime": "Mean Reverting / Consolidation",
+  "spot_cvd": 63.0081,
+  "perp_cvd": 14.637,
+  "divergence": 48.3711,
+  "poc": 47300.0,
+  "vah": 47450.0,
+  "val": 47250.0,
+  "daily_rsi": 31.54,
+  "rsi_delta": -3.42,
+  "provisional_rsi": 31.25,
+  "rsi_close_date_et": "2026-12-10",
+  "analysis": "Price is currently trading below Value Area Low at 47,093.59, but positive spot CVD (+63.01) indicates passive absorption of derivative sell volume. A reclaim of 47,250 is required to target the Point of Control at 47,300, otherwise downside momentum risks resuming.",
+  "key_risk": "Acceptance below 47,250 VAL invalidating current spot CVD absorption divergence.",
+  "rsi_label": "Bearish"
+}
