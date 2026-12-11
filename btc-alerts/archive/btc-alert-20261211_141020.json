@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-11T14:10:20.366880+00:00",
+  "price": 46324.0,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -78.5366,
+  "perp_cvd": -281.611,
+  "divergence": 203.0744,
+  "poc": 46700.0,
+  "vah": 46800.0,
+  "val": 46500.0,
+  "daily_rsi": 31.53,
+  "rsi_delta": -3.43,
+  "provisional_rsi": 30.38,
+  "rsi_close_date_et": "2026-12-10",
+  "analysis": "Price acceptance below the Value Area Low is currently driven by aggressive derivatives shorting rather than heavy spot distribution. With daily RSI trending near oversold territory and spot CVD holding relatively firm against perp selling, late short positions face heightened risk of exhaustion.",
+  "key_risk": "Lack of spot passive absorption below 46550 risking further market-order cascade into deeper liquidity bids.",
+  "rsi_label": "Bearish"
+}
