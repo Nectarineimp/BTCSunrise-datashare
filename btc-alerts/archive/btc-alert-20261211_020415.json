@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-11T02:04:15.209450+00:00",
+  "price": 47149.1,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 32.2419,
+  "perp_cvd": -49.507,
+  "divergence": 81.7489,
+  "poc": 47200.0,
+  "vah": 47350.0,
+  "val": 47150.0,
+  "daily_rsi": 31.54,
+  "rsi_delta": -3.42,
+  "provisional_rsi": 31.31,
+  "rsi_close_date_et": "2026-12-10",
+  "analysis": "Spot buyers are actively absorbing aggressive perpetual short positioning just below the Value Area Low at 47,150. Continued perp seller exhaustion risks triggering a short squeeze back into value toward the 47,200 POC.",
+  "key_risk": "Sustained acceptance below VAL (47,150) driven by escalating perp selling volume.",
+  "rsi_label": "Bearish"
+}
