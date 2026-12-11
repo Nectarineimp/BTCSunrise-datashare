@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-11T01:34:13.975100+00:00",
+  "price": 47347.0,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 22.6224,
+  "perp_cvd": 109.73,
+  "divergence": -87.1076,
+  "poc": 46800.0,
+  "vah": 47100.0,
+  "val": 46750.0,
+  "daily_rsi": 31.54,
+  "rsi_delta": -3.42,
+  "provisional_rsi": 31.54,
+  "rsi_close_date_et": "2026-12-10",
+  "analysis": "Price has broken above VAH to 47,322.6, driven overwhelmingly by perpetual leverage rather than organic spot demand. With derivative volume outstripping spot volume by over 12x alongside a severe negative CVD divergence, the breakout lacks spot backing and faces heightened liquidation risk.",
+  "key_risk": "Lack of spot bid support risking a sharp long-liquidation cascade back into the value area below 47,100.0.",
+  "rsi_label": "Bearish"
+}
