@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-12T02:34:25.099140+00:00",
+  "price": 47349.8,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 36.2176,
+  "perp_cvd": 155.238,
+  "divergence": -119.0204,
+  "poc": 47350.0,
+  "vah": 47550.0,
+  "val": 47350.0,
+  "daily_rsi": 30.6,
+  "rsi_delta": -0.93,
+  "provisional_rsi": 32.78,
+  "rsi_close_date_et": "2026-12-11",
+  "analysis": "Perpetual aggressive buying is failing to reclaim the Value Area Low as passive spot supply absorbs leverage flows below 47,350. With derivative volume heavily outpacing spot, the market exhibits heightened risk of a long liquidation cascade if perp buying pressure exhausts.",
+  "key_risk": "Absorption of derivative aggressive longs at the Value Area Low leading to potential long liquidation cascade.",
+  "rsi_label": "Bearish"
+}
