@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-12T01:25:40.498918+00:00",
+  "price": 47395.1,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -99.087,
+  "perp_cvd": 130.162,
+  "divergence": -229.249,
+  "poc": 47200.0,
+  "vah": 47300.0,
+  "val": 47150.0,
+  "daily_rsi": 30.6,
+  "rsi_delta": -0.93,
+  "provisional_rsi": 32.89,
+  "rsi_close_date_et": "2026-12-11",
+  "analysis": "Price has expanded above VAH (47,300) driven entirely by aggressive perpetual futures buying while spot CVD remains negative (-98.7). This unconfirmed derivative-led push creates significant exhaustion risk and leaves the structure vulnerable to a long liquidation back toward the POC (47,200).",
+  "key_risk": "Spot absorption of perpetual flow resulting in a failed breakout and rapid mean-reversion below 47,300.",
+  "rsi_label": "Bearish"
+}
