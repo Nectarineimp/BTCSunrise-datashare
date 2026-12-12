@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-12T00:25:39.993837+00:00",
+  "price": 47267.19,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 103.3152,
+  "perp_cvd": 530.462,
+  "divergence": -427.1468,
+  "poc": 46900.0,
+  "vah": 47100.0,
+  "val": 46850.0,
+  "daily_rsi": 30.6,
+  "rsi_delta": -0.93,
+  "provisional_rsi": 32.57,
+  "rsi_close_date_et": "2026-12-11",
+  "analysis": "Price has accepted above VAH driven predominantly by aggressive perpetual leverage (+525.6 BTC Perp CVD) rather than spot accumulation (+82.7 BTC Spot CVD). The heavy derivative skew without spot backing leaves the expansion vulnerable to a violent long squeeze.",
+  "key_risk": "Spot CVD non-confirmation leading to exhaustion and mean-reversion back below the 47,100 VAH level.",
+  "rsi_label": "Bearish"
+}
