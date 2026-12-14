@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-14T20:22:43.947325+00:00",
+  "price": 46546.1,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 257.0259,
+  "perp_cvd": -140.653,
+  "divergence": 397.6789,
+  "poc": 46700.0,
+  "vah": 46850.0,
+  "val": 46600.0,
+  "daily_rsi": 34.3,
+  "rsi_delta": 0.37,
+  "provisional_rsi": 32.35,
+  "rsi_close_date_et": "2026-12-13",
+  "analysis": "Spot buyers are actively absorbing derivative short volume below the Value Area Low of 46,600, establishing a noticeable positive CVD divergence of 424.76. A reclaim above VAL is required to validate a mean-reversion rotation back toward the Point of Control at 46,700.",
+  "key_risk": "Exhaustion of spot passive bids leading to acceptance below 46,500 under sustained perp market sell pressure.",
+  "rsi_label": "Bearish"
+}
