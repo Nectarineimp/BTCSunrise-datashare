@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-14T14:47:38.606831+00:00",
+  "price": 46708.92,
+  "regime": "Mean Reverting / Consolidation",
+  "spot_cvd": 139.0952,
+  "perp_cvd": 71.182,
+  "divergence": 67.9132,
+  "poc": 46800.0,
+  "vah": 46950.0,
+  "val": 46750.0,
+  "daily_rsi": 34.3,
+  "rsi_delta": 0.37,
+  "provisional_rsi": 32.56,
+  "rsi_close_date_et": "2026-12-13",
+  "analysis": "Price is currently trading just below the Value Area Low (46,750) despite positive spot CVD (+140.9), signaling active spot absorption of passive sell liquidity. Derivative volume continues to outpace spot by more than 2:1, keeping market structure range-bound until a high-volume reclaim of the POC occurs.",
+  "key_risk": "Failure to reclaim VAL (46,750) despite positive spot CVD, risking a breakdown toward deeper liquidity below current low value area.",
+  "rsi_label": "Bearish"
+}
