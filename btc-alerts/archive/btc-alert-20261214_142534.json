@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-14T14:25:34.726222+00:00",
+  "price": 46849.6,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 132.4658,
+  "perp_cvd": 310.722,
+  "divergence": -178.2562,
+  "poc": 46900.0,
+  "vah": 47000.0,
+  "val": 46850.0,
+  "daily_rsi": 34.3,
+  "rsi_delta": 0.37,
+  "provisional_rsi": 32.75,
+  "rsi_close_date_et": "2026-12-13",
+  "analysis": "Price acceptance below the Value Area Low alongside aggressive perpetual market buying indicates leverage overextension failing to push price higher. The lack of spot volume confirmation leaves derivative-driven long positions vulnerable to a downside cascade.",
+  "key_risk": "Liquidation cascade triggered by price failure to reclaim the 46,850 VAL, exposing stacked perp long positions.",
+  "rsi_label": "Bearish"
+}
