@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-14T19:18:34.830354+00:00",
+  "price": 46750.07,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 103.6191,
+  "perp_cvd": -186.094,
+  "divergence": 289.7131,
+  "poc": 46650.0,
+  "vah": 46750.0,
+  "val": 46600.0,
+  "daily_rsi": 34.3,
+  "rsi_delta": 0.37,
+  "provisional_rsi": 32.62,
+  "rsi_close_date_et": "2026-12-13",
+  "analysis": "Spot accumulation is actively absorbing heavy perpetual selling pressure, driving price marginally above the 60-minute Value Area High at 46,750. However, persistent derivative shorting combined with a muted daily RSI presents structural failure risk if spot buying dissipates.",
+  "key_risk": "Acceptance failure above VAH (46,750) triggering a mean-reversion move toward the POC at 46,650",
+  "rsi_label": "Bearish"
+}
