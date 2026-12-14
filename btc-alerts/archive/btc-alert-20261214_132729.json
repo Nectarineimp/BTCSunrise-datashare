@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-14T13:27:29.745233+00:00",
+  "price": 46873.5,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 235.8875,
+  "perp_cvd": -82.998,
+  "divergence": 318.8855,
+  "poc": 46700.0,
+  "vah": 46900.0,
+  "val": 46700.0,
+  "daily_rsi": 34.3,
+  "rsi_delta": 0.37,
+  "provisional_rsi": 32.78,
+  "rsi_close_date_et": "2026-12-13",
+  "analysis": "Positive spot CVD delta (+231.5 BTC) is currently absorbing perpetual swap selling pressure (-55.6 BTC) to push price slightly above VAH at 46,900. Sustained spot volume is required to confirm value area acceptance given the broader bearish daily momentum metrics.",
+  "key_risk": "Rejection back below VAH (46,900) triggering a mean-reversion move toward the POC at 46,700.",
+  "rsi_label": "Bearish"
+}
