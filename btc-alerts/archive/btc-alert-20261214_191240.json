@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-14T19:12:40.113585+00:00",
+  "price": 46656.09,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 102.3879,
+  "perp_cvd": -198.292,
+  "divergence": 300.6799,
+  "poc": 46650.0,
+  "vah": 46800.0,
+  "val": 46600.0,
+  "daily_rsi": 34.3,
+  "rsi_delta": 0.37,
+  "provisional_rsi": 32.49,
+  "rsi_close_date_et": "2026-12-13",
+  "analysis": "Spot buyers are actively absorbing aggressive perpetual short positioning below the Value Area Low at 46,600. This spot-perp divergence at oversold RSI levels suggests potential short exhaustion and an impending squeeze back into value.",
+  "key_risk": "Failure of spot CVD absorption to defend 46,500 leading to perp-driven downside breakdown.",
+  "rsi_label": "Bearish"
+}
