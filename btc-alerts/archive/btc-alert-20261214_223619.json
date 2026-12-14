@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-14T22:36:19.421168+00:00",
+  "price": 45764.69,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 42.6991,
+  "perp_cvd": -82.538,
+  "divergence": 125.2371,
+  "poc": 46250.0,
+  "vah": 46450.0,
+  "val": 46200.0,
+  "daily_rsi": 32.3,
+  "rsi_delta": -2.0,
+  "provisional_rsi": 31.28,
+  "rsi_close_date_et": "2026-12-14",
+  "analysis": "Price has broken down below Value Area Low driven by aggressive perpetual shorting despite positive spot CVD absorption. This notable CVD divergence combined with oversold daily RSI signals potential short-side leverage exhaustion and squeeze risk back into the value area.",
+  "key_risk": "Cascading perp liquidations and downside continuation below 45,500 suppressing spot absorption.",
+  "rsi_label": "Bearish"
+}
