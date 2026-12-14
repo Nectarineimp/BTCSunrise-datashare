@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-14T18:56:37.587533+00:00",
+  "price": 46791.27,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 115.6977,
+  "perp_cvd": -121.937,
+  "divergence": 237.6347,
+  "poc": 46500.0,
+  "vah": 46700.0,
+  "val": 46450.0,
+  "daily_rsi": 34.3,
+  "rsi_delta": 0.37,
+  "provisional_rsi": 32.67,
+  "rsi_close_date_et": "2026-12-13",
+  "analysis": "Intraday price action has broken out above VAH supported by strong positive spot CVD absorbing aggressive perpetual swap shorting. Continued extension depends on persistent spot buying to prevent a failed breakout given the larger timeframe bearish RSI regime.",
+  "key_risk": "Exhaustion of spot buying leading to an immediate rejection back inside the value area toward POC at 46500.0.",
+  "rsi_label": "Bearish"
+}
