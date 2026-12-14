@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-14T20:02:00.371080+00:00",
+  "price": 46806.8,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 215.1901,
+  "perp_cvd": -155.264,
+  "divergence": 370.4541,
+  "poc": 46700.0,
+  "vah": 46800.0,
+  "val": 46650.0,
+  "daily_rsi": 34.3,
+  "rsi_delta": 0.37,
+  "provisional_rsi": 32.69,
+  "rsi_close_date_et": "2026-12-13",
+  "analysis": "Spot aggressive buying is driving price acceptance above the Value Area High at 46,800 despite persistent perpetual contract selling. This positive spot CVD divergence indicates genuine spot demand absorbing derivative short liquidity outside value.",
+  "key_risk": "Failure to sustain acceptance above VAH (46,800) leading to a mean-reverting rejection back into the 46,650-46,800 Value Area.",
+  "rsi_label": "Bearish"
+}
