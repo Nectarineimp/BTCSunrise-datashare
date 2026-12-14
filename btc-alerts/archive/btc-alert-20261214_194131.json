@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-14T19:41:31.236251+00:00",
+  "price": 46800.01,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 205.1625,
+  "perp_cvd": -237.681,
+  "divergence": 442.8435,
+  "poc": 46700.0,
+  "vah": 46800.0,
+  "val": 46650.0,
+  "daily_rsi": 34.3,
+  "rsi_delta": 0.37,
+  "provisional_rsi": 32.68,
+  "rsi_close_date_et": "2026-12-13",
+  "analysis": "Spot aggressive buying (+205.16 BTC) is currently absorbing derivative short pressure (-237.68 BTC) to test acceptance above the 46,800 VAH. Sustained spot flow is required to confirm a regime shift out of value given oversold daily momentum metrics.",
+  "key_risk": "Failure to maintain acceptance above VAH (46,800) triggering a mean-reversion move back inside value toward POC (46,700).",
+  "rsi_label": "Bearish"
+}
