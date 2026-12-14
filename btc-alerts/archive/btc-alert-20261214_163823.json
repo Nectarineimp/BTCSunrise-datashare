@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-14T16:38:23.533256+00:00",
+  "price": 46870.9,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 48.2045,
+  "perp_cvd": -87.478,
+  "divergence": 135.6825,
+  "poc": 47000.0,
+  "vah": 47150.0,
+  "val": 46950.0,
+  "daily_rsi": 34.3,
+  "rsi_delta": 0.37,
+  "provisional_rsi": 32.78,
+  "rsi_close_date_et": "2026-12-13",
+  "analysis": "Spot buyers are absorbing aggressive derivative short-selling below the Value Area Low ($46,950), generating a strong positive CVD divergence. With derivative volume dominating, failure of short sellers to push price lower increases the probability of a leverage-driven short squeeze back into value.",
+  "key_risk": "Breakdown of spot absorption leading to sustained acceptance below $46,800 and cascading sell stops.",
+  "rsi_label": "Bearish"
+}
