@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-14T22:58:29.299239+00:00",
+  "price": 45688.9,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 39.4162,
+  "perp_cvd": 52.687,
+  "divergence": -13.2708,
+  "poc": 46250.0,
+  "vah": 46500.0,
+  "val": 45750.0,
+  "daily_rsi": 32.3,
+  "rsi_delta": -2.0,
+  "provisional_rsi": 31.18,
+  "rsi_close_date_et": "2026-12-14",
+  "analysis": "Price trades below the Value Area Low despite positive perpetual CVD, highlighting aggressive leverage longs being absorbed into overhead supply. Absence of spot bid volume leaves the market vulnerable to a leverage flush toward lower liquidity pools.",
+  "key_risk": "Perpetual long liquidation cascade triggered by continued spot absorption below Value Area Low.",
+  "rsi_label": "Bearish"
+}
