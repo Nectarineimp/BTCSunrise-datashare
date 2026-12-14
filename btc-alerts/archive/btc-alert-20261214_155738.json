@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-14T15:57:38.876675+00:00",
+  "price": 47178.0,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 306.848,
+  "perp_cvd": -86.469,
+  "divergence": 393.317,
+  "poc": 47100.0,
+  "vah": 47150.0,
+  "val": 46700.0,
+  "daily_rsi": 34.3,
+  "rsi_delta": 0.37,
+  "provisional_rsi": 33.2,
+  "rsi_close_date_et": "2026-12-13",
+  "analysis": "Aggressive spot CVD (+306.8 BTC) has propelled price above the Value Area High of 47,150 despite perp-side shorting into the move. This organic spot-driven breakout outside of value indicates genuine institutional buying conviction, establishing a constructive near-term market bias.",
+  "key_risk": "Failure to sustain price acceptance above VAH (47,150), leading to a mean-reversion rotation back toward the 47,000 POC.",
+  "rsi_label": "Bearish"
+}
