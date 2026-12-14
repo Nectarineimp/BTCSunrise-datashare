@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-14T13:12:07.118991+00:00",
+  "price": 46725.82,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 171.6298,
+  "perp_cvd": -24.531,
+  "divergence": 196.1608,
+  "poc": 46900.0,
+  "vah": 46950.0,
+  "val": 46750.0,
+  "daily_rsi": 34.3,
+  "rsi_delta": 0.37,
+  "provisional_rsi": 32.58,
+  "rsi_close_date_et": "2026-12-13",
+  "analysis": "Spot CVD reflects steady buying absorption against aggressive perpetual shorting while price trades below the Value Area Low. This divergence suggests derivative seller exhaustion, increasing the likelihood of a mean-reverting short squeeze back toward the Point of Control.",
+  "key_risk": "Sustained volume acceptance below Value Area Low (46750.0) invalidating spot absorption.",
+  "rsi_label": "Bearish"
+}
