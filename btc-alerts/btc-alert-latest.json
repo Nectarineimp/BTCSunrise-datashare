@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-14T21:18:14.087598+00:00",
+  "timestamp": "2026-12-14T21:22:45.094634+00:00",
   "price": 46269.7,
   "regime": "Leverage Squeeze / Exhaustion Risk",
-  "spot_cvd": 70.2921,
-  "perp_cvd": -153.161,
-  "divergence": 223.4531,
+  "spot_cvd": 71.8844,
+  "perp_cvd": -137.7,
+  "divergence": 209.5844,
   "poc": 46550.0,
   "vah": 46650.0,
   "val": 46400.0,
@@ -12,7 +12,7 @@
   "rsi_delta": -2.0,
   "provisional_rsi": 31.96,
   "rsi_close_date_et": "2026-12-14",
-  "analysis": "Aggressive perpetual shorting has pushed price below the Value Area Low, yet positive spot CVD indicates underlying passive absorption. This pronounced spot-perp divergence near oversold daily RSI levels heightens the probability of a leverage-driven short squeeze back into value.",
-  "key_risk": "Perpetual sell flow accelerating to break spot absorption and secure structural acceptance below 46400 VAL.",
+  "analysis": "Price testing liquidity below VAL at $46,269.70. Delta volume lacks high-conviction institutional participation.",
+  "key_risk": "Mean-reversion trap back toward Value Area POC ($46,550.00).",
   "rsi_label": "Bearish"
 }
