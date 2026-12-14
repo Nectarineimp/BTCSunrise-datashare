@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-14T20:56:04.192039+00:00",
+  "price": 46499.9,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 211.6989,
+  "perp_cvd": -132.634,
+  "divergence": 344.3329,
+  "poc": 46550.0,
+  "vah": 46650.0,
+  "val": 46500.0,
+  "daily_rsi": 34.3,
+  "rsi_delta": 0.37,
+  "provisional_rsi": 32.29,
+  "rsi_close_date_et": "2026-12-13",
+  "analysis": "Strong positive spot CVD (+211.7) relative to negative perp delta (-132.6) indicates spot absorption of aggressive perp shorting just below the Value Area Low. This structural divergence leaves overextended perp shorts vulnerable to a short squeeze rotation back toward the 46,550 POC.",
+  "key_risk": "Sustained perp volume expansion driving price acceptance below 46,500 VAL, invalidating spot absorption.",
+  "rsi_label": "Bearish"
+}
