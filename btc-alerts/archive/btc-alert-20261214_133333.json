@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-14T13:33:33.263391+00:00",
+  "price": 46950.1,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 247.9357,
+  "perp_cvd": 77.888,
+  "divergence": 170.0477,
+  "poc": 46700.0,
+  "vah": 46950.0,
+  "val": 46700.0,
+  "daily_rsi": 34.3,
+  "rsi_delta": 0.37,
+  "provisional_rsi": 32.89,
+  "rsi_close_date_et": "2026-12-13",
+  "analysis": "Price is attempting an expansion above the 46,950 VAH driven primarily by spot CVD leadership over perpetual futures. However, high perp volume dominance and a bearish daily RSI background require sustained spot absorption to confirm genuine value acceptance.",
+  "key_risk": "Failure to maintain acceptance above VAH triggering a mean-reversion squeeze back to the POC at 46,700.",
+  "rsi_label": "Bearish"
+}
