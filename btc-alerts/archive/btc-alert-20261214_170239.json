@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-14T17:02:39.279296+00:00",
+  "price": 46599.2,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -24.0739,
+  "perp_cvd": -239.8,
+  "divergence": 215.7261,
+  "poc": 46650.0,
+  "vah": 47000.0,
+  "val": 46600.0,
+  "daily_rsi": 34.3,
+  "rsi_delta": 0.37,
+  "provisional_rsi": 32.42,
+  "rsi_close_date_et": "2026-12-13",
+  "analysis": "Aggressive perpetual futures selling has pushed price slightly below the Value Area Low while spot cumulative volume delta remains comparatively neutral. This pronounced perp-driven CVD divergence creates high vulnerability to a short squeeze if passive spot liquidity absorbs aggressive sellers near 46,600.",
+  "key_risk": "Failure to maintain acceptance below VAL (46,600) triggering aggressive perp short covering back toward POC.",
+  "rsi_label": "Bearish"
+}
