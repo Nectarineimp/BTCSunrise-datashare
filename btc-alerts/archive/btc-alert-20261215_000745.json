@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-15T00:07:45.984093+00:00",
+  "price": 45775.1,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 50.0714,
+  "perp_cvd": 273.367,
+  "divergence": -223.2956,
+  "poc": 45800.0,
+  "vah": 45850.0,
+  "val": 45450.0,
+  "daily_rsi": 32.3,
+  "rsi_delta": -2.0,
+  "provisional_rsi": 31.3,
+  "rsi_close_date_et": "2026-12-14",
+  "analysis": "Price has marginally breached VAH driven almost entirely by derivative leverage, with perpetual CVD outstripping spot CVD by over 270 units. Without spot volume confirmation and given the suppressed daily RSI, this breakout exhibits severe exhaustion risk back into the value area.",
+  "key_risk": "Perpetual long unwind triggering a sharp re-entry into the Value Area toward POC at 45700 due to absent spot follow-through.",
+  "rsi_label": "Bearish"
+}
