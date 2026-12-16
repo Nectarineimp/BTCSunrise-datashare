@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-16T18:50:26.796850+00:00",
+  "price": 42972.4,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 23.346,
+  "perp_cvd": -158.208,
+  "divergence": 181.554,
+  "poc": 42650.0,
+  "vah": 42950.0,
+  "val": 42500.0,
+  "daily_rsi": 30.85,
+  "rsi_delta": -1.47,
+  "provisional_rsi": 27.78,
+  "rsi_close_date_et": "2026-12-15",
+  "analysis": "Spot buying conviction is pushing price above the Value Area High despite aggressive perpetual swap selling pressure. A failure of derivatives to absorb this spot demand risks a forced short squeeze higher if 42950 holds.",
+  "key_risk": "Acceptance back inside the Value Area below 42950 leading to rapid mean reversion toward the POC at 42650.",
+  "rsi_label": "Bearish"
+}
