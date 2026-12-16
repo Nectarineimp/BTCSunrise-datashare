@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-16T17:40:01.020239+00:00",
-  "price": 42987.3,
+  "timestamp": "2026-12-16T17:45:01.067277+00:00",
+  "price": 42984.7,
   "regime": "Leverage Squeeze / Exhaustion Risk",
-  "spot_cvd": 3.7551,
-  "perp_cvd": 276.106,
-  "divergence": -272.3509,
+  "spot_cvd": 7.8404,
+  "perp_cvd": 279.74,
+  "divergence": -271.8996,
   "poc": 42600.0,
   "vah": 42950.0,
   "val": 42550.0,
@@ -12,7 +12,7 @@
   "rsi_delta": -1.47,
   "provisional_rsi": 27.8,
   "rsi_close_date_et": "2026-12-15",
-  "analysis": "Price has accepted above VAH driven almost exclusively by aggressive perpetual swap buying, while spot volume and spot CVD remain largely flat. This severe spot-perp divergence indicates a highly leveraged extension that lacks institutional spot backing, creating heightened risk of an exhaustion reversal.",
-  "key_risk": "Perpetual long liquidation cascade triggering rapid mean-reversion back inside the Value Area.",
+  "analysis": "Price testing liquidity above VAH at $42,984.70. Delta volume lacks high-conviction institutional participation.",
+  "key_risk": "Mean-reversion trap back toward Value Area POC ($42,600.00).",
   "rsi_label": "Bearish"
 }
