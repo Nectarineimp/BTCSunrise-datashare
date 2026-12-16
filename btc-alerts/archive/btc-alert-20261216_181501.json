@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-16T18:15:01.421890+00:00",
+  "price": 42739.29,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 75.7689,
+  "perp_cvd": 141.329,
+  "divergence": -65.5601,
+  "poc": 42950.0,
+  "vah": 43050.0,
+  "val": 42900.0,
+  "daily_rsi": 30.85,
+  "rsi_delta": -1.47,
+  "provisional_rsi": 27.53,
+  "rsi_close_date_et": "2026-12-15",
+  "analysis": "Bitcoin is trading below the Value Area Low with derivative volume overwhelmingly dominating spot participation. Aggressive perpetual CVD buying despite sub-VAL price acceptance indicates unbacked leverage positioning vulnerable to downside exhaustion.",
+  "key_risk": "Cascading perp long liquidations triggered by weak spot demand and failure to reclaim VAL at 42900.0.",
+  "rsi_label": "Bearish"
+}
