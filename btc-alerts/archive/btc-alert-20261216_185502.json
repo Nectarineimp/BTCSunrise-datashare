@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-16T18:55:02.817822+00:00",
+  "price": 43101.0,
+  "regime": "Absorption at Resistance",
+  "spot_cvd": 11.7182,
+  "perp_cvd": -198.775,
+  "divergence": 210.4932,
+  "poc": 42950.0,
+  "vah": 43100.0,
+  "val": 42650.0,
+  "daily_rsi": 30.85,
+  "rsi_delta": -1.47,
+  "provisional_rsi": 27.93,
+  "rsi_close_date_et": "2026-12-15",
+  "analysis": "Price is attempting acceptance above the 43,100 Value Area High as passive spot buying absorbs heavy perpetual short-side aggressive market orders. The pronounced spot-perp CVD divergence indicates short sellers are positioning against resistance, creating potential for a squeeze if price remains above VAH.",
+  "key_risk": "Acceptance back inside the Value Area (below 43,100), which would target mean reversion toward the 42,950 POC.",
+  "rsi_label": "Bearish"
+}
