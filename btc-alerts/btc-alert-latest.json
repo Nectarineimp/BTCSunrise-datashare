@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-16T15:34:59.962504+00:00",
-  "price": 43143.0,
+  "timestamp": "2026-12-16T15:39:59.970242+00:00",
+  "price": 43144.09,
   "regime": "Leverage Squeeze / Exhaustion Risk",
-  "spot_cvd": 16.5674,
-  "perp_cvd": 123.216,
-  "divergence": -106.6486,
+  "spot_cvd": 13.3852,
+  "perp_cvd": 160.446,
+  "divergence": -147.0608,
   "poc": 43300.0,
   "vah": 43450.0,
   "val": 43200.0,
@@ -12,7 +12,7 @@
   "rsi_delta": -1.47,
   "provisional_rsi": 27.98,
   "rsi_close_date_et": "2026-12-15",
-  "analysis": "Price testing liquidity below VAL at $43,143.00. Delta volume lacks high-conviction institutional participation.",
-  "key_risk": "Mean-reversion trap back toward Value Area POC ($43,300.00).",
+  "analysis": "Price has fallen below Value Area Low despite strong positive perpetual CVD, signaling aggressive leverage long orders are getting absorbed by passive limit sellers. Without spot volume support to back perp buyers, the current market structure remains vulnerable to further downside expansion.",
+  "key_risk": "Liquidation cascade of trapped aggressive perpetual long positions below 43,200 VAL.",
   "rsi_label": "Bearish"
 }
