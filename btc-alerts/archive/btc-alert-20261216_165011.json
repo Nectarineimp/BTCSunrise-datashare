@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-16T16:50:11.755312+00:00",
+  "price": 42549.6,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -50.0761,
+  "perp_cvd": -379.285,
+  "divergence": 329.2089,
+  "poc": 42600.0,
+  "vah": 42850.0,
+  "val": 42550.0,
+  "daily_rsi": 30.85,
+  "rsi_delta": -1.47,
+  "provisional_rsi": 27.32,
+  "rsi_close_date_et": "2026-12-15",
+  "analysis": "Derivative order flow is aggressively driving price below the Value Area Low, with perp CVD outstripping spot delta by over 7x. Given the severe spot-perp CVD divergence and oversold RSI metrics, the market faces heightened short-side exhaustion risk if spot fails to validate the breakdown.",
+  "key_risk": "Derivative short squeeze triggered by passive spot absorption and a VAL reclaim at 42,550.",
+  "rsi_label": "Bearish"
+}
