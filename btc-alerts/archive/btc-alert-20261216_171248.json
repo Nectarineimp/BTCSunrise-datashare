@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-16T17:12:48.919750+00:00",
+  "price": 42854.03,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -40.1741,
+  "perp_cvd": -223.275,
+  "divergence": 183.1009,
+  "poc": 42750.0,
+  "vah": 42850.0,
+  "val": 42600.0,
+  "daily_rsi": 30.85,
+  "rsi_delta": -1.47,
+  "provisional_rsi": 27.65,
+  "rsi_close_date_et": "2026-12-15",
+  "analysis": "Price is holding marginally above VAH despite heavy perpetual delta selling, indicating passive spot absorption of leveraged shorts. With daily RSI deeply oversold and spot sell pressure minimal, the order flow structure signals short-side exhaustion risk.",
+  "key_risk": "Failure to hold VAH at 42,850 leading to rejection back into the value area toward POC at 42,750.",
+  "rsi_label": "Bearish"
+}
