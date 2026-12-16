@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-15T00:53:53.847819+00:00",
+  "price": 45649.8,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -123.0042,
+  "perp_cvd": -556.054,
+  "divergence": 433.0498,
+  "poc": 45700.0,
+  "vah": 45850.0,
+  "val": 45650.0,
+  "daily_rsi": 32.3,
+  "rsi_delta": -2.0,
+  "provisional_rsi": 31.13,
+  "rsi_close_date_et": "2026-12-14",
+  "analysis": "Price has traded below the Value Area Low driven primarily by aggressive perpetual market orders while spot selling remains relatively muted. This pronounced perpetual CVD delta deficit leaves aggressive late shorts vulnerable to a squeeze if spot absorption holds above key demand pools.",
+  "key_risk": "Perpetual short exhaustion triggering a fast mean-reversion squeeze back into the Value Area.",
+  "rsi_label": "Bearish"
+}
