@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-16T15:20:28.984495+00:00",
+  "price": 43249.9,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 16.5674,
+  "perp_cvd": 263.95,
+  "divergence": -247.3826,
+  "poc": 43300.0,
+  "vah": 43450.0,
+  "val": 43250.0,
+  "daily_rsi": 30.85,
+  "rsi_delta": -1.47,
+  "provisional_rsi": 28.1,
+  "rsi_close_date_et": "2026-12-15",
+  "analysis": "Price trading below VAL despite strong positive perpetual CVD highlights heavy speculative long positioning unsupported by spot bid. This spot-perp volume divergence creates significant downside risk via potential long liquidation cascades if spot absorption persists.",
+  "key_risk": "Cascade of long liquidations below VAL (43250) triggered by persistent lack of spot volume support.",
+  "rsi_label": "Bearish"
+}
