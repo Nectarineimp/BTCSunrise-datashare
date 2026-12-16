@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-16T15:29:59.948343+00:00",
+  "price": 43183.3,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 16.5674,
+  "perp_cvd": 221.652,
+  "divergence": -205.0846,
+  "poc": 43300.0,
+  "vah": 43400.0,
+  "val": 43200.0,
+  "daily_rsi": 30.85,
+  "rsi_delta": -1.47,
+  "provisional_rsi": 28.02,
+  "rsi_close_date_et": "2026-12-15",
+  "analysis": "Price has traded below the Value Area Low of 43,200 despite aggressive perpetual swap buying, indicating spot passive selling is absorbing leveraged bids. This severe spot-perp CVD divergence leaves aggressive perpetual longs trapped below value and vulnerable to a unwinding cascade.",
+  "key_risk": "Cascading long liquidations driven by perpetual buyer absorption below VAL (43,200).",
+  "rsi_label": "Bearish"
+}
