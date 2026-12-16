@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-16T18:08:22.308849+00:00",
+  "price": 43106.98,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 87.464,
+  "perp_cvd": 71.212,
+  "divergence": 16.252,
+  "poc": 42850.0,
+  "vah": 43000.0,
+  "val": 42800.0,
+  "daily_rsi": 30.85,
+  "rsi_delta": -1.47,
+  "provisional_rsi": 27.94,
+  "rsi_close_date_et": "2026-12-15",
+  "analysis": "Price has accepted above the 43,000 Value Area High supported by net-positive spot CVD delta leading perpetual flow, indicating initial spot-driven momentum. However, deeply depressed daily RSI levels near oversold territory require monitoring for overhead supply absorption and momentum exhaustion.",
+  "key_risk": "Failure to maintain structural acceptance above VAH at 43,000, risking a swift mean-reversion probe back to the 42,850 POC.",
+  "rsi_label": "Bearish"
+}
