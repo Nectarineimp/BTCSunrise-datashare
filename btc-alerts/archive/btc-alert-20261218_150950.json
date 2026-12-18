@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-18T15:09:50.132559+00:00",
+  "price": 45179.1,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 19.4098,
+  "perp_cvd": 713.664,
+  "divergence": -694.2542,
+  "poc": 44000.0,
+  "vah": 44900.0,
+  "val": 43850.0,
+  "daily_rsi": 35.42,
+  "rsi_delta": 6.64,
+  "provisional_rsi": 34.02,
+  "rsi_close_date_et": "2026-12-17",
+  "analysis": "Price has pushed above VAH driven almost exclusively by aggressive perpetual futures buying, with spot CVD remaining muted. This severe spot-perp volume divergence highlights weak spot backing and exposes the rally to high failure risk via long liquidation.",
+  "key_risk": "Perpetual long exhaustion leading to a sharp mean-reversion back below VAH (44,900).",
+  "rsi_label": "Bearish"
+}
