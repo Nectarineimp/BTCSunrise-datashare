@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-21T13:41:54.574074+00:00",
-  "price": 45047.12,
-  "regime": "Mean Reverting / Consolidation",
-  "spot_cvd": 0.1908,
-  "perp_cvd": -46.677,
-  "divergence": 46.8678,
+  "timestamp": "2026-12-21T13:46:55.087035+00:00",
+  "price": 45050.25,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -5.2886,
+  "perp_cvd": -28.788,
+  "divergence": 23.4994,
   "poc": 44950.0,
   "vah": 45050.0,
   "val": 44950.0,
@@ -12,7 +12,7 @@
   "rsi_delta": -0.71,
   "provisional_rsi": 35.09,
   "rsi_close_date_et": "2026-12-20",
-  "analysis": "Price rotating inside Value Area near POC ($44,950.00). Spot CVD delta is positive (+0.19 BTC).",
-  "key_risk": "Range chop between VAL ($44,950.00) and VAH ($45,050.00).",
+  "analysis": "Price testing liquidity above VAH at $45,050.25. Delta volume lacks high-conviction institutional participation.",
+  "key_risk": "Mean-reversion trap back toward Value Area POC ($44,950.00).",
   "rsi_label": "Bearish"
 }
