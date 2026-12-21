@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-21T17:31:58.917433+00:00",
+  "price": 44979.59,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 274.1928,
+  "perp_cvd": 9.746,
+  "divergence": 264.4468,
+  "poc": 45100.0,
+  "vah": 45250.0,
+  "val": 45000.0,
+  "daily_rsi": 37.79,
+  "rsi_delta": -0.71,
+  "provisional_rsi": 34.98,
+  "rsi_close_date_et": "2026-12-20",
+  "analysis": "Price acceptance below Value Area Low at 45000 occurs alongside notable positive spot CVD divergence against heavy perp volume. This suggests spot absorption of perp-driven selling pressure, creating conditions for leverage exhaustion.",
+  "key_risk": "Failure to reclaim VAL at 45000 triggering accelerated derivative liquidation cascades.",
+  "rsi_label": "Bearish"
+}
