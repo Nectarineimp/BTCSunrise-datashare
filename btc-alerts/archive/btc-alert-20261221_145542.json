@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-21T14:55:42.453043+00:00",
+  "price": 44949.7,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -7.5413,
+  "perp_cvd": -122.01,
+  "divergence": 114.4688,
+  "poc": 45050.0,
+  "vah": 45200.0,
+  "val": 44950.0,
+  "daily_rsi": 37.79,
+  "rsi_delta": -0.71,
+  "provisional_rsi": 34.93,
+  "rsi_close_date_et": "2026-12-20",
+  "analysis": "Heavy perpetual market selling dominates recent order flow while spot delta remains relatively flat near value area low. A sustained breakdown below 44,950 risks further downside, though extreme perp CVD divergence signals potential leverage exhaustion.",
+  "key_risk": "Sustained price acceptance below Value Area Low at 44,950.0.",
+  "rsi_label": "Bearish"
+}
