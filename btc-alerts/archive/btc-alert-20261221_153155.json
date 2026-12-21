@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-21T15:31:55.788164+00:00",
+  "price": 45283.3,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 11.4164,
+  "perp_cvd": 336.242,
+  "divergence": -324.8256,
+  "poc": 44900.0,
+  "vah": 45050.0,
+  "val": 44700.0,
+  "daily_rsi": 37.79,
+  "rsi_delta": -0.71,
+  "provisional_rsi": 35.48,
+  "rsi_close_date_et": "2026-12-20",
+  "analysis": "Price has broken above VAH driven almost entirely by aggressive perpetual swap leverage while spot CVD remains flat. This extreme volume and delta divergence elevates the risk of a leverage-driven exhaustion shakeout back into the value area.",
+  "key_risk": "Leverage liquidation cascade triggering a rapid mean-reversion back inside VAH at 45050.",
+  "rsi_label": "Bearish"
+}
