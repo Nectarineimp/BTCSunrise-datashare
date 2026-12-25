@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-25T17:40:33.752005+00:00",
+  "price": 49334.5,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 1.7685,
+  "perp_cvd": -8.297,
+  "divergence": 10.0655,
+  "poc": 49450.0,
+  "vah": 49550.0,
+  "val": 49350.0,
+  "daily_rsi": 45.56,
+  "rsi_delta": 3.85,
+  "provisional_rsi": 47.54,
+  "rsi_close_date_et": "2026-12-24",
+  "analysis": "Aggressive perpetual futures selling has pushed price below the Value Area Low, but positive spot CVD indicates passive spot absorption of derivative flows. This structural divergence raises the probability of a short-side leverage squeeze if perp momentum stalls.",
+  "key_risk": "Failure of spot CVD absorption to defend sub-VAL liquidity, risking accelerated breakdown via cascading liquidations.",
+  "rsi_label": "Neutral"
+}
