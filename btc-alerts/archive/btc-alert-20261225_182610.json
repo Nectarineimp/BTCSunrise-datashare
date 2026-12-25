@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-25T18:26:10.614747+00:00",
+  "price": 49520.47,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -33.1833,
+  "perp_cvd": -87.353,
+  "divergence": 54.1697,
+  "poc": 49350.0,
+  "vah": 49450.0,
+  "val": 49300.0,
+  "daily_rsi": 45.56,
+  "rsi_delta": 3.85,
+  "provisional_rsi": 48.02,
+  "rsi_close_date_et": "2026-12-24",
+  "analysis": "Price is trading above VAH despite negative spot and perpetual CVD deltas, indicating passive buyer absorption or short-covering activity. The heavy volume concentration in perpetual contracts relative to spot suggests fragile market structure vulnerable to sudden exhaustion.",
+  "key_risk": "Failure of aggressive spot buyers to confirm the breakout, risking a sharp mean-reversion back inside the value area.",
+  "rsi_label": "Neutral"
+}
