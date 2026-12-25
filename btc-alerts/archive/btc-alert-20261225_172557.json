@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-25T17:25:57.133783+00:00",
+  "price": 49452.5,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 15.6011,
+  "perp_cvd": 92.996,
+  "divergence": -77.3949,
+  "poc": 49500.0,
+  "vah": 49550.0,
+  "val": 49450.0,
+  "daily_rsi": 45.56,
+  "rsi_delta": 3.85,
+  "provisional_rsi": 47.84,
+  "rsi_close_date_et": "2026-12-24",
+  "analysis": "Aggressive derivative buying is failing to lift price back into the value area, signaling absorption of long leverage by passive sellers below VAL. With spot volume lacking and perp CVD heavily overextending, the market is primed for a liquidation-driven leg lower.",
+  "key_risk": "Cascade of trapped long liquidations below Value Area Low (49450.0)",
+  "rsi_label": "Neutral"
+}
