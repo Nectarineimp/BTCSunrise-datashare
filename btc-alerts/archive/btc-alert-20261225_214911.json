@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-25T21:49:11.307919+00:00",
+  "price": 49960.2,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 84.9106,
+  "perp_cvd": 1330.482,
+  "divergence": -1245.5714,
+  "poc": 49700.0,
+  "vah": 49850.0,
+  "val": 49500.0,
+  "daily_rsi": 47.89,
+  "rsi_delta": 2.33,
+  "provisional_rsi": 49.2,
+  "rsi_close_date_et": "2026-12-25",
+  "analysis": "Price has pushed above the Value Area High driven primarily by aggressive perpetual swap buying while spot delta remains muted. This severe spot-perp CVD divergence signals a fragile, leverage-led extension at high risk of rapid long liquidation exhaustion.",
+  "key_risk": "Cascading perpetual long liquidations upon a failure to hold above VAH at 49850.",
+  "rsi_label": "Neutral"
+}
