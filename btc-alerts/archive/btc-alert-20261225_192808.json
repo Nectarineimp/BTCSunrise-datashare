@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-25T19:28:08.419812+00:00",
+  "price": 49399.8,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -26.6038,
+  "perp_cvd": -174.583,
+  "divergence": 147.9792,
+  "poc": 49400.0,
+  "vah": 49500.0,
+  "val": 49400.0,
+  "daily_rsi": 45.56,
+  "rsi_delta": 3.85,
+  "provisional_rsi": 47.71,
+  "rsi_close_date_et": "2026-12-24",
+  "analysis": "Aggressive perpetual shorting has pushed price slightly below Value Area Low while spot selling remains relatively muted, indicating perpetual sell exhaustion. Reclaiming acceptance back above 49,400 would confirm a failed breakdown and likely trigger a short-covering squeeze toward the POC.",
+  "key_risk": "Failure of passive spot absorption below 49,400 leading to cascading derivative liquidations.",
+  "rsi_label": "Neutral"
+}
