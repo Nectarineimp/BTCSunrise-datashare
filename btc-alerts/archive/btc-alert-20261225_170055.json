@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-25T17:00:55.331152+00:00",
+  "price": 49491.95,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 7.0336,
+  "perp_cvd": 237.618,
+  "divergence": -230.5844,
+  "poc": 49500.0,
+  "vah": 49600.0,
+  "val": 49500.0,
+  "daily_rsi": 45.56,
+  "rsi_delta": 3.85,
+  "provisional_rsi": 47.95,
+  "rsi_close_date_et": "2026-12-24",
+  "analysis": "Aggressive perpetual buy flow is failing to push price back into the Value Area due to a severe lack of spot market participation. With price trading below the 49,500 VAL despite heavy leverage aggression, the setup presents significant downside fragility.",
+  "key_risk": "Cascade of over-leveraged long liquidations if price fails to rapidly reclaim the 49,500 Value Area Low.",
+  "rsi_label": "Neutral"
+}
