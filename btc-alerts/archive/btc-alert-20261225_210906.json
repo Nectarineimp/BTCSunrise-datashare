@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-25T21:09:06.821382+00:00",
+  "price": 49471.84,
+  "regime": "Mean Reverting / Consolidation",
+  "spot_cvd": 0.0001,
+  "perp_cvd": 0.0,
+  "divergence": 0.0001,
+  "poc": 49450.0,
+  "vah": 49500.0,
+  "val": 49450.0,
+  "daily_rsi": 47.89,
+  "rsi_delta": 2.33,
+  "provisional_rsi": 47.89,
+  "rsi_close_date_et": "2026-12-25",
+  "analysis": "Initializing rolling microstructure buffers. Volume profile accumulating baseline order flow.",
+  "key_risk": "Insufficient tick sample size for regime identification.",
+  "rsi_label": "Neutral"
+}
