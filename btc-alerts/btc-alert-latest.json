@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-25T18:16:10.592588+00:00",
-  "price": 49399.99,
-  "regime": "Mean Reverting / Consolidation",
-  "spot_cvd": -64.9766,
+  "timestamp": "2026-12-25T18:16:25.071275+00:00",
+  "price": 49400.52,
+  "regime": "Absorption at Resistance",
+  "spot_cvd": -63.6552,
   "perp_cvd": -350.676,
-  "divergence": 285.6994,
+  "divergence": 287.0208,
   "poc": 49350.0,
   "vah": 49400.0,
   "val": 49300.0,
@@ -12,7 +12,7 @@
   "rsi_delta": 3.85,
   "provisional_rsi": 47.71,
   "rsi_close_date_et": "2026-12-24",
-  "analysis": "Price rotating inside Value Area near POC ($49,350.00). Spot CVD delta is negative (-64.98 BTC).",
-  "key_risk": "Range chop between VAL ($49,300.00) and VAH ($49,400.00).",
+  "analysis": "Price is holding marginally above VAH despite heavy aggressive perpetual selling, indicating passive absorption of short order flow near local resistance. Lack of spot CVD expansion suggests weak buying conviction, leaving the breakout vulnerable to a mean-reverting rotation back into the value area if absorption fails.",
+  "key_risk": "Acceptance back inside the Value Area below 49400.0 triggering a mean-reverting flush toward the POC at 49350.0.",
   "rsi_label": "Neutral"
 }
