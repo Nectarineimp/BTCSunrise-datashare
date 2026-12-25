@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-25T16:55:55.257920+00:00",
+  "price": 49455.56,
+  "regime": "Consolidation",
+  "spot_cvd": 0.0169,
+  "perp_cvd": 0.0,
+  "divergence": 0.0169,
+  "poc": 49450.0,
+  "vah": 49500.0,
+  "val": 49450.0,
+  "daily_rsi": 45.56,
+  "rsi_delta": 3.85,
+  "provisional_rsi": 47.85,
+  "rsi_close_date_et": "2026-12-24",
+  "analysis": "",
+  "key_risk": "",
+  "rsi_label": "Neutral"
+}
