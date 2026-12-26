@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-26T03:43:22.208172+00:00",
+  "price": 49431.0,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": -7.4667,
+  "perp_cvd": -1098.474,
+  "divergence": 1091.0073,
+  "poc": 49900.0,
+  "vah": 50100.0,
+  "val": 49550.0,
+  "daily_rsi": 47.89,
+  "rsi_delta": 2.33,
+  "provisional_rsi": 47.79,
+  "rsi_close_date_et": "2026-12-25",
+  "analysis": "Aggressive perpetual futures selling has pushed price below the Value Area Low of 49,600 while spot CVD remains largely flat. This severe derivative-led breakdown without spot confirmation significantly elevates short exhaustion and squeeze risks back into the value area.",
+  "key_risk": "Forced short liquidation cascade and mean-reversion above 49,600 VAL due to lack of spot selling continuation",
+  "rsi_label": "Neutral"
+}
