@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-26T03:58:22.285731+00:00",
+  "price": 49408.1,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 0.0,
+  "perp_cvd": -1169.437,
+  "divergence": 1169.437,
+  "poc": 49900.0,
+  "vah": 50050.0,
+  "val": 49500.0,
+  "daily_rsi": 47.89,
+  "rsi_delta": 2.33,
+  "provisional_rsi": 47.73,
+  "rsi_close_date_et": "2026-12-25",
+  "analysis": "Price has broken below the Value Area Low at 49,500 driven entirely by aggressive perpetual shorting with zero spot volume confirmation. This derivative-dominated expansion carries significant exhaustion and short-squeeze potential if aggressive perp selling fails to find follow-through.",
+  "key_risk": "Absence of spot liquidity to absorb perpetual market sell orders, exposing the market to accelerated cascade risk below 49,400.",
+  "rsi_label": "Neutral"
+}
