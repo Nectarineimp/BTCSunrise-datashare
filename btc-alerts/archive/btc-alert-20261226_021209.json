@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-26T02:12:09.059410+00:00",
+  "price": 49949.9,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": -30.4505,
+  "perp_cvd": -7.781,
+  "divergence": -22.6695,
+  "poc": 49950.0,
+  "vah": 50000.0,
+  "val": 49950.0,
+  "daily_rsi": 47.89,
+  "rsi_delta": 2.33,
+  "provisional_rsi": 49.17,
+  "rsi_close_date_et": "2026-12-25",
+  "analysis": "Spot order flow is aggressively leading price below the Value Area Low of 49,950, backed by strong spot volume relative to perpetuals. Aligned negative delta across both spot and derivative CVDs reinforces downside conviction and indicates active spot selling.",
+  "key_risk": "Reclaim and acceptance back inside the Value Area above 49,950 triggering a potential mean-reversion squeeze.",
+  "rsi_label": "Neutral"
+}
