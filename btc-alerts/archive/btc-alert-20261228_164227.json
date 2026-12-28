@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-28T16:42:27.496011+00:00",
+  "price": 48362.8,
+  "regime": "Absorption at Resistance",
+  "spot_cvd": -10.5406,
+  "perp_cvd": -186.928,
+  "divergence": 176.3874,
+  "poc": 48300.0,
+  "vah": 48400.0,
+  "val": 48250.0,
+  "daily_rsi": 48.77,
+  "rsi_delta": 0.93,
+  "provisional_rsi": 44.98,
+  "rsi_close_date_et": "2026-12-27",
+  "analysis": "Price has traded above VAH despite heavy aggressive sell flow in perpetuals, signaling strong passive limit buying absorbing derivative market orders above value. Without spot market CVD expansion, this breakout remains vulnerable to momentum exhaustion if passive demand pulls back.",
+  "key_risk": "Failure to hold price acceptance above VAH (48400.0) triggering a sharp mean-reversion move into the Value Area toward POC (48300.0).",
+  "rsi_label": "Neutral"
+}
