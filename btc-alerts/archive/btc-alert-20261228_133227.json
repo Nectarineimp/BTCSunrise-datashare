@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-28T13:32:27.151600+00:00",
+  "price": 48573.39,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 11.5938,
+  "perp_cvd": 580.051,
+  "divergence": -568.4572,
+  "poc": 48500.0,
+  "vah": 48700.0,
+  "val": 48500.0,
+  "daily_rsi": 48.77,
+  "rsi_delta": 0.93,
+  "provisional_rsi": 45.51,
+  "rsi_close_date_et": "2026-12-27",
+  "analysis": "Price has broken below the Value Area Low of 48,500 despite aggressive derivative buying delta, highlighting heavy spot passive absorption. The extreme perp-to-spot CVD divergence leaves overleveraged long positions highly vulnerable to downside liquidation squeezes.",
+  "key_risk": "Downside long liquidation cascade triggered by derivative buyers trapped below VAL.",
+  "rsi_label": "Neutral"
+}
