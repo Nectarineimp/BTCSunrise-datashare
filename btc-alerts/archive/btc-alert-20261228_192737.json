@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-28T19:27:37.791431+00:00",
+  "price": 48536.6,
+  "regime": "Absorption at Resistance",
+  "spot_cvd": -92.7896,
+  "perp_cvd": -36.113,
+  "divergence": -56.6766,
+  "poc": 48500.0,
+  "vah": 48550.0,
+  "val": 48400.0,
+  "daily_rsi": 48.77,
+  "rsi_delta": 0.93,
+  "provisional_rsi": 45.42,
+  "rsi_close_date_et": "2026-12-27",
+  "analysis": "Price has marginally pushed above VAH at 48,550, yet negative spot and perp CVD deltas reveal an underlying lack of aggressive buying conviction. Derivatives volume heavily dominates spot activity, leaving this move vulnerable to exhaustion if passive limit bids dry up.",
+  "key_risk": "Spot delta divergence triggering a failure to hold VAH, leading to a rapid mean-reversion rot back toward POC at 48,500.",
+  "rsi_label": "Neutral"
+}
