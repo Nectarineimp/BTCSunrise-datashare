@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-28T16:57:28.747469+00:00",
+  "price": 48533.91,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 9.36,
+  "perp_cvd": -129.338,
+  "divergence": 138.698,
+  "poc": 48300.0,
+  "vah": 48450.0,
+  "val": 48250.0,
+  "daily_rsi": 48.77,
+  "rsi_delta": 0.93,
+  "provisional_rsi": 45.41,
+  "rsi_close_date_et": "2026-12-27",
+  "analysis": "Spot CVD absorption has pushed price above the Value Area High ($48,450) despite aggressive short positioning in perpetual futures. The resulting positive spot-to-perp CVD divergence supports upside continuation, provided spot demand remains active to prevent a mean-reversion trap.",
+  "key_risk": "Spot buyer exhaustion triggering a sharp mean-reversion back into the Value Area toward the POC at $48,300.",
+  "rsi_label": "Neutral"
+}
