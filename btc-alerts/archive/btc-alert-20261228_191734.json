@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-28T19:17:34.717285+00:00",
+  "price": 48550.3,
+  "regime": "Absorption at Resistance",
+  "spot_cvd": -69.7484,
+  "perp_cvd": -59.612,
+  "divergence": -10.1364,
+  "poc": 48400.0,
+  "vah": 48550.0,
+  "val": 48400.0,
+  "daily_rsi": 48.77,
+  "rsi_delta": 0.93,
+  "provisional_rsi": 45.45,
+  "rsi_close_date_et": "2026-12-27",
+  "analysis": "Price is marginally trading above VAH despite negative spot and perp CVD deltas, indicating passive limit order absorption of aggressive market sells. Heavy perp volume relative to spot suggests low-conviction leverage driving the breakout, raising mean-reversion risks.",
+  "key_risk": "Acceptance back inside the Value Area below 48550.0 triggering a quick rotation toward the POC at 48400.0.",
+  "rsi_label": "Neutral"
+}
