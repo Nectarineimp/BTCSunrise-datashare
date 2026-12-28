@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-28T17:17:28.872352+00:00",
+  "price": 48570.9,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 21.2668,
+  "perp_cvd": 10.564,
+  "divergence": 10.7028,
+  "poc": 48300.0,
+  "vah": 48550.0,
+  "val": 48200.0,
+  "daily_rsi": 48.77,
+  "rsi_delta": 0.93,
+  "provisional_rsi": 45.5,
+  "rsi_close_date_et": "2026-12-27",
+  "analysis": "Price is accepting above the Value Area High driven by solid spot CVD expansion outpacing derivatives buying. This structural breakout reflects genuine spot demand rather than over-leveraged speculation, favoring upside continuation.",
+  "key_risk": "Failure to maintain acceptance above VAH at 48,550.0 triggering a mean-reversion move back toward the POC at 48,300.0.",
+  "rsi_label": "Neutral"
+}
