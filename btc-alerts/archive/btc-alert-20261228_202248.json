@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-28T20:22:48.629359+00:00",
+  "price": 48700.4,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 29.5833,
+  "perp_cvd": 174.992,
+  "divergence": -145.4087,
+  "poc": 48500.0,
+  "vah": 48700.0,
+  "val": 48500.0,
+  "daily_rsi": 48.77,
+  "rsi_delta": 0.93,
+  "provisional_rsi": 45.84,
+  "rsi_close_date_et": "2026-12-27",
+  "analysis": "Price is hovering at VAH (48,700) driven primarily by derivative leverage, indicated by perp CVD expanding significantly faster than spot CVD. The lack of spot volume absorption at resistance leaves the breakout vulnerable to leverage exhaustion and a pullback toward the POC at 48,500.",
+  "key_risk": "Perp-driven VAH breakout lacking spot CVD confirmation, exposing aggressive long positions to liquidation risk back into the value area.",
+  "rsi_label": "Neutral"
+}
