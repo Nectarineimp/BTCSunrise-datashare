@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-28T18:10:18.027636+00:00",
+  "price": 48529.76,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 9.6716,
+  "perp_cvd": -86.706,
+  "divergence": 96.3776,
+  "poc": 48600.0,
+  "vah": 48650.0,
+  "val": 48550.0,
+  "daily_rsi": 48.77,
+  "rsi_delta": 0.93,
+  "provisional_rsi": 45.4,
+  "rsi_close_date_et": "2026-12-27",
+  "analysis": "Price trades below the Value Area Low as heavy derivative selling creates a strong positive spot CVD divergence. Passive spot absorption of aggressive perp shorts signals potential downside exhaustion and a setup for a short squeeze back into the value area.",
+  "key_risk": "Sustained perp aggressive selling overloading spot bid liquidity below 48500.",
+  "rsi_label": "Neutral"
+}
