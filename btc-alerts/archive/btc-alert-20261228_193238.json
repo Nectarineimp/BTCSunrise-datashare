@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-28T19:32:38.367445+00:00",
+  "price": 48551.86,
+  "regime": "Absorption at Resistance",
+  "spot_cvd": -80.5189,
+  "perp_cvd": -45.895,
+  "divergence": -34.6239,
+  "poc": 48500.0,
+  "vah": 48550.0,
+  "val": 48400.0,
+  "daily_rsi": 48.77,
+  "rsi_delta": 0.93,
+  "provisional_rsi": 45.46,
+  "rsi_close_date_et": "2026-12-27",
+  "analysis": "Bitcoin is probing slightly above the Value Area High despite negative net spot and derivative CVD, signaling passive limit absorption near local resistance. Without aggressive spot market buyers stepping in to validate the breakout, directional conviction remains low.",
+  "key_risk": "Lack of spot follow-through above 48,550 risking a quick mean-reversion retest of the POC at 48,500.",
+  "rsi_label": "Neutral"
+}
