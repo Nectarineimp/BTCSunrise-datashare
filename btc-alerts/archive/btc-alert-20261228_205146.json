@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-28T20:51:46.507450+00:00",
+  "price": 48599.5,
+  "regime": "Leverage Squeeze / Exhaustion Risk",
+  "spot_cvd": 15.9642,
+  "perp_cvd": 119.291,
+  "divergence": -103.3268,
+  "poc": 48600.0,
+  "vah": 48750.0,
+  "val": 48600.0,
+  "daily_rsi": 48.77,
+  "rsi_delta": 0.93,
+  "provisional_rsi": 45.58,
+  "rsi_close_date_et": "2026-12-27",
+  "analysis": "Price acceptance below the Value Area Low coupled with heavy perpetual CVD divergence highlights aggressive derivative buying unsupported by spot volume. This leaves the current market structure vulnerable to a long liquidation cascade if passive bids at local support fail.",
+  "key_risk": "Cascading perpetual long liquidations upon failure to re-enter the Value Area above 48,600.",
+  "rsi_label": "Neutral"
+}
