@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-28T21:16:22.706284+00:00",
+  "price": 48750.2,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 45.3405,
+  "perp_cvd": 6.422,
+  "divergence": 38.9185,
+  "poc": 48600.0,
+  "vah": 48750.0,
+  "val": 48550.0,
+  "daily_rsi": 45.77,
+  "rsi_delta": -3.0,
+  "provisional_rsi": 46.02,
+  "rsi_close_date_et": "2026-12-28",
+  "analysis": "Price is probing above the 48,750 VAH supported by strong spot buying delta (+45.34 BTC) relative to weak perpetual market participation. Continued spot volume absorption is required to establish acceptance outside the value area and avoid a bull trap.",
+  "key_risk": "Failure to hold above the 48,750 VAH leading to a mean-reversion rotation back toward the 48,600 POC.",
+  "rsi_label": "Neutral"
+}
