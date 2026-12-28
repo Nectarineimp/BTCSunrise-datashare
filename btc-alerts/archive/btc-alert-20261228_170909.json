@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-12-28T17:09:09.881118+00:00",
+  "price": 48600.8,
+  "regime": "Spot-Led Expansion",
+  "spot_cvd": 30.4475,
+  "perp_cvd": 19.728,
+  "divergence": 10.7195,
+  "poc": 48300.0,
+  "vah": 48550.0,
+  "val": 48200.0,
+  "daily_rsi": 48.77,
+  "rsi_delta": 0.93,
+  "provisional_rsi": 45.58,
+  "rsi_close_date_et": "2026-12-27",
+  "analysis": "Price acceptance above VAH supported by positive spot CVD delta leading perp volume indicates a high-conviction spot-led breakout. Bullish continuation remains favored as long as price maintains structural acceptance above the 48,550 level.",
+  "key_risk": "Breakout failure and immediate rejection back inside the value area below 48,550 VAH.",
+  "rsi_label": "Neutral"
+}
